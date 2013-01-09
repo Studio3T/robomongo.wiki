@@ -1,6 +1,6 @@
 In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DOCS/MongoDB+kernel+code+development+rules#MongoDBkernelcodedevelopmentrules-C%5CStyleGuide), which in turns tries to follow [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).
 
-The most important Robomongo rules are:
+The most notable Robomongo rules are:
 
 ### #includes
 
@@ -40,3 +40,20 @@ Follow this order:
 1. Primary file #include, if applicable. Blank line.
 2. Third party #includes, sorted. Blank line.
 3. Robomongo #includes, sorted. Blank line.
+
+### Declaration Order
+
+Your class definition should start with its `public:` section, followed by its `protected:` section and then `private:` section. If any of thees sections are empty, omit them.
+
+Within each section, the declaration should be in the following order:
+
+1. Typedefs and Enums
+2. Constants (`static const data members)
+3. Constructors
+4. Destructor
+5. Methods, including static methods
+6. Data members
+
+Method definitions in the corresponding .cpp file should be the same as the declaration order.
+
+Do not put large method definitions inline in the class definition. Usually, only trivial or performance-critical, and very short, methods may be defined inline.
