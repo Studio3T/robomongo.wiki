@@ -58,7 +58,7 @@ If any of these sections are empty, omit them.
 Within each section, the declaration should be in the following order:
 
 1. Typedefs and Enums
-2. Constants (`static const data members)
+2. Constants (`static const` data members)
 3. Constructors
 4. Destructor
 5. Methods, including static methods
