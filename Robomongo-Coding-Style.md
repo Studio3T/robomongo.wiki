@@ -26,3 +26,17 @@ Wrong:
     #include "core/MongoElement.h"
     #include "../core/MongoElement.h"
     #include "MongoElement.h"
+
+### Header (.h) files
+
+Follow this order:
+
+1. `#pragma once` at the top. Blank line.
+2. Third party #includes, sorted. Blank line.
+3. Robomongo #includes, sorted. Blank line.
+
+### Implementation (.cpp) files
+
+1. Primary file #include, if applicable. Blank line.
+2. Third party #includes, sorted. Blank line.
+3. Robomongo #includes, sorted. Blank line.
