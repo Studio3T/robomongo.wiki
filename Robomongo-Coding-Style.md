@@ -1,6 +1,6 @@
-In general, we follow [MongoDB style guides](http://www.mongodb.org/display/DOCS/MongoDB+kernel+code+development+rules#MongoDBkernelcodedevelopmentrules-C%5CStyleGuide), which in turns tries to follow [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).
+In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DOCS/MongoDB+kernel+code+development+rules#MongoDBkernelcodedevelopmentrules-C%5CStyleGuide), which in turns tries to follow [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).
 
-The most important rules are:
+The most important Robomongo rules are:
 
 ### #includes
 
