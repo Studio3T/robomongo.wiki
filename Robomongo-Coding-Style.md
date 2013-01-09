@@ -43,7 +43,17 @@ Follow this order:
 
 ### Declaration Order
 
-Your class definition should start with its `public:` section, followed by its `protected:` section and then `private:` section. If any of thees sections are empty, omit them.
+Your class definition should be divided on 'access' sections in the following order:
+
+1. `public:`
+2. `signals:`
+3. `public slots:`
+4. `protected:`
+5. `protected slots:`
+6. `private:`
+7. `private slots:`
+
+If any of these sections are empty, omit them.
 
 Within each section, the declaration should be in the following order:
 
