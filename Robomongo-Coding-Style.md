@@ -43,7 +43,7 @@ Follow this order:
 
 ### Declaration Order
 
-Your class definition should be divided on 'access' sections in the following order:
+Your class declaration should be divided on 'access' sections in the following order:
 
 1. `public:`
 2. `signals:`
