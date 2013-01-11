@@ -48,10 +48,10 @@ Your class declaration should be divided on 'access' sections in the following o
 1. `public:`
 2. `signals:`
 3. `public slots:`
-4. `protected:`
-5. `protected slots:`
-6. `private:`
-7. `private slots:`
+4. `protected slots:`
+5. `protected:`
+6. `private slots:`
+7. `private:`
 
 If any of these sections are empty, omit them.
 
