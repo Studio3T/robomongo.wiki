@@ -221,19 +221,33 @@ I will refer further to MongoDB output folder as `$MONGO_OUT`.
 
 [Robomongo Deps](https://github.com/paralect/robomongo-deps) is an auxiliary project, that can assist you in building two last libraries: [QJson](http://qjson.sourceforge.net) and [QScintilla](http://www.riverbankcomputing.com/software/qscintilla/intro).
 
-## Prerequisites
+### Prerequisites
 
-1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
+1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system (only required for building QJson)
 
-## Download Robomongo Deps
+### Download Robomongo Deps
 
     $ git clone https://github.com/paralect/robomongo-deps.git
     $ cd robomongo-deps
 
-## Build QJson 
+### Build QJson 
 
     $ cd ./deps/qjson/build
     $ ./build.sh -d
 
-## Explorer QJson output 
+### Explorer QJson output 
 
+<table>
+  <tr>
+    <th>Folder</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><code>deps/qjson/target/debug</code></td>
+    <td>Output for debug version</td>
+  </tr>
+  <tr>
+    <td><code>deps/qjson/target/release</code></td>
+    <td>Output for release version</td>
+  </tr>
+</table>
