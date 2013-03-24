@@ -103,11 +103,11 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
     <th>Description</th>
   </tr>
   <tr>
-    <td>unix-i386-debug</td>
+    <td><code>unix-i386-debug</code></td>
     <td>Linux i386 (x86) compiled libs, with debug symbols</td>
   </tr>
   <tr>
-    <td>unix-i386-release</td>
+    <td><code>unix-i386-release</code></td>
     <td>Linux i386 (x86) compiled libs, release version</td>
   </tr>
   <tr>
