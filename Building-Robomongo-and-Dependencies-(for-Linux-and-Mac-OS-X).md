@@ -297,3 +297,35 @@ I will refer further to specific QJSon output folder as `$QJSON_OUT`
 </table>
 
 I will refer further to specific QScintilla output folder as `$QSCINTILLA_OUT`
+
+### Build scripts for QJson and QScintilla reference
+
+There are three scripts, that can assist in building QJson and QScintilla:
+
+1. build.sh
+2. clean.sh
+3. rebuild.sh
+
+They all accepts the following options:
+
+<table>
+  <tr>
+    <th>Option</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><code>-d</code></td>
+    <td>Build in debug mode</td>
+  </tr>
+  <tr>
+    <td><code>-r</code></td>
+    <td>Build in release mode</td>
+  </tr>
+  <tr>
+    <td><code>-a</code></td>
+    <td>Build both in debug and release modes</td>
+  </tr>
+</table>
+
+<table>
+  
