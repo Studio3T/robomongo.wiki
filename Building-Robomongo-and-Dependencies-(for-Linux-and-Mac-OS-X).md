@@ -191,7 +191,9 @@ There are 6 libraries, that are required by Robomongo:
   </tr>
 </table>
 
-## Example structure 
+## Example `libs` folder structure 
+
+Here is an example of `libs` folder structure. You also can refer to existing `libs` folder in the sources.
 
 <pre>
   libs/
