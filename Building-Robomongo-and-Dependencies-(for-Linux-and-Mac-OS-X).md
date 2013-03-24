@@ -185,6 +185,8 @@ This will build MongoDB in debug mode for x64 processors. Here are the most impo
 
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
 
+We will use 3 compiled libs from MongoDB r2.4.0-rc0: boost, mongoclient and pcre.
+
 ### Explore output 
 
 <table>
@@ -216,6 +218,10 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 </table>
 
 I will refer further to MongoDB output folder as `$MONGO_OUT`.
+
+# Building SpiderMonkey
+
+Now I should prepare you for this terrible step, before I'll continue. Originally Robomongo was built around SpiderMonkey. Starting from MongoDB 2.4.0, JavaScript engine was switched to Google V8, and... MongoDB 2.4.0 doesn't build SpiderMonkey any more. Although we completed transition to MongoDB r2.4.0-rc0, Robomongo still uses SpiderMonkey. Because of this partially completed transition, terrible truth is that we need to compile MongoDB r2.2.0 in order to get compiled libs for SpiderMonkey.
 
 # Building Robomongo Deps libs
 
@@ -276,5 +282,4 @@ I will refer further to specific QJSon output folder as `$QJSON_OUT`
   </tr>
 </table>
 
-I will refer further to specific QJSon output folder as `$QSCINTILLA_OUT`
-
+I will refer further to specific QScintilla output folder as `$QSCINTILLA_OUT`
