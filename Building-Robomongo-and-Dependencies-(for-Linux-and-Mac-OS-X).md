@@ -58,3 +58,20 @@ This will build MongoDB in debug mode for x64 processors. Here are the most impo
 </table>
 
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
+
+### Explore output 
+
+<table>
+  <tr>
+    <th>CPU</th>
+    <th>Path to compiled libs</th>
+  </td>
+  <tr>
+    <td>32-bit build</td>
+    <td>/build/linux2/32</td>
+  </tr>
+  <tr>
+    <td>64-bit build</td>
+    <td>/build/linux2/64</td>
+  </tr>
+</table>
