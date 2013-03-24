@@ -225,7 +225,13 @@ Before I'll continue, I should prepare you for this terrible step. Originally Ro
 
 Build steps are the same as for 2.4.0, just checkout to r2.2.0 revision (do not do this in the same source tree where 2.4.0 sources are, because you'll loose 2.4.0 builds).
 
-    $ git checkout 2.2.0
+    $ git clone git://github.com/mongodb/mongo.git mongo-2.2.0
+    $ cd mongo-2.2.0
+    $ git checkout r2.2.0
+
+Instead of fresh clone, you can just copy existing source tree you used for building 2.4.0. Before checkout to 2.2.0 revision, don't forget to run `git clean -fd` in order to cleanup unversioned files.
+
+Make sure that you execute 2.2.0 build with the same args, as for 2.4.0
 
 # Building Robomongo Deps libs
 
