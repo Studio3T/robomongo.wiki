@@ -183,10 +183,17 @@ There are 6 libraries, that are required by Robomongo:
     <td><code>qjson</code></td>
     <td>QJson library</td>
     <td>robomongo-deps</td>
-  </tr>qscintilla
+  </tr>
   <tr>
     <td><code>qscintilla</code></td>
     <td>QScintilla library</td>
     <td>robomongo-deps</td>
   </tr>
 </table>
+
+## Example structure 
+
+<pre>
+  --
+  -- asdfadf
+</pre>
