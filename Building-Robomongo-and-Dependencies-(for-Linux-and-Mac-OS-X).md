@@ -63,15 +63,23 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 
 <table>
   <tr>
-    <th>CPU</th>
+    <th>Build type</th>
     <th>Path to compiled libs</th>
   </td>
   <tr>
-    <td>32-bit build</td>
+    <td>32-bit debug build</td>
     <td>./build/linux2/32</td>
   </tr>
   <tr>
-    <td>64-bit build</td>
+    <td>32-bit release build</td>
+    <td>./build/linux2/32/release</td>
+  </tr>
+  <tr>
+    <td>64-bit debug build</td>
     <td>./build/linux2/64</td>
+  </tr>
+  <tr>
+    <td>64-bit release build</td>
+    <td>./build/linux2/64/release</td>
   </tr>
 </table>
