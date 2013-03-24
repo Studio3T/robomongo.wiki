@@ -20,12 +20,17 @@ Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on 
 
 ### Build MongoDB
 
-Build all MongoDB projects for x64 processors with debug symbols:
+Build all MongoDB projects:
 
-    $ scons all -j8 --d --64 --mute
+    $ scons all -j8 --d --64
 
-Build all MongoDB projects for x64 processors in release mode:
+This will build MongoDB in debug mode for x64 processors. Here is a most important switches:
 
-    $ scons all -j8 --release --64 --mute
+*--d*: debug build; all this does is turn optimization off
+--dd: debug build with _DEBUG defined (extra asserts, checks, etc.)
+--release
+--32: force 32 bit
+--64: force 64 bit
+--clean: cleans the target specified
 
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
