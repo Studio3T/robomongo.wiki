@@ -64,23 +64,28 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 <table>
   <tr>
     <th>Build type</th>
-    <th>Output folder</th>
+    <th>Linux output folder</th>
+    <th>Mac OS X output folder</th>
   </td>
   <tr>
     <td>32-bit debug build</td>
     <td>./build/linux2/32</td>
+    <td>./build/darwin/32</td>
   </tr>
   <tr>
     <td>32-bit release build</td>
     <td>./build/linux2/32/release</td>
+    <td>./build/darwin/32/release</td>
   </tr>
   <tr>
     <td>64-bit debug build</td>
     <td>./build/linux2/64</td>
+    <td>./build/darwin/64</td>
   </tr>
   <tr>
     <td>64-bit release build</td>
     <td>./build/linux2/64/release</td>
+    <td>./build/darwin/64/release</td>
   </tr>
 </table>
 
