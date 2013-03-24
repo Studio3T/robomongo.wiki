@@ -161,12 +161,32 @@ There are 6 libraries, that are required by Robomongo:
   </tr>
   <tr>
     <td><code>boost</code></td>
-    <td>Boost libs<td>
+    <td>Boost libs</td>
     <td>MongoDB</td>
   </tr>
   <tr>
     <td><code>js</code></td>
-    <td>SpiderMonkey libs<td>
+    <td>SpiderMonkey libs</td>
     <td>MongoDB</td>
+  </tr>
+  <tr>
+    <td><code>mongoclient</code></td>
+    <td>mongoclient library</td>
+    <td>MongoDB</td>
+  </tr>
+  <tr>
+    <td><code>pcre</code></td>
+    <td>PCRE library</td>
+    <td>MongoDB</td>
+  </tr>
+  <tr>
+    <td><code>qjson</code></td>
+    <td>QJson library</td>
+    <td>robomongo-deps</td>
+  </tr>qscintilla
+  <tr>
+    <td><code>qscintilla</code></td>
+    <td>QScintilla library</td>
+    <td>robomongo-deps</td>
   </tr>
 </table>
