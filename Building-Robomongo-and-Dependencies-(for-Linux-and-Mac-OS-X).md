@@ -18,4 +18,14 @@ MongoDB is a main donor of various dependencies for Robomongo. Among them are `b
 
 Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on several MongoDB source files. What's worse is that we also required to do some modifications to this files (you do not need to do any modifications, as long as you stick to currently supported revision - `r2.4.0-rc0`). 
 
-### 
+### Build MongoDB
+
+Build all MongoDB projects for x64 processors with debug symbols:
+
+    $ scons all -j8 --d --64 --mute
+
+Build all MongoDB projects for x64 processors in release mode:
+
+    $ scons all -j8 --release --64 --mute
+
+For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
