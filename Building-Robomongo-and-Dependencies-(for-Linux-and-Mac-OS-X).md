@@ -58,7 +58,7 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
   </tr>
 </table>
 
-I will refer further specific libs folder (i.e. /path/to/libs/mac-amd64-debug) as `$ROBO_LIBS`.
+I will refer further to specific libs folder (i.e. /path/to/libs/mac-amd64-debug) as `$ROBO_LIBS`.
 
 ## Structure of specific `libs` folder (i.e. $ROBO_LIBS)
 
@@ -215,4 +215,8 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
   </tr>
 </table>
 
-I will refer further MongoDB output folder as `$MONGO_OUT`.
+I will refer further to MongoDB output folder as `$MONGO_OUT`.
+
+# Building Robomongo Deps libs
+
+[Robomongo Deps](https://github.com/paralect/robomongo-deps) is an auxiliary project, that can assist you in building two last libraries: [QJson](http://qjson.sourceforge.net) and [QScintilla](http://www.riverbankcomputing.com/software/qscintilla/intro).
