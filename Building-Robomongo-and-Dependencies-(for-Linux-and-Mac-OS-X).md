@@ -92,3 +92,30 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 I will further refer to output folder as `$OUT`.
 
 # Prepare `libs` folder
+
+By default libraries are searched in `libs` folder, right in the root of Robomongo sources. But you can customize this location with build scripts (discussed later).
+
+## Structure of `libs` folder
+
+<table>
+  <tr>
+    <th>Subfolder</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>unix-i386-debug</td>
+    <td>Linux i386 (32-bit) compiled libs, with debug symbols</td>
+  </tr>
+  <tr>
+    <td>unix-i386-release</td>
+    <td>Linux i386 (32-bit) compiled libs, release version</td>
+  </tr>
+  <tr>
+    <td>unix-amd64-debug</td>
+    <td>Mac OS X (64-bit) compiled libs, with debug symbols</td>
+  </tr>
+  <tr>
+    <td>unix-amd64-release</td>
+    <td>Mac OS X (64-bit) compiled libs, release version</td>
+  </tr>
+</table>
