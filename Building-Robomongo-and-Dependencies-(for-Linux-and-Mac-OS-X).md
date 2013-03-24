@@ -9,6 +9,20 @@
       1. [Mac OS X](#libs_folder_mac)
    1. [Structure of specific `libs` folder](#specific_libs)
    1. [Example `libs` folder structure](#specific_libs_example)
+1. [Building MongoDB](#building_mongodb)
+   1. [Prerequisites](#mongodb_prereq)
+   1. [Download MongoDB sources](#mongodb_download)
+   1. [Build MongoDB](#build_mongodb)
+   1. [Explore output](#mongodb_output)
+1. [Building SpiderMonkey](#building_sm)
+1. [Building Robomongo Deps libs](#building_robodeps)
+   1. [Prerequisites](#robodeps_prereq)
+   1. [Download Robomongo Deps](#robodeps_download)
+   1. [Build QJson](#build_qjson)
+   1. [Explore QJson output](#qjson_out)
+   1. [Build QScintilla](#build_qsci)
+   1. [Explore QScintilla output](#qsci_out)
+   1. [QJson and QScintilla build scripts reference](#qsci_and_qjson_scripts)
 
 
 # <a name="intro"></a>Introduction
@@ -143,15 +157,15 @@ Here is an example of `libs` folder structure. You also can refer to existing `l
      |- ...
 </pre>
 
-# Building MongoDB
+# <a name="building_mongodb"></a>Building MongoDB
 
 MongoDB is a main donor of various dependencies for Robomongo. Among them are `boost`, `SpiderMonkey`, `mongoclient` and `PCRE`.
 
-### Prerequisites
+### <a name="mongodb_prereq"></a>Prerequisites
 
 1. [SCons](http://www.scons.org) &mdash; software construction tool
 
-### Download MongoDB sources
+### <a name="mongodb_download"></a>Download MongoDB sources
 
     $ git clone git://github.com/mongodb/mongo.git
     $ cd mongo
@@ -159,7 +173,7 @@ MongoDB is a main donor of various dependencies for Robomongo. Among them are `b
 
 Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on several MongoDB source files. What's worse is that we also required to do some modifications to this files (you do not need to do any modifications, as long as you stick to currently supported revision - `r2.4.0-rc0`). 
 
-### Build MongoDB
+### <a name="build_mongodb"></a>Build MongoDB
 
 Build all MongoDB projects:
 
@@ -202,7 +216,7 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 
 We will use 3 compiled libs from MongoDB r2.4.0-rc0: boost, mongoclient and pcre.
 
-### Explore output 
+### <a name="mongodb_output"></a>Explore output 
 
 <table>
   <tr>
@@ -234,7 +248,7 @@ We will use 3 compiled libs from MongoDB r2.4.0-rc0: boost, mongoclient and pcre
 
 I will refer further to MongoDB output folder as `$MONGO_OUT`.
 
-# Building SpiderMonkey
+# <a name="building_sm"></a>Building SpiderMonkey
 
 Before I'll continue, I should prepare you for this terrible step. Originally Robomongo was built around SpiderMonkey. Starting from MongoDB 2.4.0, JavaScript engine was switched to Google V8, and... MongoDB 2.4.0 doesn't build SpiderMonkey any more. Although we completed transition to MongoDB r2.4.0-rc0, Robomongo still uses SpiderMonkey. Because of this partially completed transition, terrible truth is that we need to compile MongoDB 2.2.0 in order to get compiled libs for SpiderMonkey. 
 
@@ -250,25 +264,25 @@ Make sure that you execute 2.2.0 build with the same args, as for 2.4.0
 
 For sure, you can build SpiderMonkey by yourself or take somewhere prebuild binaries. But MongoDB SCons script will ensure, that all correct #defines and switches were used &mdash; a bit safer way to compile SpiderMonkey for Robomongo. (Maybe MongoDB's SConstruct has special target to build SpiderMonkey only?)
 
-# Building Robomongo Deps libs
+# <a name="building_robodeps"></a>Building Robomongo Deps libs
 
 [Robomongo Deps](https://github.com/paralect/robomongo-deps) is an auxiliary project, that can assist you in building two last libraries: [QJson](http://qjson.sourceforge.net) and [QScintilla](http://www.riverbankcomputing.com/software/qscintilla/intro).
 
-### Prerequisites
+### <a name="robodeps_prereq"></a>Prerequisites
 
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system (only required for building QJson)
 
-### Download Robomongo Deps
+### <a name="robodeps_download"></a>Download Robomongo Deps
 
     $ git clone https://github.com/paralect/robomongo-deps.git
     $ cd robomongo-deps
 
-### Build QJson 
+### <a name="build_qjson"></a>Build QJson 
 
     $ cd ./deps/qjson/build
     $ ./build.sh -d
 
-### Explore QJson output 
+### <a name="qjson_out"></a>Explore QJson output 
 
 <table>
   <tr>
@@ -287,12 +301,12 @@ For sure, you can build SpiderMonkey by yourself or take somewhere prebuild bina
 
 I will refer further to specific QJSon output folder as `$QJSON_OUT`
 
-### Build QScintilla
+### <a name="build_qsci"></a>Build QScintilla
 
     $ cd ./deps/qscintilla/build
     $ ./build.sh -d
 
-### Explore QScintilla output 
+### <a name="qsci_out"></a>Explore QScintilla output 
 
 <table>
   <tr>
@@ -311,9 +325,9 @@ I will refer further to specific QJSon output folder as `$QJSON_OUT`
 
 I will refer further to specific QScintilla output folder as `$QSCINTILLA_OUT`
 
-### Build scripts for QJson and QScintilla reference
+### <a name="qsci_and_qjson_scripts"></a>QJson and QScintilla build scripts reference for 
 
-There are three scripts, that can assist in building QJson and QScintilla:
+QJson project uses CMake, QScintilla uses QMake. You are free to use them directly in order to build QJson or QScintilla. But there are three scripts, that can assist you in building QJson and QScintilla:
 
 1. `build.sh`
 2. `clean.sh`
