@@ -89,7 +89,7 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
   </tr>
 </table>
 
-I will further refer to output folder as `$OUT`.
+I will refer further MongoDB output folder as `$MONGO_OUT`.
 
 # Prepare `libs` folder
 
@@ -146,3 +146,5 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
     <td>Mac OS X AMD64 (x86_64) compiled libs, release version</td>
   </tr>
 </table>
+
+I will refer further particular lib folder (i.e. /path/to/libs/mac-amd64-debug) as `$ROBO_LIBS`.
