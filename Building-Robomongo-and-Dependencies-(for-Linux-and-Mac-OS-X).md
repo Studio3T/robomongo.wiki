@@ -1,16 +1,29 @@
 (work in progress...)
 
+### Table of Contents
+
+1. [Introduction](#intro)
+1. [Prepare `libs` folder](#prepare_libs)
+   1. [Structure of `libs` folder](#libs_folder)
+      1. [Linux](#libs_folder_linux)
+      1. [Mac OS X](#libs_folder_mac)
+   1. [Structure of specific `libs` folder](#specific_libs)
+   1. [Example `libs` folder structure](#specific_libs_example)
+
+
+# <a name="intro"></a>Introduction
+
 Right now there is no single build script or makefile to build Robomongo. I'm going to document current manual process that is used to build Robomongo from scratch, in order to provide community with overview of currently required steps to build Robomongo. I'm also hoping that this process will be improved in the same way as MongoDB did starting from 2.0 (before 2.0 several dependencies were required to be built separately, like boost and SpiderMonkey).
 
 This steps can be used as a reference to implement automated build script. Because 4 from 6 dependencies that are used by Robomongo are taken from MongoDB, it seems natural to use SCons as a construction tool.
 
-# Prepare `libs` folder
+# <a name="prepare_libs"></a>Prepare `libs` folder
 
 By default libraries are searched in `libs` folder, right in the root of Robomongo sources. But you can customize this location with build scripts (discussed later).
 
-## Structure of `libs` folder
+## <a name="libs_folder"></a>Structure of `libs` folder
 
-### Linux
+### <a name="libs_folder_linux"></a>Linux
 
 <table>
   <tr>
@@ -35,7 +48,7 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
   </tr>
 </table>
 
-### Mac OS X
+### <a name="libs_folder_mac"></a>Mac OS X
 
 <table>
   <tr>
@@ -62,7 +75,7 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
 
 I will refer further to specific libs folder (i.e. /path/to/libs/mac-amd64-debug) as `$ROBO_LIBS`.
 
-## Structure of specific `libs` folder (i.e. $ROBO_LIBS)
+## <a name="specific_libs"></a>Structure of specific `libs` folder (i.e. $ROBO_LIBS)
 
 There are 6 libraries, that are required by Robomongo:
 
@@ -104,7 +117,7 @@ There are 6 libraries, that are required by Robomongo:
   </tr>
 </table>
 
-## Example `libs` folder structure 
+## <a name="specific_libs_example"></a>Example `libs` folder structure 
 
 Here is an example of `libs` folder structure. You also can refer to existing `libs` folder in the sources.
 
