@@ -24,7 +24,7 @@ Build all MongoDB projects:
 
     $ scons all -j8 --d --64
 
-This will build MongoDB in debug mode for x64 processors. Here is a most important switches:
+This will build MongoDB in debug mode for x64 processors. Here are the most important switches:
 
 <table>
   <tr>
