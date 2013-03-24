@@ -97,6 +97,8 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
 
 ## Structure of `libs` folder
 
+### Linux
+
 <table>
   <tr>
     <th>Subfolder</th>
@@ -111,12 +113,21 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
     <td>Linux i386 (x86) compiled libs, release version</td>
   </tr>
   <tr>
-    <td>unix-amd64-debug</td>
+    <td><code>unix-amd64-debug</code></td>
     <td>Linux AMD64 (x86_64) compiled libs, with debug symbols</td>
   </tr>
   <tr>
     <td>unix-amd64-release</td>
     <td>Linux AMD64 (x86_64) compiled libs, release version</td>
+  </tr>
+</table>
+
+### Mac OS X
+
+<table>
+  <tr>
+    <th>Subfolder</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>mac-i386-debug</td>
