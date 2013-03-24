@@ -117,7 +117,7 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
     <td>Linux AMD64 (x86_64) compiled libs, with debug symbols</td>
   </tr>
   <tr>
-    <td>unix-amd64-release</td>
+    <td><code>unix-amd64-release</code></td>
     <td>Linux AMD64 (x86_64) compiled libs, release version</td>
   </tr>
 </table>
@@ -130,19 +130,19 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
     <th>Description</th>
   </tr>
   <tr>
-    <td>mac-i386-debug</td>
+    <td><code>mac-i386-debug</code></td>
     <td>Mac OS X i386 (x86) compiled libs, with debug symbols</td>
   </tr>
   <tr>
-    <td>mac-i386-release</td>
+    <td><code>mac-i386-release</code></td>
     <td>Mac OS X i386 (x86) compiled libs, release version</td>
   </tr>
   <tr>
-    <td>mac-amd64-debug</td>
+    <td><code>mac-amd64-debug</code></td>
     <td>Mac OS X AMD64 (x86_64) compiled libs, with debug symbols</td>
   </tr>
   <tr>
-    <td>mac-amd64-release</td>
+    <td><code>mac-amd64-release</code></td>
     <td>Mac OS X AMD64 (x86_64) compiled libs, release version</td>
   </tr>
 </table>
