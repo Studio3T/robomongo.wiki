@@ -29,7 +29,7 @@
 
 Right now there is no single build script or makefile to build Robomongo. Build process is hard and cumbersome. I'm going to document current manual process that is used to build Robomongo from scratch, in order to provide community with overview of currently required steps to build Robomongo. I'm also hoping that this process will be improved in the same way as MongoDB did starting from 2.0 (before 2.0 several dependencies were required to be built separately, like boost and SpiderMonkey).
 
-This steps can be used as a reference to implement automated build script. Because 4 from 6 dependencies that are used by Robomongo are taken from MongoDB, it seems natural to use SCons as a construction tool.
+This steps can be used as a reference to implement automated build script. Because 4 from 6 dependencies that are used by Robomongo are taken from MongoDB, it seems natural to use SCons as a construction tool. I'm not familiar very much with SCons, help from community would be very nice.
 
 # <a name="prepare_libs"></a>Prepare `libs` folder
 
