@@ -6,6 +6,10 @@ MongoDB is a main donor of various dependencies for Robomongo. Among them are `b
 
 # Building MongoDB
 
+### Prerequisites
+
+1. SCons [www.scons.org] 
+
 ### Download MongoDB sources
 
     $ git clone git://github.com/mongodb/mongo.git
@@ -14,3 +18,4 @@ MongoDB is a main donor of various dependencies for Robomongo. Among them are `b
 
 Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on several MongoDB source files. What's worse is that we also required to do some modifications to this files (you do not need to do any modifications, as long as you stick to currently supported revision - `r2.4.0-rc0`). 
 
+### 
