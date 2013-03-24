@@ -90,3 +90,5 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 </table>
 
 I will further refer to output folder as `$OUT`.
+
+# Prepare `libs` folder
