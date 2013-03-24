@@ -325,7 +325,7 @@ I will refer further to specific QJSon output folder as `$QJSON_OUT`
 
 I will refer further to specific QScintilla output folder as `$QSCINTILLA_OUT`
 
-### <a name="qsci_and_qjson_scripts"></a>QJson and QScintilla build scripts reference for 
+### <a name="qsci_and_qjson_scripts"></a>QJson and QScintilla build scripts reference
 
 QJson project uses CMake, QScintilla uses QMake. You are free to use them directly in order to build QJson or QScintilla. But there are three scripts, that can assist you in building QJson and QScintilla:
 
