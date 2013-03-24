@@ -306,7 +306,7 @@ There are three scripts, that can assist in building QJson and QScintilla:
 2. clean.sh
 3. rebuild.sh
 
-They all accepts the following options:
+They are all accept the following options:
 
 <table>
   <tr>
@@ -315,17 +315,21 @@ They all accepts the following options:
   </tr>
   <tr>
     <td><code>-d</code></td>
-    <td>Build in debug mode</td>
+    <td>Build/Clean debug version</td>
   </tr>
   <tr>
     <td><code>-r</code></td>
-    <td>Build in release mode</td>
+    <td>Build/Clean release version</td>
   </tr>
   <tr>
     <td><code>-a</code></td>
-    <td>Build both in debug and release modes</td>
+    <td>Build/Clean both debug and release versions</td>
   </tr>
 </table>
 
-<table>
+`rebuild.sh` is a simple shortcut for:
+
+    $ ./clean.sh <ARGS>
+    $ ./build.sh <ARGS>
+
   
