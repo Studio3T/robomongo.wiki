@@ -2,95 +2,6 @@
 
 Right now there is no single build script or makefile to build Robomongo. I'm going to document current manual process that is used to build Robomongo from scratch, in order to provide community with overview of currently required steps to build Robomongo. I'm also hoping that this process will be improved in the same way as MongoDB did starting from 2.0 (before 2.0 many dependencies were required to be built separately, like boost and SpiderMonkey).
 
-MongoDB is a main donor of various dependencies for Robomongo. Among them are `boost`, `SpiderMonkey`, `mongoclient` and `PCRE`. 
-
-# Building MongoDB
-
-### Prerequisites
-
-1. [SCons](http://www.scons.org) &mdash; software construction tool
-
-### Download MongoDB sources
-
-    $ git clone git://github.com/mongodb/mongo.git
-    $ cd mongo
-    $ git checkout r2.4.0-rc0
-
-Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on several MongoDB source files. What's worse is that we also required to do some modifications to this files (you do not need to do any modifications, as long as you stick to currently supported revision - `r2.4.0-rc0`). 
-
-### Build MongoDB
-
-Build all MongoDB projects:
-
-    $ scons all -j8 --d --64
-
-This will build MongoDB in debug mode for x64 processors. Here are the most important switches:
-
-<table>
-  <tr>
-    <td><code>--d</code></td>
-    <td>debug build; all this does is turn optimization off</td>
-  </tr>
-  <tr>
-    <td><code>--dd</code></td>
-    <td>debug build with _DEBUG defined (extra asserts, checks, etc.)</td>
-  </tr>
-  <tr>
-    <td><code>--release</code></td>
-    <td>release build</td>
-  </tr>
-  <tr>
-    <td><code>--32</code></td>
-    <td>force 32 bit</td>
-  </tr>
-  <tr>
-    <td><code>--64</code></td>
-    <td>force 64 bit</td>
-  </tr>
-  <tr>
-    <td><code>--clean</code></td>
-    <td>cleans the target specified</td>
-  </tr> 
-  <tr>
-    <td><code>-j(NUM)</code></td>
-    <td>number of jobs used to perform build. Make it equal to number of CPU cores you have</td>
-  </tr> 
-</table>
-
-For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
-
-### Explore output 
-
-<table>
-  <tr>
-    <th>Build type</th>
-    <th>Linux output folder</th>
-    <th>Mac OS X output folder</th>
-  </td>
-  <tr>
-    <td>32-bit debug build</td>
-    <td>./build/linux2/32</td>
-    <td>./build/darwin/32</td>
-  </tr>
-  <tr>
-    <td>32-bit release build</td>
-    <td>./build/linux2/32/release</td>
-    <td>./build/darwin/32/release</td>
-  </tr>
-  <tr>
-    <td>64-bit debug build</td>
-    <td>./build/linux2/64</td>
-    <td>./build/darwin/64</td>
-  </tr>
-  <tr>
-    <td>64-bit release build</td>
-    <td>./build/linux2/64/release</td>
-    <td>./build/darwin/64/release</td>
-  </tr>
-</table>
-
-I will refer further MongoDB output folder as `$MONGO_OUT`.
-
 # Prepare `libs` folder
 
 By default libraries are searched in `libs` folder, right in the root of Robomongo sources. But you can customize this location with build scripts (discussed later).
@@ -216,3 +127,92 @@ Here is an example of `libs` folder structure. You also can refer to existing `l
   |- unix-i386-release/
      |- ...
 </pre>
+
+# Building MongoDB
+
+MongoDB is a main donor of various dependencies for Robomongo. Among them are `boost`, `SpiderMonkey`, `mongoclient` and `PCRE`.
+
+### Prerequisites
+
+1. [SCons](http://www.scons.org) &mdash; software construction tool
+
+### Download MongoDB sources
+
+    $ git clone git://github.com/mongodb/mongo.git
+    $ cd mongo
+    $ git checkout r2.4.0-rc0
+
+Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on several MongoDB source files. What's worse is that we also required to do some modifications to this files (you do not need to do any modifications, as long as you stick to currently supported revision - `r2.4.0-rc0`). 
+
+### Build MongoDB
+
+Build all MongoDB projects:
+
+    $ scons all -j8 --d --64
+
+This will build MongoDB in debug mode for x64 processors. Here are the most important switches:
+
+<table>
+  <tr>
+    <td><code>--d</code></td>
+    <td>debug build; all this does is turn optimization off</td>
+  </tr>
+  <tr>
+    <td><code>--dd</code></td>
+    <td>debug build with _DEBUG defined (extra asserts, checks, etc.)</td>
+  </tr>
+  <tr>
+    <td><code>--release</code></td>
+    <td>release build</td>
+  </tr>
+  <tr>
+    <td><code>--32</code></td>
+    <td>force 32 bit</td>
+  </tr>
+  <tr>
+    <td><code>--64</code></td>
+    <td>force 64 bit</td>
+  </tr>
+  <tr>
+    <td><code>--clean</code></td>
+    <td>cleans the target specified</td>
+  </tr> 
+  <tr>
+    <td><code>-j(NUM)</code></td>
+    <td>number of jobs used to perform build. Make it equal to number of CPU cores you have</td>
+  </tr> 
+</table>
+
+For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
+
+### Explore output 
+
+<table>
+  <tr>
+    <th>Build type</th>
+    <th>Linux output folder</th>
+    <th>Mac OS X output folder</th>
+  </td>
+  <tr>
+    <td>32-bit debug build</td>
+    <td>./build/linux2/32</td>
+    <td>./build/darwin/32</td>
+  </tr>
+  <tr>
+    <td>32-bit release build</td>
+    <td>./build/linux2/32/release</td>
+    <td>./build/darwin/32/release</td>
+  </tr>
+  <tr>
+    <td>64-bit debug build</td>
+    <td>./build/linux2/64</td>
+    <td>./build/darwin/64</td>
+  </tr>
+  <tr>
+    <td>64-bit release build</td>
+    <td>./build/linux2/64/release</td>
+    <td>./build/darwin/64/release</td>
+  </tr>
+</table>
+
+I will refer further MongoDB output folder as `$MONGO_OUT`.
