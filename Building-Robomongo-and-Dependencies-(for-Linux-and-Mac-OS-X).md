@@ -32,23 +32,23 @@ This will build MongoDB in debug mode for x64 processors. Here is a most importa
     <td>debug build; all this does is turn optimization off</td>
   </tr>
   <tr>
-    <td>`--dd`</td>
+    <td><code>--dd</code></td>
     <td>debug build with _DEBUG defined (extra asserts, checks, etc.)</td>
   </tr>
   <tr>
-    <td>`--release`</td>
+    <td><code>--release</code></td>
     <td>release build</td>
   </tr>
   <tr>
-    <td>`--32`</td>
+    <td><code>--32</code></td>
     <td>force 32 bit</td>
   </tr>
   <tr>
-    <td>`--64`</td>
+    <td><code>--64</code></td>
     <td>force 64 bit</td>
   </tr>
   <tr>
-    <td>`--clean`</td>
+    <td><code>--clean</code></td>
     <td>cleans the target specified</td>
   </tr> 
 </table>
