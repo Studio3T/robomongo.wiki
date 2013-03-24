@@ -53,7 +53,7 @@ This will build MongoDB in debug mode for x64 processors. Here is a most importa
   </tr> 
   <tr>
     <td><code>-j(NUM)</code></td>
-    <td>number of jobs used to perform build. Make it equal to number CPU you have</td>
+    <td>number of jobs used to perform build. Make it equal to number of CPU cores you have</td>
   </tr> 
 </table>
 
