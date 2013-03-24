@@ -211,4 +211,8 @@ Here is an example of `libs` folder structure. You also can refer to existing `l
      |- pcre/
      |- qjson/
      |- qscintilla/
+  |- unix-i386-debug/
+     |- ...
+  |- unix-i386-release/
+     |- ...
 </pre>
