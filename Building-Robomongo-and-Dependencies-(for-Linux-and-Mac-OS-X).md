@@ -194,19 +194,19 @@ There are 6 libraries, that are required by Robomongo:
 ## Example structure 
 
 <pre>
-  libs
-  |- unix-amd64-debug
-     |- boost
-     |- js
-     |- mongoclient
-     |- pcre
-     |- qjson
-     |- qscintilla
-  |- unix-amd64-release
-     |- boost
-     |- js
-     |- mongoclient
-     |- pcre
-     |- qjson
-     |- qscintilla
+  /libs
+  |- /unix-amd64-debug
+     |- /boost
+     |- /js
+     |- /mongoclient
+     |- /pcre
+     |- /qjson
+     |- /qscintilla
+  |- /unix-amd64-release
+     |- /boost
+     |- /js
+     |- /mongoclient
+     |- /pcre
+     |- /qjson
+     |- /qscintilla
 </pre>
