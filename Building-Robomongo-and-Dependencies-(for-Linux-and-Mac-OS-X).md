@@ -83,3 +83,5 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
     <td>./build/linux2/64/release</td>
   </tr>
 </table>
+
+I will further refer to output folder as `$OUT`.
