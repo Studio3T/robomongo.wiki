@@ -26,7 +26,7 @@ Build all MongoDB projects:
 
 This will build MongoDB in debug mode for x64 processors. Here is a most important switches:
 
-*--d*: debug build; all this does is turn optimization off
+**--d**: debug build; all this does is turn optimization off </br>
 --dd: debug build with _DEBUG defined (extra asserts, checks, etc.)
 --release
 --32: force 32 bit
