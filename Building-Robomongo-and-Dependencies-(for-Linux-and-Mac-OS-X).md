@@ -147,4 +147,26 @@ By default libraries are searched in `libs` folder, right in the root of Robomon
   </tr>
 </table>
 
-I will refer further particular lib folder (i.e. /path/to/libs/mac-amd64-debug) as `$ROBO_LIBS`.
+I will refer further specific libs folder (i.e. /path/to/libs/mac-amd64-debug) as `$ROBO_LIBS`.
+
+## Structure of specific `libs` folder (i.e. $ROBO_LIBS)
+
+There are 6 libraries, that are required by Robomongo:
+
+<table>
+  <tr>
+    <th>Subfolder</th>
+    <th>Project</th>
+    <th>Donor of compiled libs</th>
+  </tr>
+  <tr>
+    <td><code>boost</code></td>
+    <td>Boost libs<td>
+    <td>MongoDB</td>
+  </tr>
+  <tr>
+    <td><code>js</code></td>
+    <td>SpiderMonkey libs<td>
+    <td>MongoDB</td>
+  </tr>
+</table>
