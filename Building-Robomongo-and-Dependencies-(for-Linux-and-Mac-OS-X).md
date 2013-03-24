@@ -235,7 +235,7 @@ I will refer further to MongoDB output folder as `$MONGO_OUT`.
     $ cd ./deps/qjson/build
     $ ./build.sh -d
 
-### Explorer QJson output 
+### Explore QJson output 
 
 <table>
   <tr>
@@ -251,3 +251,30 @@ I will refer further to MongoDB output folder as `$MONGO_OUT`.
     <td>Output for release version</td>
   </tr>
 </table>
+
+I will refer further to specific QJSon output folder as `$QJSON_OUT`
+
+### Build QScintilla
+
+    $ cd ./deps/qscintilla/build
+    $ ./build.sh -d
+
+### Explore QScintilla output 
+
+<table>
+  <tr>
+    <th>Folder</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><code>deps/qscintilla/target/debug</code></td>
+    <td>Output for debug version</td>
+  </tr>
+  <tr>
+    <td><code>deps/qscintilla/target/release</code></td>
+    <td>Output for release version</td>
+  </tr>
+</table>
+
+I will refer further to specific QJSon output folder as `$QSCINTILLA_OUT`
+
