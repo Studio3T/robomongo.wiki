@@ -68,10 +68,10 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
   </td>
   <tr>
     <td>32-bit build</td>
-    <td>/build/linux2/32</td>
+    <td>./build/linux2/32</td>
   </tr>
   <tr>
     <td>64-bit build</td>
-    <td>/build/linux2/64</td>
+    <td>./build/linux2/64</td>
   </tr>
 </table>
