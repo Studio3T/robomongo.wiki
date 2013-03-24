@@ -28,7 +28,7 @@ This will build MongoDB in debug mode for x64 processors. Here is a most importa
 
 <table>
   <tr>
-    <td>`--d`</td>
+    <td><code>--d</code></td>
     <td>debug build; all this does is turn optimization off</td>
   </tr>
   <tr>
