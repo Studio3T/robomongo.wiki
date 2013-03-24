@@ -8,7 +8,7 @@ MongoDB is a main donor of various dependencies for Robomongo. Among them are `b
 
 ### Prerequisites
 
-1. SCons [www.scons.org] 
+1. [SCons](http://www.scons.org)
 
 ### Download MongoDB sources
 
