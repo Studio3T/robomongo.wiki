@@ -51,6 +51,10 @@ This will build MongoDB in debug mode for x64 processors. Here is a most importa
     <td><code>--clean</code></td>
     <td>cleans the target specified</td>
   </tr> 
+  <tr>
+    <td><code>-j(NUM)</code></td>
+    <td>number of jobs used to perform build. Make it equal to number CPU you have</td>
+  </tr> 
 </table>
 
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
