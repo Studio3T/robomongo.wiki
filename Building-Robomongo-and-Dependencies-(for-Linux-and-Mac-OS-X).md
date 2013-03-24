@@ -28,14 +28,29 @@ This will build MongoDB in debug mode for x64 processors. Here is a most importa
 
 <table>
   <tr>
-    <td>**--d**: debug build; all this does is turn optimization off</td>
+    <td>`--d`</td>
+    <td>debug build; all this does is turn optimization off</td>
   </tr>
+  <tr>
+    <td>`--dd`</td>
+    <td>debug build with _DEBUG defined (extra asserts, checks, etc.)</td>
+  </tr>
+  <tr>
+    <td>`--release`</td>
+    <td>release build</td>
+  </tr>
+  <tr>
+    <td>`--32`</td>
+    <td>force 32 bit</td>
+  </tr>
+  <tr>
+    <td>`--64`</td>
+    <td>force 64 bit</td>
+  </tr>
+  <tr>
+    <td>`--clean`</td>
+    <td>cleans the target specified</td>
+  </tr> 
 </table>
-
---dd: debug build with _DEBUG defined (extra asserts, checks, etc.)
---release
---32: force 32 bit
---64: force 64 bit
---clean: cleans the target specified
 
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
