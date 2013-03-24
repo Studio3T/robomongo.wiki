@@ -302,9 +302,9 @@ I will refer further to specific QScintilla output folder as `$QSCINTILLA_OUT`
 
 There are three scripts, that can assist in building QJson and QScintilla:
 
-1. build.sh
-2. clean.sh
-3. rebuild.sh
+1. `build.sh`
+2. `clean.sh`
+3. `rebuild.sh`
 
 They are all accept the following options:
 
