@@ -64,7 +64,7 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 <table>
   <tr>
     <th>Build type</th>
-    <th>Path to compiled libs</th>
+    <th>Output folder</th>
   </td>
   <tr>
     <td>32-bit debug build</td>
