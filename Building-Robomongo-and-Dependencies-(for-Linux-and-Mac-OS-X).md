@@ -390,6 +390,16 @@ Now, when you have all 6 libraries successfully compiled, it is time to package 
     <td><code>$MONGO_OUT/third_party/js-1.7/libjs.a</code></td>
     <td><code>$ROBO_LIBS/js/libjs.a</code></td>
   </tr>
+  <tr>
+    <td>Robomongo Deps</td>
+    <td><code>$QJSON_OUT/lib/libqjson.so.*</code></td>
+    <td><code>$ROBO_LIBS/qjson/libqjson.so.*</code></td>
+  </tr>
+  <tr>
+    <td>Robomongo Deps</td>
+    <td><code>$QSCINTILLA_OUT/libqscintilla2.so.*</code></td>
+    <td><code>$ROBO_LIBS/qscintilla/libqscintilla2.so.*</code></td>
+  </tr>
 </table>
 
 
