@@ -351,22 +351,27 @@ Now, when you have all 6 libraries successfully compiled, it is time to package 
 
 <table>
   <tr>
+    <th>Donor</th>
     <th>From</th>
     <th>To</th>
   </tr>
   <tr>
+    <td>MongoDB (r2.4.0-rc0)</td>
     <td><code>$MONGO_OUT/third_party/boost/libboost_filesystem.a</code></td>
     <td><code>$ROBO_LIBS/boost/libboost_filesystem.a</code></td>
   </tr>
   <tr>
+    <td>MongoDB (r2.4.0-rc0)</td>
     <td><code>$MONGO_OUT/third_party/boost/libboost_program_options.a</code></td>
     <td><code>$ROBO_LIBS/boost/libboost_program_options.a</code></td>
   </tr>
   <tr>
+    <td>MongoDB (r2.4.0-rc0)</td>
     <td><code>$MONGO_OUT/third_party/boost/libboost_system.a</code></td>
     <td><code>$ROBO_LIBS/boost/libboost_system.a</code></td>
   </tr>
   <tr>
+    <td>MongoDB (r2.4.0-rc0)</td>
     <td><code>$MONGO_OUT/third_party/boost/libboost_thread.a</code></td>
     <td><code>$ROBO_LIBS/boost/libboost_thread.a</code></td>
   </tr>
