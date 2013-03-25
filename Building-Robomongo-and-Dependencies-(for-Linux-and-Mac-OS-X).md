@@ -326,19 +326,19 @@ They are all accept the following options:
   </tr>
   <tr>
     <td><code>deps/qjson/target/debug</code></td>
-    <td>Output for debug version</td>
+    <td>QJson output for debug version</td>
   </tr>
   <tr>
     <td><code>deps/qjson/target/release</code></td>
-    <td>Output for release version</td>
+    <td>QJson output for release version</td>
   </tr>
   <tr>
     <td><code>deps/qscintilla/target/debug</code></td>
-    <td>Output for debug version</td>
+    <td>QScintilla output for debug version</td>
   </tr>
   <tr>
     <td><code>deps/qscintilla/target/release</code></td>
-    <td>Output for release version</td>
+    <td>QScintilla output for release version</td>
   </tr>
 </table>
 
