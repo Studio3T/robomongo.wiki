@@ -375,6 +375,21 @@ Now, when you have all 6 libraries successfully compiled, it is time to package 
     <td><code>$MONGO_OUT/third_party/boost/libboost_thread.a</code></td>
     <td><code>$ROBO_LIBS/boost/libboost_thread.a</code></td>
   </tr>
+  <tr>
+    <td>MongoDB (r2.4.0-rc0)</td>
+    <td><code>$MONGO_OUT/client_build/libmongoclient.a</code></td>
+    <td><code>$ROBO_LIBS/mongoclient/libmongoclient.a</code></td>
+  </tr>
+  <tr>
+    <td>MongoDB (r2.4.0-rc0)</td>
+    <td><code>$MONGO_OUT/third_party/pcre-8.30/libpcrecpp.a</code></td>
+    <td><code>$ROBO_LIBS/pcre/libpcrecpp.a</code></td>
+  </tr>
+  <tr>
+    <td>MongoDB (r2.2.0)</td>
+    <td><code>$MONGO_OUT/third_party/js-1.7/libjs.a</code></td>
+    <td><code>$ROBO_LIBS/js/libjs.a</code></td>
+  </tr>
 </table>
 
 
