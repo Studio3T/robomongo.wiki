@@ -21,7 +21,11 @@
    1. [Build all Robomongo Deps](#robodeps_build)
    1. [Build scripts reference](#robodeps_scripts)
    1. [Explore output](#robodeps_out)
-
+1. [Picking dependencies](#picking_deps)
+1. [Building Robomongo](#building_robo)
+   1. [Prerequisites](#robo_prereq)
+   1. [Build Robomongo](#robo_build)
+   1. [Run Robomongo](#robo_run)
 
 # <a name="intro"></a>Introduction
 
@@ -456,7 +460,7 @@ There are two auxiliary scripts: `clean.sh` and `rebuild.sh`. They all accepts t
     $ ./clean.sh <ARGS>
     $ ./build.sh <ARGS>
 
-### <a name="robo_out">Explore output 
+### <a name="robo_out"></a>Explore output 
 
 <table>
   <tr>
@@ -475,6 +479,6 @@ There are two auxiliary scripts: `clean.sh` and `rebuild.sh`. They all accepts t
 
 I will refer to Robomongo output folder as `$ROBO_OUT`.
 
-### <a name="robo_run">Run Robomongo
+### <a name="robo_run"></a>Run Robomongo
 
 There is a `run.sh` file in `$ROBO_OUT/app/out` folder. It will add to `LD_LIBRARY_PATH` (or `DYLD_LIBRARY_PATH`) current directory. Execute this file in order to run Robomongo.
