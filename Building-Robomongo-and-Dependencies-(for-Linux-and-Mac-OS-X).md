@@ -442,11 +442,13 @@ Supported options:
   <tr>
     <td><code>-l</code></td>
     <td>
-      Path to `libs` folder (that contains your `$ROBO_LIBS` folder)<br />
-      If not specified, `./libs` folder will be used, that is in the root of the project.
+      Path to <code>libs</code> folder (that contains your <code>$ROBO_LIBS</code> folder)<br />
+      If not specified, <code>./libs</code> folder will be used, that is in the root of the project.
     </td>
   </tr>
 </table>
+
+There are two auxiliary scripts: `clean.sh` and `rebuild.sh`. They all accepts the same options, as `build.sh`.
 
 `rebuild.sh` is a simple shortcut for:
 
