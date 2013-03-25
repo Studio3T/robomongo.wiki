@@ -5,8 +5,6 @@
 1. [Introduction](#intro)
 1. [Prepare `libs` folder](#prepare_libs)
     1.1. [Structure of `libs` folder](#libs_folder)
-      1. [Linux](#libs_folder_linux)
-      1. [Mac OS X](#libs_folder_mac)
     1.1. [Structure of specific `libs` folder](#specific_libs)
     1.1. [Example `libs` folder structure](#specific_libs_example)
 1. [Building MongoDB](#building_mongodb)
