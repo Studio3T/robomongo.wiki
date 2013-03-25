@@ -248,7 +248,7 @@ I will refer further to MongoDB output folder as `$MONGO_OUT`.
 
 # <a name="building_sm"></a>Building SpiderMonkey
 
-Before I'll continue, I should prepare you for this terrible step. Originally Robomongo was built around SpiderMonkey. Starting from MongoDB 2.4.0, JavaScript engine was switched to Google V8, and... MongoDB 2.4.0 doesn't build SpiderMonkey any more. Although we completed transition to MongoDB r2.4.0-rc0, Robomongo still uses SpiderMonkey. Because of this partially completed transition, terrible truth is that we need to compile MongoDB 2.2.0 in order to get compiled libs for SpiderMonkey. 
+Before I'll continue, I should prepare you for this terrible step. Originally Robomongo was built around SpiderMonkey. Starting from MongoDB 2.4.0, JavaScript engine was switched to Google V8, and... MongoDB 2.4.0 doesn't build SpiderMonkey any more. Although we completed transition to MongoDB r2.4.0-rc0, Robomongo still uses SpiderMonkey. Because of this partially completed transition, terrible truth is that we need to compile MongoDB 2.2.0 in order to get compiled libs for SpiderMonkey (this is at least how we done this - your advises are welcome!).  
 
 Build steps are the same as for 2.4.0, just checkout to r2.2.0 revision (do not do this in the same source tree where 2.4.0 sources are, because you'll loose 2.4.0 builds).
 
