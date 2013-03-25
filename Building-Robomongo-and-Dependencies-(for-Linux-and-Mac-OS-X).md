@@ -4,9 +4,9 @@
 
 1. [Introduction](#intro)
 1. [Prepare `libs` folder](#prepare_libs)
-    1.1. [Structure of `libs` folder](#libs_folder)
-    1.1. [Structure of specific `libs` folder](#specific_libs)
-    1.1. [Example `libs` folder structure](#specific_libs_example)
+   1.1. [Structure of `libs` folder](#libs_folder)
+   1.1. [Structure of specific `libs` folder](#specific_libs)
+   1.1. [Example `libs` folder structure](#specific_libs_example)
 1. [Building MongoDB](#building_mongodb)
    1. [Prerequisites](#mongodb_prereq)
    1. [Download MongoDB sources](#mongodb_download)
