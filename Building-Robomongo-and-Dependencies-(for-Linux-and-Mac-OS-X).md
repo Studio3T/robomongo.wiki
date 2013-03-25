@@ -18,11 +18,9 @@
 1. [Building Robomongo Deps libs](#building_robodeps)
    1. [Prerequisites](#robodeps_prereq)
    1. [Download Robomongo Deps](#robodeps_download)
-   1. [Build QJson](#build_qjson)
-   1. [Explore QJson output](#qjson_out)
-   1. [Build QScintilla](#build_qsci)
-   1. [Explore QScintilla output](#qsci_out)
-   1. [QJson and QScintilla build scripts reference](#qsci_and_qjson_scripts)
+   1. [Build all Robomongo Deps](#robodeps_build)
+   1. [Build scripts reference](#robodeps_scripts)
+   1. [Explore output](#robodeps_out)
 
 
 # <a name="intro"></a>Introduction
@@ -277,7 +275,7 @@ For sure, you can build SpiderMonkey by yourself or take somewhere prebuild bina
     $ git clone https://github.com/paralect/robomongo-deps.git
     $ cd robomongo-deps
 
-### Build all Robomongo Deps
+### <a name="robodeps_build"></a>Build all Robomongo Deps
 
     $ cd build
     $ chmod u+x build.sh
@@ -285,7 +283,7 @@ For sure, you can build SpiderMonkey by yourself or take somewhere prebuild bina
 
 Here you are building QJson and QScintilla in debug mode.
 
-### <a name="qsci_and_qjson_scripts"></a>QJson and QScintilla build scripts reference
+### <a name="robodeps_scripts"></a>Build scripts reference
 
 QJson project uses CMake, QScintilla uses QMake. You are free to use them directly in order to build QJson or QScintilla. But there are three scripts, that can assist you in building QJson and QScintilla:
 
@@ -319,7 +317,7 @@ They are all accept the following options:
     $ ./clean.sh <ARGS>
     $ ./build.sh <ARGS>
 
-### <a name="qjson_out"></a>Explore output 
+### <a name="robodeps_out"></a>Explore output 
 
 <table>
   <tr>
