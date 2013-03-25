@@ -260,7 +260,7 @@ Instead of fresh clone, you can just copy existing source tree you used for buil
 
 Make sure that you execute 2.2.0 build with the same args, as for 2.4.0
 
-For sure, you can build SpiderMonkey by yourself or take somewhere prebuild binaries. But MongoDB SCons script will ensure, that all correct #defines and switches were used &mdash; a bit safer way to compile SpiderMonkey for Robomongo. (Maybe MongoDB's SConstruct has special target to build SpiderMonkey only?)
+You also can build SpiderMonkey by yourself or take somewhere prebuild binaries. But MongoDB SCons script will ensure, that all correct #defines and switches were used &mdash; a bit safer way to compile SpiderMonkey for Robomongo. (Maybe MongoDB's SConstruct has special target to build SpiderMonkey only? Also, MongoDB 2.4.0 still has SpiderMonkey in the source &mdash; that means that we should have a way to build SpiderMonkey using MongoDB 2.4.0's SConstruct-s. Please let me know if you know how this step can be improved, because this step is terrible.)
 
 # <a name="building_robodeps"></a>Building Robomongo Deps libs
 
