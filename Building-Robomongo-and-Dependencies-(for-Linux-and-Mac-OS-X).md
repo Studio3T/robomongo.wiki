@@ -277,53 +277,13 @@ For sure, you can build SpiderMonkey by yourself or take somewhere prebuild bina
     $ git clone https://github.com/paralect/robomongo-deps.git
     $ cd robomongo-deps
 
-### <a name="build_qjson"></a>Build QJson 
+### Build all Robomongo Deps
 
-    $ cd ./deps/qjson/build
+    $ cd build
+    $ chmod u+x build.sh
     $ ./build.sh -d
 
-### <a name="qjson_out"></a>Explore QJson output 
-
-<table>
-  <tr>
-    <th>Folder</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td><code>deps/qjson/target/debug</code></td>
-    <td>Output for debug version</td>
-  </tr>
-  <tr>
-    <td><code>deps/qjson/target/release</code></td>
-    <td>Output for release version</td>
-  </tr>
-</table>
-
-I will refer further to specific QJSon output folder as `$QJSON_OUT`
-
-### <a name="build_qsci"></a>Build QScintilla
-
-    $ cd ./deps/qscintilla/build
-    $ ./build.sh -d
-
-### <a name="qsci_out"></a>Explore QScintilla output 
-
-<table>
-  <tr>
-    <th>Folder</th>
-    <th>Description</th>
-  </tr>
-  <tr>
-    <td><code>deps/qscintilla/target/debug</code></td>
-    <td>Output for debug version</td>
-  </tr>
-  <tr>
-    <td><code>deps/qscintilla/target/release</code></td>
-    <td>Output for release version</td>
-  </tr>
-</table>
-
-I will refer further to specific QScintilla output folder as `$QSCINTILLA_OUT`
+Here you are building QJson and QScintilla in debug mode.
 
 ### <a name="qsci_and_qjson_scripts"></a>QJson and QScintilla build scripts reference
 
@@ -358,5 +318,36 @@ They are all accept the following options:
 
     $ ./clean.sh <ARGS>
     $ ./build.sh <ARGS>
+
+### <a name="qjson_out"></a>Explore output 
+
+<table>
+  <tr>
+    <th>Folder</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><code>deps/qjson/target/debug</code></td>
+    <td>Output for debug version</td>
+  </tr>
+  <tr>
+    <td><code>deps/qjson/target/release</code></td>
+    <td>Output for release version</td>
+  </tr>
+  <tr>
+    <td><code>deps/qscintilla/target/debug</code></td>
+    <td>Output for debug version</td>
+  </tr>
+  <tr>
+    <td><code>deps/qscintilla/target/release</code></td>
+    <td>Output for release version</td>
+  </tr>
+</table>
+
+I will refer further to specific QJSon output folder as `$QJSON_OUT`
+and to specific QScintilla output folder as `$QSCINTILLA_OUT`
+
+
+
 
   
