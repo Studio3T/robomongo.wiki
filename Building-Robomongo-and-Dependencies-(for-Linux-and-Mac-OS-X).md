@@ -409,7 +409,6 @@ Continue with building Robomongo only if you successfully compiled all dependenc
 
 ### <a name="robo_prereq"></a>Prerequisites
 
-1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system (only required for building QJson)
 1. [Qt 4.8](http://qt-project.org) &mdash; cross-platform application and UI framework.
 
 ### <a name="robo_build"></a>Build Robomongo
@@ -448,6 +447,8 @@ Supported options:
   </tr>
 </table>
 
+Specific $ROBO_LIBS will be selected automatically, depending on OS, build mode (debug vs. release) and architecture (x86 vs. x86_64).
+
 There are two auxiliary scripts: `clean.sh` and `rebuild.sh`. They all accepts the same options, as `build.sh`.
 
 `rebuild.sh` is a simple shortcut for:
@@ -455,4 +456,25 @@ There are two auxiliary scripts: `clean.sh` and `rebuild.sh`. They all accepts t
     $ ./clean.sh <ARGS>
     $ ./build.sh <ARGS>
 
-  
+### <a name="robo_out">Explore output 
+
+<table>
+  <tr>
+    <th>Folder</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><code>target/debug</code></td>
+    <td>Output for debug version</td>
+  </tr>
+  <tr>
+    <td><code>target/release</code></td>
+    <td>Output for release version</td>
+  </tr>
+</table>  
+
+I will refer to Robomongo output folder as `$ROBO_OUT`.
+
+### <a name="robo_run">Run Robomongo
+
+There is a `run.sh` file in `$ROBO_OUT/app/out` folder. It will add to `LD_LIBRARY_PATH` (or `DYLD_LIBRARY_PATH`) current directory. Execute this file in order to run Robomongo.
