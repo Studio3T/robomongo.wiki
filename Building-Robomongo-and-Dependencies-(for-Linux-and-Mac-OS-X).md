@@ -345,7 +345,32 @@ They are all accept the following options:
 I will refer further to specific QJSon output folder as `$QJSON_OUT`
 and to specific QScintilla output folder as `$QSCINTILLA_OUT`
 
+# Picking dependencies
 
+Now, when you have all 6 libraries successfully compiled, it is time to package them to your $ROBO_LIBS folder:
+
+<table>
+  <tr>
+    <th>From</th>
+    <th>To</th>
+  </tr>
+  <tr>
+    <td><code>$MONGO_OUT/third_party/boost/libboost_filesystem.a</code></td>
+    <td><code>$ROBO_LIBS/boost/libboost_filesystem.a</code></td>
+  </tr>
+  <tr>
+    <td><code>$MONGO_OUT/third_party/boost/libboost_program_options.a</code></td>
+    <td><code>$ROBO_LIBS/boost/libboost_program_options.a</code></td>
+  </tr>
+  <tr>
+    <td><code>$MONGO_OUT/third_party/boost/libboost_system.a</code></td>
+    <td><code>$ROBO_LIBS/boost/libboost_system.a</code></td>
+  </tr>
+  <tr>
+    <td><code>$MONGO_OUT/third_party/boost/libboost_thread.a</code></td>
+    <td><code>$ROBO_LIBS/boost/libboost_thread.a</code></td>
+  </tr>
+</table>
 
 
   
