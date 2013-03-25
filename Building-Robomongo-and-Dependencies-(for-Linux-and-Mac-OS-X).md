@@ -269,6 +269,7 @@ You also can build SpiderMonkey by yourself or take somewhere prebuild binaries.
 ### <a name="robodeps_prereq"></a>Prerequisites
 
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system (only required for building QJson)
+1. [Qt 4.8](http://qt-project.org) &mdash; cross-platform application and UI framework.
 
 ### <a name="robodeps_download"></a>Download Robomongo Deps
 
@@ -345,7 +346,7 @@ They are all accept the following options:
 I will refer further to specific QJSon output folder as `$QJSON_OUT`
 and to specific QScintilla output folder as `$QSCINTILLA_OUT`
 
-# Picking dependencies
+# <a name="picking_deps"></a>Picking dependencies
 
 Now, when you have all 6 libraries successfully compiled, it is time to package them to your $ROBO_LIBS folder:
 
@@ -402,5 +403,54 @@ Now, when you have all 6 libraries successfully compiled, it is time to package 
   </tr>
 </table>
 
+# <a name="building_robo"></a>Building Robomongo
+
+Continue with building Robomongo only if you successfully compiled all dependencies, required by Robomongo.
+
+### <a name="robo_prereq"></a>Prerequisites
+
+1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system (only required for building QJson)
+1. [Qt 4.8](http://qt-project.org) &mdash; cross-platform application and UI framework.
+
+### <a name="robo_build"></a>Build Robomongo
+
+Make sure that you have the latest commits from the `master` branch.
+
+    $ cd build
+    $ chmod u+x build.sh
+    $ ./build.sh -d -l /path/to/your/libs
+
+Supported options:
+
+<table>
+  <tr>
+    <th>Option</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td><code>-d</code></td>
+    <td>Build debug version</td>
+  </tr>
+  <tr>
+    <td><code>-r</code></td>
+    <td>Build release version</td>
+  </tr>
+  <tr>
+    <td><code>-a</code></td>
+    <td>Build both debug and release versions</td>
+  </tr>
+  <tr>
+    <td><code>-l</code></td>
+    <td>
+      Path to `libs` folder (that contains your `$ROBO_LIBS` folder)<br />
+      If not specified, `./libs` folder will be used, that is in the root of the project.
+    </td>
+  </tr>
+</table>
+
+`rebuild.sh` is a simple shortcut for:
+
+    $ ./clean.sh <ARGS>
+    $ ./build.sh <ARGS>
 
   
