@@ -159,7 +159,7 @@ Here is an example of `libs` folder structure. You also can refer to existing `l
 
 # <a name="building_mongodb"></a>Building MongoDB
 
-MongoDB is a main donor of various dependencies for Robomongo. Among them are `boost`, `SpiderMonkey`, `mongoclient` and `PCRE`.
+MongoDB is a main donor of various compiled dependencies for Robomongo. Among them are `boost`, `SpiderMonkey`, `mongoclient` and `PCRE`. We are using MongoDB's Scons scripts in order to build mentioned libraries for all major platforms.
 
 ### <a name="mongodb_prereq"></a>Prerequisites
 
