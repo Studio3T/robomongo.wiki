@@ -348,7 +348,7 @@ and to specific QScintilla output folder as `$QSCINTILLA_OUT`
 
 # <a name="picking_deps"></a>Picking dependencies
 
-Now, when you have all 6 libraries successfully compiled, it is time to package them to your $ROBO_LIBS folder:
+Now, when you have all 6 libraries successfully compiled, it is time to package them to your `$ROBO_LIBS` folder:
 
 <table>
   <tr>
@@ -447,7 +447,7 @@ Supported options:
   </tr>
 </table>
 
-Specific $ROBO_LIBS will be selected automatically, depending on OS, build mode (debug vs. release) and architecture (x86 vs. x86_64).
+Specific `$ROBO_LIBS` will be selected automatically, depending on OS, build mode (debug vs. release) and architecture (x86 vs. x86_64).
 
 There are two auxiliary scripts: `clean.sh` and `rebuild.sh`. They all accepts the same options, as `build.sh`.
 
