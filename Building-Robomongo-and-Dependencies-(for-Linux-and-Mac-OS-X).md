@@ -104,7 +104,7 @@ There are 6 libraries, that are required by Robomongo:
   </tr>
   <tr>
     <td><code>js</code></td>
-    <td>SpiderMonkey libs</td>
+    <td>SpiderMonkey 1.7</td>
     <td>MongoDB</td>
   </tr>
   <tr>
@@ -114,7 +114,7 @@ There are 6 libraries, that are required by Robomongo:
   </tr>
   <tr>
     <td><code>pcre</code></td>
-    <td>PCRE library</td>
+    <td>PCRE 8.3</td>
     <td>MongoDB</td>
   </tr>
   <tr>
