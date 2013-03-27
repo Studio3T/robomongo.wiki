@@ -227,26 +227,38 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
   <tr>
     <td>32-bit debug build</td>
     <td>
-       <code>./build/linux2/32</code> or <br/> 
-       <code>./build/linux2/32/d</code> or <br/> 
-       <code>./build/linux2/32/dd</code>
+       <code>./build/linux2/32/usesm</code> or <br/> 
+       <code>./build/linux2/32/d/usesm</code> or <br/> 
+       <code>./build/linux2/32/dd/usesm</code>
     </td>
-    <td>./build/darwin/32</td>
+    <td>
+       <code>./build/darwin/32/usesm</code> or <br/>
+       <code>./build/darwin/32/d/usesm</code> or <br/>
+       <code>./build/darwin/32/dd/usesm</code>
+    </td>
   </tr>
   <tr>
     <td>32-bit release build</td>
-    <td>./build/linux2/32/release</td>
-    <td>./build/darwin/32/release</td>
+    <td><code>./build/linux2/32/release/usesm</code></td>
+    <td><code>./build/darwin/32/release/usesm</code></td>
   </tr>
   <tr>
     <td>64-bit debug build</td>
-    <td>./build/linux2/64</td>
-    <td>./build/darwin/64</td>
+    <td>
+       <code>./build/linux2/64</code> or <br/> 
+       <code>./build/linux2/64/d</code> or <br/> 
+       <code>./build/linux2/64/dd</code>
+    </td>
+    <td>
+       <code>./build/darwin/64</code> or <br/>
+       <code>./build/darwin/64/d</code> or <br/>
+       <code>./build/darwin/64/dd</code>
+    </td>
   </tr>
   <tr>
     <td>64-bit release build</td>
-    <td>./build/linux2/64/release</td>
-    <td>./build/darwin/64/release</td>
+    <td><code>./build/linux2/64/release/usesm</code></td>
+    <td><code>./build/darwin/64/release/usesm</code></td>
   </tr>
 </table>
 
