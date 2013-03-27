@@ -172,7 +172,7 @@ Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on 
 
 ### <a name="build_mongodb"></a>Build MongoDB
 
-Here is a simplest possible way to build all required by Robomongo dependencies:
+Here is a simplest possible way to build all dependencies required by Robomongo:
 
     $ scons mongod mongoclient --usesm
 
