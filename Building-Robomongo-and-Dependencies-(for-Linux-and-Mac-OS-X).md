@@ -10,7 +10,6 @@
    1. [Download MongoDB sources](#mongodb_download)
    1. [Build MongoDB](#build_mongodb)
    1. [Explore output](#mongodb_output)
-1. [Building SpiderMonkey](#building_sm)
 1. [Building Robomongo Deps libs](#building_robodeps)
    1. [Prerequisites](#robodeps_prereq)
    1. [Download Robomongo Deps](#robodeps_download)
@@ -263,22 +262,6 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
 </table>
 
 I will refer further to MongoDB output folder as `$MONGO_OUT`.
-
-# <a name="building_sm"></a>Building SpiderMonkey
-
-Before I'll continue, I should prepare you for this terrible step. Originally Robomongo was built around SpiderMonkey. Starting from MongoDB 2.4.0, JavaScript engine was switched to Google V8, and... MongoDB 2.4.0 doesn't build SpiderMonkey any more. Although we completed transition to MongoDB r2.4.0-rc0, Robomongo still uses SpiderMonkey. Because of this partially completed transition, terrible truth is that we need to compile MongoDB 2.2.0 in order to get compiled libs for SpiderMonkey (this is at least how we done this &mdash; your advices are welcome!).  
-
-Build steps are the same as for 2.4.0, just checkout to r2.2.0 revision (do not do this in the same source tree where 2.4.0 sources are, because you'll loose 2.4.0 builds).
-
-    $ git clone git://github.com/mongodb/mongo.git mongo-2.2.0
-    $ cd mongo-2.2.0
-    $ git checkout r2.2.0
-
-Instead of fresh clone, you can just copy existing source tree you used for building 2.4.0. Before checkout to 2.2.0 revision, don't forget to run `git clean -fd` in order to cleanup unversioned files.
-
-Make sure that you execute 2.2.0 build with the same args, as for 2.4.0
-
-You also can build SpiderMonkey by yourself or take somewhere prebuild binaries. But MongoDB SCons script will ensure, that all correct #defines and switches were used &mdash; a bit safer way to compile SpiderMonkey for Robomongo. (Maybe MongoDB's SConstruct has special target to build SpiderMonkey only? Also, MongoDB 2.4.0 still has SpiderMonkey in the source &mdash; that means that we should have a way to build SpiderMonkey using MongoDB 2.4.0's SConstruct-s. Please let me know if you know how this step can be improved, because this step is terrible.)
 
 # <a name="building_robodeps"></a>Building Robomongo Deps libs
 
