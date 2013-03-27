@@ -244,9 +244,9 @@ For documentation of supported scons targets and switches refer to [SCons and Mo
   <tr>
     <td>64-bit debug build</td>
     <td>
-       <code>./build/linux2/64</code> or <br/> 
-       <code>./build/linux2/64/d</code> or <br/> 
-       <code>./build/linux2/64/dd</code>
+       <code>./build/linux2/64/usesm</code> or <br/> 
+       <code>./build/linux2/64/d/usesm</code> or <br/> 
+       <code>./build/linux2/64/dd/usesm</code>
     </td>
     <td>
        <code>./build/darwin/64</code> or <br/>
