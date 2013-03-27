@@ -173,13 +173,17 @@ Note checkout to `r2.4.0-rc0` revision. This is important, because we depend on 
 
 ### <a name="build_mongodb"></a>Build MongoDB
 
-Build all MongoDB projects:
+Here is a simplest possible way to build all required by Robomongo dependencies:
 
-    $ scons all -j8 --d --64
+    $ scons mongod mongoclient --usesm
 
-This will build MongoDB in debug mode for x64 processors. Here are the most important switches:
+This will build two MongoDB's targets: `mongod` and `mongoclient` in debug mode. Here are the most important switches:
 
 <table>
+  <tr>
+    <td><code>--usesm</code></td>
+    <td>Build with SpiderMonkey (instead of default V8). This option is required by Robomongo</td>
+  </tr>
   <tr>
     <td><code>--d</code></td>
     <td>debug build; all this does is turn optimization off</td>
@@ -212,8 +216,6 @@ This will build MongoDB in debug mode for x64 processors. Here are the most impo
 
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
 
-We will use 3 compiled libs from MongoDB r2.4.0-rc0: boost, mongoclient and pcre.
-
 ### <a name="mongodb_output"></a>Explore output 
 
 <table>
@@ -224,7 +226,11 @@ We will use 3 compiled libs from MongoDB r2.4.0-rc0: boost, mongoclient and pcre
   </td>
   <tr>
     <td>32-bit debug build</td>
-    <td>./build/linux2/32</td>
+    <td>
+       <code>./build/linux2/32</code> or <br/> 
+       <code>./build/linux2/32/d</code> or <br/> 
+       <code>./build/linux2/32/dd</code>
+    </td>
     <td>./build/darwin/32</td>
   </tr>
   <tr>
