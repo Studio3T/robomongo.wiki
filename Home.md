@@ -1,1 +1,1 @@
-[Building Robomongo and Dependencies (for Linux and Mac OS X)](Building-Robomongo-and-Dependencies-(for-Linux-and-Mac-OS-X\))
+[Building Robomongo and Dependencies (for Linux and Mac OS X)](wiki/Building-Robomongo-and-Dependencies-(for-Linux-and-Mac-OS-X\))
