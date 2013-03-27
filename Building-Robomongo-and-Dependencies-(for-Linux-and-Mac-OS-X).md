@@ -388,7 +388,7 @@ Now, when you have all 6 libraries successfully compiled, it is time to package 
     <td><code>$ROBO_LIBS/pcre/libpcrecpp.a</code></td>
   </tr>
   <tr>
-    <td>MongoDB (r2.2.0)</td>
+    <td>MongoDB (r2.4.0-rc0)</td>
     <td><code>$MONGO_OUT/third_party/js-1.7/libjs.a</code></td>
     <td><code>$ROBO_LIBS/js/libjs.a</code></td>
   </tr>
