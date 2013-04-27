@@ -213,6 +213,14 @@ This will build two MongoDB's targets: `mongod` and `mongoclient` in debug mode.
   </tr> 
 </table>
 
+We are running this command for x86_64 builds in release mode:
+
+    scons mongod mongoclient --usesm --release --64 -j4
+
+and this command, for x86 build in release mode:
+
+    scons mongod mongoclient --usesm --release --64 -j4
+
 For documentation of supported scons targets and switches refer to [SCons and MongoDB](http://www.mongodb.org/about/contributors/scons/). For detailed documentation on how to build MongoDB, refer to [Build for Linux](http://www.mongodb.org/about/tutorial/build-mongodb-on-linux/)
 
 ### <a name="mongodb_output"></a>Explore output 
