@@ -1,4 +1,4 @@
-### Outdated documentation!
+# Outdated documentation!
 
 Since July 8, 2013 we have the new build process based on CMake. Build process is greatly simplified now and will be soon documented. 
 
