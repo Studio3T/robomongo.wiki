@@ -71,12 +71,12 @@ We use simple comments inside methods and functions:
 ```cpp
 FindFrame *OutputItemContentWidget::configureLogText()
 {
-    FindFrame *_logText = new FindFrame(this);
-    _logText->sciScintilla()->setLexer(javaScriptLexer);
+    FindFrame *logText = new FindFrame(this);
+    logText->sciScintilla()->setLexer(_javaScriptLexer);
 
     // Wrap mode turned off because it introduces huge performance problems
     // even for medium size documents.
-    _logText->sciScintilla()->setWrapMode((QsciScintilla::WrapMode) QsciScintilla::SC_WRAP_NONE);
+    logText->sciScintilla()->setWrapMode((QsciScintilla::WrapMode) QsciScintilla::SC_WRAP_NONE);
 
     return _logText;
 }
