@@ -10,6 +10,12 @@ In all cases, prefer spaces to tabs in source files. People have different prefe
 
 Use 4 spaces for all indentations.
 
+### Use LF (Unix-style) line endings, not CR-LF (DOS)
+
+Git will automatically manage line endings for you if you set the **core.autocrlf** option. This only need to be done when developing on Windows:
+
+    git config --global core.autocrlf true
+
 ### #includes
 
 Use `"double quotes"` for Robomongo code, `<angle brackets>` for 3rd party or library headers, including MongoDB files:
