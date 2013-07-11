@@ -130,6 +130,17 @@ Blank lines improve readability by setting of sections of code that are logicall
 * Before a comment (multi or single line)
 * Between logical sections inside a method to improve readability
 
+### Blank spaces
+
+* A keyword followed by a parenthesis should be separated by a space
+
+    while (index > 5) {
+        // ...
+    }
+
+* Blank space should appear after commas in argument lists.
+
+
 ### #includes
 
 Use `"double quotes"` for Robomongo code, `<angle brackets>` for 3rd party or library headers, including MongoDB files:
