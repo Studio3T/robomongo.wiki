@@ -106,13 +106,17 @@ But for everything inside methods and functions put the opening brace last on th
 
 ```cpp 
 if (0) {
+    // ...
 }
 else if (0) {
+    // ...
 }
 else {
+    // ...
 }
 
 do {
+    // ...
 } while (0);
 ```
 
