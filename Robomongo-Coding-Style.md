@@ -134,12 +134,28 @@ Blank lines improve readability by setting of sections of code that are logicall
 
 * A keyword followed by a parenthesis should be separated by a space
 
+```cpp
     while (index > 5) {
         // ...
     }
+```
 
 * Blank space should appear after commas in argument lists.
+* All binary and ternary operators except "." should be separated from their operands by spaces. Blanks should never separate unary operators such as unary minus, increment("++") and decrement("--") from their operands:
 
+```cpp
+    a += c + d;
+    a = (a + b) / (c * d);
+    a = (b > c) ? b : c;
+    xCoord--;
+```
+
+* The expressions in a for statement should be separated by blanks
+
+```cpp
+    for (expr1; cond1; expr2) {
+    }
+```
 
 ### #includes
 
