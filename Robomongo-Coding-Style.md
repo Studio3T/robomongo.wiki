@@ -18,7 +18,7 @@ Git will automatically manage line endings for you if you set the **core.autocrl
 
 ### Case
 
-Use camelCase for most varNames. Use PascalCase for names of classes and structs. Use camelCase for instances of such classes.
+Use **camelCase** for most varNames. Use **PascalCase** for names of classes and structs. Use **camelCase** for instances of such classes.
 
 ```cpp
 class MongoDocument 
