@@ -31,6 +31,42 @@ class MongoDocument
 }
 ```
 
+### Comments
+
+We follow http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments for **placement** of comments.
+
+As for style, we use javadocs in classes and methods (public or private):
+
+```cpp
+/**
+ * @brief Tab bar for WorkAreaTabWidget.
+ */
+class WorkAreaTabBar : public QTabBar
+{
+    Q_OBJECT
+
+public:
+    /**
+     * @brief Creates WorkAreaTabBar, without parent widget. We are
+     * assuming, that tab bar will be installed to (and owned by)
+     * WorkAreaTabWidget, using QTabWidget::setTabBar().
+     * @param parent Parent widget
+     */
+    WorkAreaTabBar(QWidget* parent=0);
+
+    //...
+
+private:
+    /**
+     * @brief Tab's context menu.
+     */
+    QMenu *_menu;
+
+    // ..
+};
+```
+
+
 
 ### #includes
 
