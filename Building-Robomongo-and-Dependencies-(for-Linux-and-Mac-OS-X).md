@@ -1,10 +1,10 @@
-### Build process changes
+### Outdated documentation!
 
 Since July 8, 2013 we have a new build process based on CMake. Build process is greatly simplified now and will be soon documented. 
 
-There is no needs to read the following article. 
+**There is no needs to read the following article!!! **
 
-Please wait for documentation.
+Please wait for updated documentation
 
 
 #### Table of Contents
