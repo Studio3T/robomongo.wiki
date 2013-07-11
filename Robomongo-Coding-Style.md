@@ -141,7 +141,7 @@ Blank lines improve readability by setting of sections of code that are logicall
 ```
 
 * Blank space should appear after commas in argument lists.
-* All binary and ternary operators except "." should be separated from their operands by spaces. Blanks should never separate unary operators such as unary minus, increment("++") and decrement("--") from their operands:
+* All binary and ternary operators except `.` should be separated from their operands by spaces. Blanks should never separate unary operators such as unary minus, increment `++` and decrement `--` from their operands:
 
 ```cpp
     a += c + d;
@@ -150,7 +150,7 @@ Blank lines improve readability by setting of sections of code that are logicall
     xCoord--;
 ```
 
-* The expressions in a for statement should be separated by blanks
+* The expressions in a `for` statement should be separated by spaces
 
 ```cpp
     for (expr1; cond1; expr2) {
