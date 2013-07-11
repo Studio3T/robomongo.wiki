@@ -16,6 +16,22 @@ Git will automatically manage line endings for you if you set the **core.autocrl
 
     git config --global core.autocrlf true
 
+### Case
+
+Use camelCase for most varNames. Use PascalCase for names of classes and structs. Use camelCase for instances of such classes.
+
+```cpp
+class MongoDocument 
+{
+    void printAndGo(const std::string &textMessage) const 
+    {
+        int sizeLimit = 0;
+        // ...
+    }
+}
+```
+
+
 ### #includes
 
 Use `"double quotes"` for Robomongo code, `<angle brackets>` for 3rd party or library headers, including MongoDB files:
