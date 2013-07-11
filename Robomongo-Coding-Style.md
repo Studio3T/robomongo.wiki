@@ -104,7 +104,7 @@ void MongoDocument::print()
 
 But for everything inside methods and functions put the opening brace last on the line:
 
-```cpp 
+```cpp
 if (0) {
     // ...
 }
