@@ -82,7 +82,33 @@ FindFrame *OutputItemContentWidget::configureLogText()
 }
 ```
 
+### Brackets
 
+```cpp
+class MongoDocument
+{
+    // ...
+}
+
+namespace Robomongo 
+{
+    // ...
+}
+
+void globalFunction()
+```
+
+```cpp 
+if (0) {
+}
+else if (0) {
+}
+else {
+}
+
+do {
+} while (0);
+```
 
 ### #includes
 
