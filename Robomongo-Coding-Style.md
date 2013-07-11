@@ -99,6 +99,7 @@ namespace Robomongo
 
 void MongoDocument::print()
 {
+    // ...
 }
 ```
 
