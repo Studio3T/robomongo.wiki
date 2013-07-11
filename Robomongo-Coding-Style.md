@@ -84,6 +84,8 @@ FindFrame *OutputItemContentWidget::configureLogText()
 
 ### Brackets
 
+Classes, namespaces, methods and functions have the opening brace at the beginning of the next line:
+
 ```cpp
 class MongoDocument
 {
@@ -95,8 +97,12 @@ namespace Robomongo
     // ...
 }
 
-void globalFunction()
+void MongoDocument::print()
+{
+}
 ```
+
+But for everything inside methods and functions put the opening brace last on the line:
 
 ```cpp 
 if (0) {
