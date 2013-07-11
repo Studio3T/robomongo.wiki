@@ -82,6 +82,8 @@ FindFrame *OutputItemContentWidget::configureLogText()
 }
 ```
 
+# Brackets and Spaces
+
 ### Brackets
 
 Classes, namespaces, methods and functions have the opening brace at the beginning of the next line:
@@ -132,14 +134,14 @@ Blank lines improve readability by setting of sections of code that are logicall
 
 ### Blank spaces
 
-* A keyword followed by a parenthesis should be separated by a space
+* A keyword followed by a parenthesis should be separated by a space. This helps to distinguish keywords from function calls:
 
 ```cpp
     while (index > 5) {
         // ...
     }
 ```
-This helps to distinguish keywords from function calls
+
 * Blank space should appear after commas in argument lists.
 * All binary and ternary operators except `.` should be separated from their operands by spaces. Blanks should never separate unary operators such as unary minus, increment `++` and decrement `--` from their operands:
 
