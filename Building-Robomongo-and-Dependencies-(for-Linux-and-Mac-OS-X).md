@@ -1,9 +1,5 @@
 ### Table of Contents
 
-<div style="color:red">test</div>
-
-
-
 1. [Introduction](#intro)
 1. [Prepare `libs` folder](#prepare_libs)
    1. [Structure of `libs` folder](#libs_folder)
