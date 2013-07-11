@@ -139,7 +139,7 @@ Blank lines improve readability by setting of sections of code that are logicall
         // ...
     }
 ```
-
+This helps to distinguish keywords from function calls
 * Blank space should appear after commas in argument lists.
 * All binary and ternary operators except `.` should be separated from their operands by spaces. Blanks should never separate unary operators such as unary minus, increment `++` and decrement `--` from their operands:
 
