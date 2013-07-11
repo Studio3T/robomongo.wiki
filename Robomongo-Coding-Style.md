@@ -2,6 +2,10 @@ In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DO
 
 # Basics 
 
+### Golden rule
+
+If you are extending, enhancing, or bug fixing already implemented code, use the style that is already being used so that the source is uniform and easy to follow.
+
 ### Use spaces, no literal tabs
 
 In all cases, prefer spaces to tabs in source files. People have different preferred indentation levels, and different styles of indentation that they like; this is fine. What isn’t fine is that different editors/viewers expand tabs out to different tab stops. This can cause your code to look completely unreadable, and it is not worth dealing with.
@@ -159,6 +163,8 @@ Blank lines improve readability by setting of sections of code that are logicall
     }
 ```
 
+# Includes
+
 ### #includes
 
 Use `"double quotes"` for Robomongo code, `<angle brackets>` for 3rd party or library headers, including MongoDB files:
@@ -197,6 +203,9 @@ Follow this order:
 1. Primary file #include, if applicable. Blank line.
 2. Third party #includes, sorted. Blank line.
 3. Robomongo #includes, sorted. Blank line.
+
+
+# Class Layout 
 
 ### Declaration Order
 
