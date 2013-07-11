@@ -121,6 +121,15 @@ do {
 } while (0);
 ```
 
+### Blank lines
+
+Blank lines improve readability by setting of sections of code that are logically related. One blank line should always be used in the following circumstances:
+
+* Between class/struct definitions
+* Between methods/functions definitions
+* Before a comment (multi or single line)
+* Between logical sections inside a method to improve readability
+
 ### #includes
 
 Use `"double quotes"` for Robomongo code, `<angle brackets>` for 3rd party or library headers, including MongoDB files:
