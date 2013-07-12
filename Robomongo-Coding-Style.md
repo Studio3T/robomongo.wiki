@@ -130,8 +130,8 @@ int foo()
 }
 ```
 
-They follow this rule:
-http://llvm.org/docs/CodingStandards.html#use-early-exits-and-continue-to-simplify-code
+They follow this rule: <br />
+http://llvm.org/docs/CodingStandards.html#use-early-exits-and-continue-to-simplify-code <br />
 http://www.mongodb.org/about/contributors/kernel-code-style/#return-early
 
 # <a name="brackets-and-spaces"></a>Brackets and Spaces
