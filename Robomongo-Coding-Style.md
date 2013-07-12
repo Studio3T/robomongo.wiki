@@ -1,26 +1,34 @@
 In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DOCS/MongoDB+kernel+code+development+rules#MongoDBkernelcodedevelopmentrules-C%5CStyleGuide), which in turns tries to follow [Google C++ Style Guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml).
 
-# Basics 
+1. [Basics](#basics)
+   1. [Golden rule](#golden-rule)
+   1. [Use spaces, no literal tabs](#no-tabs)
+   1. [4 spaces per indentation](#4-spaces)
+   1. [Use LF (Unix-style) line endings](#use-lf)
+   1. [Case](#case)
+1. aga
 
-### Golden rule
+# <a name="basics"></a>Basics 
+
+### <a name="golden-rule"></a>Golden rule
 
 If you are extending, enhancing, or bug fixing already implemented code, use the style that is already being used so that the source is uniform and easy to follow.
 
-### Use spaces, no literal tabs
+### <a name="no-tabs"></a>Use spaces, no literal tabs
 
 In all cases, prefer spaces to tabs in source files. People have different preferred indentation levels, and different styles of indentation that they like; this is fine. What isn’t fine is that different editors/viewers expand tabs out to different tab stops. This can cause your code to look completely unreadable, and it is not worth dealing with.
 
-### 4 spaces per indentation
+### <a name="4-spaces"></a>4 spaces per indentation
 
 Use 4 spaces for all indentations.
 
-### Use LF (Unix-style) line endings, not CR-LF (DOS)
+### <a name="use-lf"></a>Use LF (Unix-style) line endings, not CR-LF (DOS)
 
 Git will automatically manage line endings for you if you set the **core.autocrlf** option. This only need to be done when developing on Windows:
 
     git config --global core.autocrlf true
 
-### Case
+### <a name="case"></a>Case
 
 Use **camelCase** for most varNames. Use **PascalCase** for names of classes and structs. Use **camelCase** for instances of such classes.
 
@@ -35,7 +43,7 @@ class MongoDocument
 }
 ```
 
-### Comments
+### <a name="case"></a>Comments
 
 We follow http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments for **placement** of comments.
 
@@ -86,9 +94,9 @@ FindFrame *OutputItemContentWidget::configureLogText()
 }
 ```
 
-# Brackets and Spaces
+# <a name="brackets-and-spaces"></a>Brackets and Spaces
 
-### Brackets
+### <a name="brackets"></a>Brackets
 
 Classes, namespaces, methods and functions have the opening brace at the beginning of the next line:
 
@@ -127,7 +135,7 @@ do {
 } while (0);
 ```
 
-### Blank lines
+### <a name="blank-lines"></a>Blank lines
 
 Blank lines improve readability by setting of sections of code that are logically related. One blank line should always be used in the following circumstances:
 
@@ -136,7 +144,7 @@ Blank lines improve readability by setting of sections of code that are logicall
 * Before a comment (multi or single line)
 * Between logical sections inside a method to improve readability
 
-### Blank spaces
+### <a name="blank-spaces"></a>Blank spaces
 
 * A keyword followed by a parenthesis should be separated by a space. This helps to distinguish keywords from function calls:
 
@@ -163,9 +171,9 @@ Blank lines improve readability by setting of sections of code that are logicall
     }
 ```
 
-# Includes
+# <a name="includes-group"></a>Includes
 
-### #includes
+### <a name="includes"></a>#includes
 
 Use `"double quotes"` for Robomongo code, `<angle brackets>` for 3rd party or library headers, including MongoDB files:
 
@@ -190,7 +198,7 @@ Wrong:
     #include "../core/MongoElement.h"
     #include "MongoElement.h"
 
-### Header (.h) files
+### <a name="header"></a>Header (.h) files
 
 Follow this order:
 
@@ -198,16 +206,16 @@ Follow this order:
 2. Third party #includes, sorted. Blank line.
 3. Robomongo #includes, sorted. Blank line.
 
-### Implementation (.cpp) files
+### <a name="cpp"></a>Implementation (.cpp) files
 
 1. Primary file #include, if applicable. Blank line.
 2. Third party #includes, sorted. Blank line.
 3. Robomongo #includes, sorted. Blank line.
 
 
-# Class Layout 
+# <a name="class-layout"></a>Class Layout 
 
-### Declaration Order
+### <a name="decl-order"></a>Declaration Order
 
 Your class declaration should be divided on 'access' sections in the following order:
 
