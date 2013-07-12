@@ -6,7 +6,7 @@ In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DO
    1. [4 spaces per indentation](#4-spaces)
    1. [Use LF (Unix-style) line endings](#use-lf)
    1. [Case](#case)
-1. [Style](#style)
+1. [Code Style](#style)
    1. [Return Early](#return-early)
 1. [Brackets and Spaces](#brackets-and-spaces)
    1. [Brackets](#brackets)
@@ -105,13 +105,14 @@ FindFrame *OutputItemContentWidget::configureLogText()
 }
 ```
 
-# <a name="style"></a>Style
+# <a name="style"></a>Code Style
 
 ### <a name="return-early"></a>Return Early
 
 Bad: 
 ```cpp
-int foo() {
+int foo() 
+{
     if (x) {
         // ...
     }
@@ -120,13 +121,18 @@ int foo() {
 
 Good: 
 ```cpp
-int foo() {
+int foo() 
+{
     if (!x)
         return;
 
     // ...
 }
 ```
+
+They follow this rule:
+http://llvm.org/docs/CodingStandards.html#use-early-exits-and-continue-to-simplify-code
+http://www.mongodb.org/about/contributors/kernel-code-style/#return-early
 
 # <a name="brackets-and-spaces"></a>Brackets and Spaces
 
