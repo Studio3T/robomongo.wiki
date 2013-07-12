@@ -111,7 +111,7 @@ FindFrame *OutputItemContentWidget::configureLogText()
 
 Bad: 
 ```cpp
-int foo() 
+void foo(int x) 
 {
     if (x) {
         // ...
@@ -121,7 +121,7 @@ int foo()
 
 Good: 
 ```cpp
-int foo() 
+void foo(int x) 
 {
     if (!x)
         return;
