@@ -6,7 +6,16 @@ In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DO
    1. [4 spaces per indentation](#4-spaces)
    1. [Use LF (Unix-style) line endings](#use-lf)
    1. [Case](#case)
-1. aga
+1. [Brackets and Spaces](#brackets-and-spaces)
+   1. [Brackets](#brackets)
+   1. [Blank lines](#blank-lines)
+   1. [Blank spaces](#blank-spaces)
+1. [Includes](#includes-group)
+   1. [#includes](#includes)
+   1. [Header (.h) files](#brackets)
+   1. [Implementation (.cpp) files](#brackets)
+1. [Class Layout](#class-layout)
+   1. [Declaration Order](#decl-order)
 
 # <a name="basics"></a>Basics 
 
