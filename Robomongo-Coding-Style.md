@@ -73,7 +73,7 @@ public:
      * WorkAreaTabWidget, using QTabWidget::setTabBar().
      * @param parent Parent widget
      */
-    WorkAreaTabBar(QWidget* parent=0);
+    WorkAreaTabBar(QWidget *parent=0);
 
     //...
 
