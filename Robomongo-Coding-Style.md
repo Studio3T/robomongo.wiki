@@ -204,7 +204,7 @@ Blank lines improve readability by setting of sections of code that are logicall
     a = (b > c) ? b : c;
     xCoord--;
 ```
-
+* Do not place spaces around unary operators (`i++` instead of `i ++`)
 * The expressions in a `for` statement should be separated by spaces
 
 ```cpp
