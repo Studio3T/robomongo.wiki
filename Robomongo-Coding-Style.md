@@ -6,6 +6,7 @@ In most cases we follow [MongoDB style guides](http://www.mongodb.org/display/DO
    1. [4 spaces per indentation](#4-spaces)
    1. [Use LF (Unix-style) line endings](#use-lf)
    1. [Case](#case)
+   1. [Comments](#comments)
 1. [Code Style](#style)
    1. [Return Early](#return-early)
 1. [Brackets and Spaces](#brackets-and-spaces)
@@ -54,7 +55,7 @@ class MongoDocument
 }
 ```
 
-### <a name="case"></a>Comments
+### <a name="comments"></a>Comments
 
 We follow http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments for **placement** of comments.
 
@@ -204,7 +205,7 @@ Blank lines improve readability by setting of sections of code that are logicall
     a = (b > c) ? b : c;
     xCoord--;
 ```
-* Do not place spaces around unary operators (`i++` instead of `i ++`)
+
 * The expressions in a `for` statement should be separated by spaces
 
 ```cpp
