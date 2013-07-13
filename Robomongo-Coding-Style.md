@@ -131,8 +131,9 @@ void foo(int x)
 ```
 
 They follow this rule: <br />
-http://llvm.org/docs/CodingStandards.html#use-early-exits-and-continue-to-simplify-code <br />
-http://www.mongodb.org/about/contributors/kernel-code-style/#return-early
+[LLVM Coding Standards: Use Early Exits and continue to Simplify Code](http://llvm.org/docs/CodingStandards.html#use-early-exits-and-continue-to-simplify-code) <br />
+[Mozilla Coding Style: Return from errors immediately](https://developer.mozilla.org/en-US/docs/Developer_Guide/Coding_Style#Return_from_errors_immediately) <br />
+[MongoDB Code Style: Return Early](http://www.mongodb.org/about/contributors/kernel-code-style/#return-early)
 
 # <a name="brackets-and-spaces"></a>Brackets and Spaces
 
