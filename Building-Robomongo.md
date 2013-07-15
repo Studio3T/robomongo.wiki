@@ -1,18 +1,44 @@
+#### Table of Contents
+
+1. [Building for Linux](#building-for-linux)
+   1. [Prerequisites](#linux-prerequisites)
+   1. [Simple build](#linux-simple-build)
+   1. [CMake arguments](#linux-cmake-arguments)
+   1. [Explore output](#linux-explore)
+
+<a name="building_for_linux"></a>
 ### Building for Linux
 
+<a name="linux-prerequisites"></a>
 #### Prerequisites
 1. [Qt 5.x](http://qt-project.org) &mdash; cross-platform application and UI framework
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
 1. [SCons](http://www.scons.org) &mdash; software construction tool
 
+Check that `qmake`, `cmake` and `scons` are in your `PATH` variable.
+
+```bash
+$ qmake --version
+QMake version 3.0
+Using Qt version 5.0.2
+        
+$ cmake --version
+cmake version 2.8.10.1
+
+$ scons --version
+script: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
+engine: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
+```
+
+<a name="linux-simple-build"></a>
 #### Simple build
 
 To build 64-bit Robomongo with debug symbols, run the following commands:
 ```sh
-mkdir target
-cd target
-cmake .. -DCMAKE_BUILD_TYPE=Debug -DOS_TYPE=64
-make
+$ mkdir target
+$ cd target
+$ cmake .. -DCMAKE_BUILD_TYPE=Debug -DOS_TYPE=64
+$ make
 ```
 
 We are assuming, that `target` folder is inside Robomongo project's root:
@@ -28,8 +54,9 @@ We are assuming, that `target` folder is inside Robomongo project's root:
 
 But you can specify absolute path to your /robomongo folder:
 
-    cmake /home/mike/projects/robomongo -DCMAKE_BUILD_TYPE=Debug -DOS_TYPE=64
+    $ cmake /home/mike/projects/robomongo -DCMAKE_BUILD_TYPE=Debug -DOS_TYPE=64
 
+<a name="linux-cmake-arguments"></a>
 #### CMake arguments:
 
 <table>
@@ -43,6 +70,11 @@ But you can specify absolute path to your /robomongo folder:
   </tr>
   <tr>
     <td><code>-DOS_TYPE</code></td>
-    <td>Architecture: <code>32</code> for i386, and <code>64</code> for x86_64 (amd64). </td>
+    <td>Architecture: <code>32</code> for i386, and <code>64</code> for x86_64 (AMD64). </td>
   </tr>
 </table>
+
+<a name="linux-explore"></a>
+#### Explore output
+
+In `target/src/build` you can find `robomongo` executable.
