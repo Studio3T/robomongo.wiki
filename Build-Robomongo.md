@@ -1,13 +1,13 @@
 #### Table of Contents
 
-1. [Building for Linux](#building-for-linux)
+1. [Build for Linux](#build-for-linux)
    1. [Prerequisites](#linux-prerequisites)
    1. [Simple build](#linux-simple-build)
    1. [CMake arguments](#linux-cmake-arguments)
    1. [Explore output](#linux-explore)
 
-<a name="building_for_linux"></a>
-### Building for Linux
+<a name="build_for_linux"></a>
+### Build for Linux
 
 <a name="linux-prerequisites"></a>
 #### Prerequisites
