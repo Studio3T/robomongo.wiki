@@ -12,7 +12,7 @@
 
 <a name="linux-prerequisites"></a>
 #### Prerequisites
-1. [Qt 5.x](http://qt-project.org) &mdash; cross-platform application and UI framework
+1. [Qt 5.x](http://qt-project.org) &mdash; cross-platform application and UI framework. We depend on Qt 5 and above.
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
 1. [SCons](http://www.scons.org) &mdash; software construction tool
 
