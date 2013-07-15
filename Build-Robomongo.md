@@ -1,5 +1,3 @@
-**Table of Contents**
-
 1. [Build for Linux](#build-for-linux)
    1. [Prerequisites](#linux-prerequisites)
    1. [Simple build](#linux-simple-build)
