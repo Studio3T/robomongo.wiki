@@ -5,6 +5,7 @@
    1. [Simple build](#linux-simple-build)
    1. [CMake arguments](#linux-cmake-arguments)
    1. [Explore output](#linux-explore)
+1. [Build for Windows](#build-for-windows)
 
 <a name="build_for_linux"></a>
 ### Build for Linux
@@ -78,3 +79,8 @@ But you can specify absolute path to your /robomongo folder:
 #### Explore output
 
 In `target/src/build` you can find `robomongo` executable.
+
+<a name="build_for_windows"></a>
+### Build for Windows
+
+*...documentation will be available soon.*
