@@ -8,7 +8,7 @@
 1. [Build for Windows](#build-for-windows)
 
 <a name="build_for_linux"></a>
-### Build for Linux
+## Build for Linux
 
 <a name="linux-prerequisites"></a>
 #### Prerequisites
@@ -81,6 +81,6 @@ But you can specify absolute path to your /robomongo folder:
 In `target/src/build` you can find `robomongo` executable.
 
 <a name="build-for-windows"></a>
-### Build for Windows
+## Build for Windows
 
 *...documentation will be available soon.*
