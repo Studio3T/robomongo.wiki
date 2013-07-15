@@ -7,7 +7,7 @@
 
 #### Simple build
 
-Here we are building 64-bit Robomongo with debug symbols:
+To build 64-bit Robomongo with debug symbols, run the following commands:
 ```sh
 mkdir target
 cd target
@@ -23,6 +23,7 @@ We are assuming, that `target` folder is inside Robomongo project's root:
   /docs
   ...
   /target     <--  This folder is ignored in .gitignore
+  ...
 ```
 
 But you can specify absolute path to your /robomongo folder:
