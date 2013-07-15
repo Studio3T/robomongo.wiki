@@ -1,4 +1,4 @@
-#### Table of Contents
+**Table of Contents**
 
 1. [Build for Linux](#build-for-linux)
    1. [Prerequisites](#linux-prerequisites)
