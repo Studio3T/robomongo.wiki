@@ -80,7 +80,7 @@ But you can specify absolute path to your /robomongo folder:
 
 In `target/src/build` you can find `robomongo` executable.
 
-<a name="build_for_windows"></a>
+<a name="build-for-windows"></a>
 ### Build for Windows
 
 *...documentation will be available soon.*
