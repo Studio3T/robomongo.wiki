@@ -36,7 +36,7 @@ To build 64-bit Robomongo with debug symbols, run the following commands:
 ```sh
 $ mkdir target
 $ cd target
-$ cmake .. -DCMAKE_BUILD_TYPE=Debug -DOS_ARC=64
+$ cmake ..
 $ make
 ```
 
@@ -62,14 +62,22 @@ But you can specify absolute path to your /robomongo folder:
   <tr>
     <th>Argument</th>
     <th>Description</th>
+    <th>Default value</th>
   </tr>
   <tr>
     <td><code>-DCMAKE_BUILD_TYPE</code></td>
     <td>Build type: <code>Release</code> or <code>Debug</code></td>
+    <td><code>Debug</code></td>
   </tr>
   <tr>
     <td><code>-DOS_ARC</code></td>
     <td>Architecture: <code>32</code> for i386, and <code>64</code> for x86_64 (AMD64). </td>
+    <td>Current CPU architecture will be used.</td>
+  </tr>
+  <tr>
+    <td><code>-DCMAKE_INSTALL_PREFIX</code></td>
+    <td>Install location</td>
+    <td><code>CMAKE_OUT/install</code></td>
   </tr>
 </table>
 
