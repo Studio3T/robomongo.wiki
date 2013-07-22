@@ -32,7 +32,7 @@ engine: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
 <a name="linux-simple-build"></a>
 #### Simple build
 
-To build 64-bit Robomongo with debug symbols, run the following commands:
+To build Robomongo, run the following commands:
 ```sh
 $ mkdir target
 $ cd target
@@ -53,7 +53,7 @@ We are assuming, that `target` folder is inside Robomongo project's root:
 
 But you can specify absolute path to your /robomongo folder:
 
-    $ cmake /home/mike/projects/robomongo -DCMAKE_BUILD_TYPE=Debug -DOS_TYPE=64
+    $ cmake /home/mike/projects/robomongo
 
 <a name="linux-cmake-arguments"></a>
 #### CMake arguments:
@@ -80,6 +80,14 @@ But you can specify absolute path to your /robomongo folder:
     <td><code>CMAKE_OUT/install</code></td>
   </tr>
 </table>
+
+The following command will build 64-bit Robomongo in release mode:
+
+```
+cmake .. \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DOS_TYPE=64
+```
 
 <a name="linux-explore"></a>
 #### Explore output
