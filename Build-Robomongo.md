@@ -8,6 +8,9 @@
    1. [CMake arguments](#mac-cmake-arguments)
    1. [Explore output](#mac-explore)
 1. [Build for Windows](#build-for-windows)
+   1. [Simple build](#win-simple-build)
+   1. [CMake arguments](#win-cmake-arguments)
+   1. [Explore output](#win-explore)
 
 <a name="prerequisites"></a>
 ## Prerequisites for all platforms (Windows, Linux, Mac OS X)
@@ -167,7 +170,42 @@ cmake .. \
 <a name="mac-explore"></a>
 #### Explore output
 
-In `target/install` you can find `robomongo` executable.
+In `target/install` you can find `Robomongo` executable.
 
 <a name="build-for-windows"></a>
 ## Build for Windows
+
+<a name="win-simple-build"></a>
+#### Prerequisites
+
+Microsoft Visual Studio 2010 or 2012 should be installed.
+
+#### Simple build
+
+To build Robomongo, run the following commands:
+```sh
+$ mkdir target
+$ cd target
+$ cmake ..
+$ cmake --build . --target install --config Release
+```
+
+We are assuming, that `target` folder is inside Robomongo project's root:
+
+```
+/robomongo
+  /build
+  /docs
+  ...
+  /target     <--  This folder is ignored in .gitignore
+  ...
+```
+
+But you can specify absolute path to your /robomongo folder:
+
+    $ cmake "d:\Projects\Robomongo"
+
+<a name="win-explore"></a>
+#### Explore output
+
+In `target/install` you can find `Robomongo` executable.
