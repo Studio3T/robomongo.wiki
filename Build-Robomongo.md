@@ -1,20 +1,18 @@
+1. [Prerequisites For All Platforms](#prerequisites)
 1. [Build for Linux](#build-for-linux)
-   1. [Prerequisites](#linux-prerequisites)
    1. [Simple build](#linux-simple-build)
    1. [CMake arguments](#linux-cmake-arguments)
    1. [Explore output](#linux-explore)
 1. [Build for Windows](#build-for-windows)
 
-<a name="build_for_linux"></a>
-## Build for Linux
+<a name="prerequisites"></a>
+## Prerequisites for all platforms (Windows, Linux, Mac OS X)
 
-<a name="linux-prerequisites"></a>
-#### Prerequisites
 1. [Qt 5.x](http://qt-project.org) &mdash; cross-platform application and UI framework. We depend on Qt 5 and above.
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
 1. [SCons](http://www.scons.org) &mdash; software construction tool
 
-Check that `qmake`, `cmake` and `scons` are in your `PATH` variable.
+Check that `qmake`, `cmake` and `scons` are in your `PATH` variable. 
 
 ```bash
 $ qmake --version
@@ -28,6 +26,9 @@ $ scons --version
 script: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
 engine: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
 ```
+
+<a name="build_for_linux"></a>
+## Build for Linux
 
 <a name="linux-simple-build"></a>
 #### Simple build
