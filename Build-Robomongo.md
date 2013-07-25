@@ -39,6 +39,7 @@ $ mkdir target
 $ cd target
 $ cmake ..
 $ make
+$ make install
 ```
 
 We are assuming, that `target` folder is inside Robomongo project's root:
@@ -87,13 +88,13 @@ The following command will build 64-bit Robomongo in release mode:
 ```
 cmake .. \
     -DCMAKE_BUILD_TYPE=Release \
-    -DOS_TYPE=64
+    -DOS_ARC=64
 ```
 
 <a name="linux-explore"></a>
 #### Explore output
 
-In `target/src/build` you can find `robomongo` executable.
+In `target/install` you can find `robomongo` executable.
 
 <a name="build-for-windows"></a>
 ## Build for Windows
