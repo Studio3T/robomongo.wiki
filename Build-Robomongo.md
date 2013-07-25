@@ -3,6 +3,10 @@
    1. [Simple build](#linux-simple-build)
    1. [CMake arguments](#linux-cmake-arguments)
    1. [Explore output](#linux-explore)
+1. [Build for Mac OS X](#build-for-mac)
+   1. [Simple build](#mac-simple-build)
+   1. [CMake arguments](#mac-cmake-arguments)
+   1. [Explore output](#mac-explore)
 1. [Build for Windows](#build-for-windows)
 
 <a name="prerequisites"></a>
@@ -10,7 +14,7 @@
 
 1. [Qt 5.x](http://qt-project.org) &mdash; cross-platform application and UI framework. We depend on Qt 5 and above.
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
-1. [SCons](http://www.scons.org) &mdash; software construction tool
+1. [SCons](http://www.scons.org) &mdash; cross-platform software construction tool
 
 Check that `qmake`, `cmake` and `scons` are in your `PATH` variable. 
 
@@ -96,7 +100,74 @@ cmake .. \
 
 In `target/install` you can find `robomongo` executable.
 
+<a name="build-for-mac"></a>
+## Build for Mac OS X
+
+<a name="mac-simple-build"></a>
+#### Simple build
+
+To build Robomongo, run the following commands:
+```sh
+$ mkdir target
+$ cd target
+$ cmake ..
+$ make
+$ make install
+```
+
+We are assuming, that `target` folder is inside Robomongo project's root:
+
+```
+/robomongo
+  /build
+  /docs
+  ...
+  /target     <--  This folder is ignored in .gitignore
+  ...
+```
+
+But you can specify absolute path to your /robomongo folder:
+
+    $ cmake /home/mike/projects/robomongo
+
+<a name="mac-cmake-arguments"></a>
+#### CMake arguments:
+
+<table>
+  <tr>
+    <th>Argument</th>
+    <th>Description</th>
+    <th>Default value</th>
+  </tr>
+  <tr>
+    <td><code>-DCMAKE_BUILD_TYPE</code></td>
+    <td>Build type: <code>Release</code> or <code>Debug</code></td>
+    <td><code>Debug</code></td>
+  </tr>
+  <tr>
+    <td><code>-DOS_ARC</code></td>
+    <td>Architecture: <code>32</code> for i386, and <code>64</code> for x86_64 (AMD64). </td>
+    <td>Current CPU architecture will be used.</td>
+  </tr>
+  <tr>
+    <td><code>-DCMAKE_INSTALL_PREFIX</code></td>
+    <td>Install location</td>
+    <td><code>CMAKE_OUT/install</code></td>
+  </tr>
+</table>
+
+The following command will build 64-bit Robomongo in release mode:
+
+```
+cmake .. \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DOS_ARC=64
+```
+
+<a name="mac-explore"></a>
+#### Explore output
+
+In `target/install` you can find `robomongo` executable.
+
 <a name="build-for-windows"></a>
 ## Build for Windows
-
-*...documentation will be available soon.*
