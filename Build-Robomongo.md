@@ -9,7 +9,6 @@
    1. [Explore output](#mac-explore)
 1. [Build for Windows](#build-for-windows)
    1. [Simple build](#win-simple-build)
-   1. [CMake arguments](#win-cmake-arguments)
    1. [Explore output](#win-explore)
 
 <a name="prerequisites"></a>
@@ -34,7 +33,7 @@ script: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
 engine: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
 ```
 
-<a name="build_for_linux"></a>
+<a name="build-for-linux"></a>
 ## Build for Linux
 
 <a name="linux-simple-build"></a>
