@@ -2,13 +2,13 @@
 ## 1. Build for Linux
 ### 1.1 Debian package: 
 ```bash
-cmake .. -DCMAKE_BUILD_TYPE=RELEASE -DCPACK_GENERATOR="DEB" 
+cmake .. -DCMAKE_BUILD_TYPE=RELEASE -DCPACK_GENERATOR=DEB 
 cpack 
 sh ./fixup_deb.sh 
 ```
 ### 1.2 Rpm package: 
 ```bash
-cmake .. -DCMAKE_BUILD_TYPE=RELEASE -DCPACK_GENERATOR="RPM" 
+cmake .. -DCMAKE_BUILD_TYPE=RELEASE -DCPACK_GENERATOR=RPM 
 cpack
 ```
 ## 2. Build for Mac Os: 
