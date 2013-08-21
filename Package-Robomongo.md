@@ -19,17 +19,17 @@ sh ./fixup_deb.sh
 ```
 
 <a name="pack-for-linux-rpm"></a>
-#### RPM package: 
+#### RPM package
 ```bash
 cmake .. -DCMAKE_BUILD_TYPE=RELEASE -DCPACK_GENERATOR=RPM 
 cpack
 ```
 
 <a name="pack-for-mac"></a>
-## Package for Mac OS X: 
+## Package for Mac OS X
 
 <a name="pack-for-mac-dmg"></a>
-#### DMG package:
+#### DMG package
 
 ```bash 
 cmake .. -DCMAKE_BUILD_TYPE=RELEASE 
@@ -40,7 +40,7 @@ cpack
 ## Package for Windows
 
 <a name="pack-for-windows-nsis"></a>
-#### NSIS package: 
+#### NSIS package
 
 ```bash 
 cmake .. -DCMAKE_BUILD_TYPE=RELEASE 
