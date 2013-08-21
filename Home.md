@@ -1,2 +1,3 @@
-[Build Robomongo](wiki/Build-Robomongo)
-[Package Robomongo](wiki/Package-Robomongo)
+
+1. [Build Robomongo](wiki/Build-Robomongo)
+1. [Package Robomongo](wiki/Package-Robomongo)
