@@ -182,6 +182,14 @@ In `target/install` you can find `Robomongo` executable.
 
 Microsoft Visual Studio 2010 or 2012 should be installed.
 
+Install Visual C++ 2008 Redistributables (required by OpenSSL):
+    http://www.microsoft.com/en-us/download/details.aspx?id=29
+
+Install OpenSSL using this link:
+    http://slproweb.com/download/Win32OpenSSL-1_0_1e.exe
+
+
+
 #### Simple build
 
 To build Robomongo, run the following commands:
