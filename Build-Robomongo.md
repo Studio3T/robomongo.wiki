@@ -180,7 +180,7 @@ In `target/install` you can find `Robomongo` executable.
 <a name="win-simple-build"></a>
 #### Prerequisites
 
-1. Microsoft Visual Studio 2010 or 2012 should be installed.
+1. Microsoft Visual Studio 2010 or 2012
 1. Install Visual C++ 2008 Redistributables (required by OpenSSL):
     http://www.microsoft.com/en-us/download/details.aspx?id=29
 1. Install OpenSSL: http://slproweb.com/download/Win32OpenSSL-1_0_1e.exe
