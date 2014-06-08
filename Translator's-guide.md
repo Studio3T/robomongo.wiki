@@ -30,7 +30,7 @@ Translate and don't forget to save
   * If you use `Qt Linguist`  
     You can find available contexts on left panel and available strings for translation in each context on top panel. Select string, write translation below and go to the next. Shortcuts can be found in `Translation` main menu item.
   * If you use `Text editor`  
-    Each string available for translation is placed in `message` element of file. In this element you can find this embed ones: 
+    Each string available for translation is placed in `message` element of file. In this element you can find this embedded ones: 
     * `location`, specifies place of this string in program source code
     * `source`, original string to be translated
     * `comment` or `extracomment`, developer comment about this string 
