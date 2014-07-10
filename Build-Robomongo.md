@@ -120,6 +120,13 @@ $ make
 $ make install
 ```
 
+**Note.** 
+
+If using a brew installed QT (or not standard  library install) do this before the ``` cake .. ```
+
+```export CMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/VERSION(5.3.1)/lib/cmake```
+
+
 We are assuming, that `target` folder is inside Robomongo project's root:
 
 ```
