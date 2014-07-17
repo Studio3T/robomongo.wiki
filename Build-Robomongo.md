@@ -122,7 +122,7 @@ $ make install
 
 **Note.** 
 
-If using a brew installed QT (or not standard  library install) do this before the ``` cake .. ```
+If using a brew installed QT (or not standard  library install) do this before the ``` cmake .. ```
 
 ```export CMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/VERSION(5.3.1)/lib/cmake```
 
