@@ -39,6 +39,8 @@ engine: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
 
 Before building Robomongo, install `libssl-dev` package on your system.
 
+For Fedora Linux, do a ``yum install openssl-devel scons boost-devel`` before running make.
+
 <a name="linux-simple-build"></a>
 #### Simple build
 
