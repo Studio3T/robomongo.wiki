@@ -2,7 +2,7 @@
 1. [Build for Linux](#build-for-linux)
    1. [Simple build](#linux-simple-build)
    1. [CMake arguments](#linux-cmake-arguments)
-   1. [Explore output](#linux-explore)k
+   1. [Explore output](#linux-explore)
 1. [Build for Mac OS X](#build-for-mac)
    1. [Simple build](#mac-simple-build)
    1. [CMake arguments](#mac-cmake-arguments)
@@ -190,7 +190,9 @@ In `target/install` you can find `Robomongo` executable.
 1. Microsoft Visual Studio 2010 or 2012
 1. Install Visual C++ 2008 Redistributables (required by OpenSSL):
     http://www.microsoft.com/en-us/download/details.aspx?id=29
-1. Install OpenSSL: http://slproweb.com/download/Win32OpenSSL-1_0_1e.exe
+1. Install OpenSSL: https://slproweb.com/products/Win32OpenSSL.html
+1. Python (required by SCons)
+1. [Prerequisites For All Platforms](#prerequisites)
 
 #### Simple build
 
@@ -221,3 +223,7 @@ But you can specify absolute path to your /robomongo folder:
 #### Explore output
 
 In `target/install` you can find `Robomongo` executable.
+
+**Note.**
+
+For Windows, SCons only comes with `scons.bat`, so you must use a shell that supports .bat files.
