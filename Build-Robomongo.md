@@ -19,7 +19,7 @@
 1. [SCons](http://www.scons.org) &mdash; cross-platform software construction tool
 1. [OpenSSL](http://www.openssl.org/) &mdash; OpenSSL is an open-source implementation of the SSL and TLS protocols.
 
-Check that `qmake`, `cmake` and `scons` are in your `PATH` variable. 
+Check that `qmake`, `cmake` and `scons` are in your `PATH` variable. The versions below were used to build the Robomongo 0.8.5 releases.
 
 ```bash
 $ qmake --version
