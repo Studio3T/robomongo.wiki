@@ -14,7 +14,7 @@
 <a name="prerequisites"></a>
 ## Prerequisites for all platforms (Windows, Linux, Mac OS X)
 
-1. [Qt 5](http://qt-project.org) &mdash; cross-platform application and UI framework. We recommend Qt 5.2 and above.
+1. [Qt 5](http://qt-project.org) &mdash; cross-platform application and UI framework. We recommend Qt 5.3 and above.
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
 1. [SCons](http://www.scons.org) &mdash; cross-platform software construction tool
 1. [OpenSSL](http://www.openssl.org/) &mdash; OpenSSL is an open-source implementation of the SSL and TLS protocols.
@@ -24,14 +24,15 @@ Check that `qmake`, `cmake` and `scons` are in your `PATH` variable.
 ```bash
 $ qmake --version
 QMake version 3.0
-Using Qt version 5.2.1
+Using Qt version 5.3.2
         
 $ cmake --version
-cmake version 2.8.10.1
+cmake version 3.0.2
 
 $ scons --version
-script: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
-engine: v2.2.0.issue-2856:2676:d23b7a2f45e8[MODIFIED]
+SCons by Steven Knight et al.:
+	script: v2.3.4, 2014/09/27 12:51:43, by garyo on lubuntu
+	engine: v2.3.4, 2014/09/27 12:51:43, by garyo on lubuntu
 ```
 
 <a name="build-for-linux"></a>
