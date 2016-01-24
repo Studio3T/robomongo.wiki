@@ -1,3 +1,8 @@
+The following instructions are only valid for Robomongo 0.8.x versions. Starting from 0.9.0 build scripts were rewritten from scratch. Please refer to the following documents:
+
+[Building Robomongo 0.9.x](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongo.md) 
+
+
 1. [Prerequisites For All Platforms](#prerequisites)
 1. [Build for Linux](#build-for-linux)
    1. [Simple build](#linux-simple-build)
