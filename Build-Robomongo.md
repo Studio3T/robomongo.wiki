@@ -1,7 +1,7 @@
 The following instructions are only valid for Robomongo 0.8.x versions. Starting from 0.9.0 build scripts were rewritten from scratch. Please refer to the following documents:
 
-[Building Robomongo 0.9.x for Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongo.md) 
-[Building Robomongo 0.9.x for Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongoOnWindows.md)
+1. [Building Robomongo 0.9.x for Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongo.md) 
+2. [Building Robomongo 0.9.x for Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongoOnWindows.md)
 
 ----
 
