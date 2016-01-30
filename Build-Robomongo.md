@@ -113,6 +113,10 @@ cmake .. \
 
 In `target/install` you can find `robomongo` executable.
 
+### Build on debian
+
+    apt-get install qt5-qmake libqt5core5a qtbase5-dev mongodb-dev libmongo-client-dev libboost-dev libpcre3-dev  libmozjs-24-dev qtbase5-dev-tools qt5-qmake qt5-default
+
 <a name="build-for-mac"></a>
 ## Build for Mac OS X
 
