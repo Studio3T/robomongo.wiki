@@ -45,7 +45,7 @@ SCons by Steven Knight et al.:
 <a name="build-for-linux"></a>
 ## Build for Linux
 
-Before building Robomongo, install `libssl-dev` package on your system.
+Before building Robomongo, install `libssl-dev` (`openssl-devel` for RHEL Linux) package on your system.
 
 <a name="linux-simple-build"></a>
 #### Simple build
