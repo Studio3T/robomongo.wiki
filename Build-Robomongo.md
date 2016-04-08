@@ -25,6 +25,7 @@ The following instructions are only valid for Robomongo 0.8.x versions. Starting
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
 1. [SCons](http://www.scons.org) &mdash; cross-platform software construction tool
 1. [OpenSSL](http://www.openssl.org/) &mdash; OpenSSL is an open-source implementation of the SSL and TLS protocols.
+1. Download and build [Robomongo Shell](https://github.com/paralect/robomongo-shell) (our fork of MongoDB). Refer to [Building Robomongo Shell document](https://github.com/paralect/robomongo/blob/master/docs/BuildingMongoDB.md).
 
 Check that `qmake`, `cmake` and `scons` are in your `PATH` variable. The versions below were used to build the Robomongo 0.8.5 releases.
 
