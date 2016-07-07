@@ -1,6 +1,7 @@
 Table of Contents:
 
-1. [Build Robomongo](wiki/Build-Robomongo)
-1. [Package Robomongo](wiki/Package-Robomongo)
-1. [Robomongo Coding Style](wiki/Robomongo-Coding-Style)
-4. [Restore connection strings from versions below 0.9.0 RC2](https://github.com/paralect/robomongo/wiki/Restore-connection-strings-from-versions-below-0.9.0-RC2)
+1. [Build Robomongo - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongo.md) 
+2. [Build Robomongo - Windows] (https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongoOnWindows.md)
+3. [Package Robomongo](wiki/Package-Robomongo)
+4. [Robomongo Coding Style](wiki/Robomongo-Coding-Style)
+5. [Restore connection strings from versions below 0.9.0 RC2](https://github.com/paralect/robomongo/wiki/Restore-connection-strings-from-versions-below-0.9.0-RC2)
