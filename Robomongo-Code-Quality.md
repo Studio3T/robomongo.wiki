@@ -1,7 +1,4 @@
   
-
-# Robomongo Code Quality (Draft)
-
 # C/C++
 
 ## 1. Code Checks/Actions Before Commit
