@@ -1,6 +1,20 @@
-# General Info
 
-## A. Relative Path Rule  
+------------------------------------------------------
+1. [General Info/Rules](#general)
+   1. [Relative Path Rule](#general-i)
+1. [Package for Linux](#pack-for-linux)
+   1. [Debian package](#pack-for-linux-deb)
+   1. [RPM package](#pack-for-linux-rpm)
+1. [Package for Mac OS X](#pack-for-mac)
+   1. [DMG package](#pack-for-mac-dmg)
+1. [Package for Windows](#pack-for-windows)
+   1. [NSIS package](#pack-for-windows-nsis)
+
+<a name="general"></a>
+## 1. General Info/Rules
+
+<a name="general-i"></a>
+### i. Relative Path Rule  
 
 Use relative paths instead of absoute paths for install "DESTINATION" in cmake.  
 
@@ -20,18 +34,8 @@ if(SYSTEM_WINDOWS)
         ...
 ```
 
-------------------------------------------------------
-
-1. [Package for Linux](#pack-for-linux)
-   1. [Debian package](#pack-for-linux-deb)
-   1. [RPM package](#pack-for-linux-rpm)
-1. [Package for Mac OS X](#pack-for-mac)
-   1. [DMG package](#pack-for-mac-dmg)
-1. [Package for Windows](#pack-for-windows)
-   1. [NSIS package](#pack-for-windows-nsis)
-
 <a name="pack-for-linux"></a>
-## Package for Linux
+## 2. Package for Linux
 
 <a name="pack-for-linux-deb"></a>
 #### Debian package
@@ -61,7 +65,7 @@ cpack
 ```
 
 <a name="pack-for-windows"></a>
-## Package for Windows
+## 3. Package for Windows
 
 <a name="pack-for-windows-nsis"></a>
 #### NSIS package
