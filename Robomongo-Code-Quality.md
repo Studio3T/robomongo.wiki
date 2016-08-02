@@ -21,7 +21,7 @@ Concurrency
 
 ...
 
-## 2. Status Anlaysis Tool
+## 2. Static Code Anlaysis Tool
 
 ...
 
