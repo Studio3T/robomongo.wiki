@@ -14,10 +14,10 @@ Resource Management
 - Avoid using explicit (naked, non-RAII) new and delete. (strong memory leak candidate) 
 - If "new & delete" must be used, wrap in ctor and dtor for automatic clean up (RAII).
 - Do not use smart pointers(owning ptrs) for the purpose of raw(non-owning) pointers (T*).
-- Keep using raw pointers (T*) for non-owning pointers.
+- Keep using raw pointers (T*) for non-owning purposes.
 
 Concurrency
-- Do not pass pointer or reference to local variable or class member across different threads
+- Do not pass pointer or reference to an object (local variable, class member.. any thread object) across different threads. Share the copy of object across threads.
 
 ...
 
