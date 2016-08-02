@@ -13,7 +13,7 @@ Resource Management
 - Use C++11 smart pointers (unique, shared, weak) instead of explicit(naked) new and delete.
 - Avoid using explicit (naked, non-RAII) new and delete. (strong memory leak candidate) 
 - If "new & delete" must be used, wrap in ctor and dtor for automatic clean up (RAII).
-- Do not use smart pointers(owning ptrs) instead for purpose of raw pointers (T*).
+- Do not use smart pointers(owning ptrs) for the purpose of raw(non-owning) pointers (T*).
 - Keep using raw pointers (T*) for non-owning pointers.
 
 Concurrency
