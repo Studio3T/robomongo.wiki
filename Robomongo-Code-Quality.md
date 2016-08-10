@@ -21,7 +21,10 @@ Concurrency
 
 ...
 
-## 2. Static Code Anlaysis Tool
+## 2. Static Code Anlaysis Tools
+
+Visual Studio Spell Checker  
+https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff
 
 ...
 
