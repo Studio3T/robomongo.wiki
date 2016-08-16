@@ -6,7 +6,7 @@
 General
 - Keep things private as much as possible. (variables, functions etc..)
 - Use "const" a lot. Try to refactor "non-const" to "const" where possible (variables, functions, anything possible..)
-- Always initialize a variable with default value. 
+- Always try to initialize a variable with default value. 
 - Make sure member variables are all initialized (uninitialized variables may have undefined values)
 
 Resource Management
@@ -22,21 +22,15 @@ Concurrency
 ...
 
 ## 2. Static Code Anlaysis Tools
-
-Visual Studio Spell Checker  
-https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff
-
-...
-
-## 3. Coding Guidelines
-C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016 
-https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md  
+Spell Checker  
+- We use spell checking for all user/programmer visible texts, comments. Following tool does a pretty good job to ensure this:
+- Visual Studio Spell Checker (https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff)
 
 ...
 
-## 4. References  
+## 3. References  
 C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016 
-https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
+- https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
 
 Scott Meyer's guideline-based books on C++ (http://www.aristeia.com/)
 * Effective Modern C++, Scott Meyers, 2014
