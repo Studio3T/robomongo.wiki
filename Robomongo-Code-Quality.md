@@ -17,11 +17,11 @@ Resource Management
 - Keep using raw pointers (T*) for non-owning purposes.
 
 Concurrency
-- Do not pass pointer or reference to an object (local variable, class member.. any thread object) across different threads. Share the copy of object across threads.
+- Share the copy of object across threads. Do not pass pointer or reference to an object (local variable, class member.. any thread object) across different threads. 
 
 ...
 
-## 2. Static Code Anlaysis Tools
+## 2. Static Code Analysis Tools
 Spell Checker  
 - We use spell checking for all user/programmer visible texts, comments. Following tool does a pretty good job to ensure this:
 - Visual Studio Spell Checker (https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff)
