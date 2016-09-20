@@ -22,11 +22,15 @@ Concurrency
 ...
 
 ## 2. Static Code Analysis Tools
-Spell Checker  
-- We use spell checking for all user/programmer visible texts, comments. Following tool does a pretty good job to ensure this:
-- Visual Studio Spell Checker (https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff)
 
-...
+Spell Checker  
+- We use spell checking for all text (user/programmer visible texts and comments). 
+- Following tool does a pretty good job to ensure this:
+  [Visual Studio Spell Checker](https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff)
+
+To-do:
+ - Add tool similar to "PC Lint" 
+
 
 ## 3. References  
 C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016 
