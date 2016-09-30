@@ -6,7 +6,7 @@
 **General**
 - Keep things private as much as possible. (member variables, functions etc..)
 - Use "const" a lot. Try to refactor "non-const" to "const" where possible (variables, functions, anything possible..)
-- Always try to initialize a variable with default value. (built-in type variables (i.e. int, int*) may/will have garbage value when un-initialized which might result with insidious bugs)
+- Always try to initialize a variable with default value. (built-in type variables (i.e. int, int*) may/will have garbage values when un-initialized which might result with insidious bugs)
 - Make sure member variables are all initialized (uninitialized variables may have undefined values)
 
 **Resource Management**
