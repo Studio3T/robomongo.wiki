@@ -32,6 +32,9 @@ Scott Meyer's guideline-based books on C++ (http://www.aristeia.com/)
 * Effective STL, 2001
 * More Effective C++, 1996  
 
+C++ Coding Standards: 101 Rules, Guidelines, and Best Practices Nov 4, 2004  
+by Herb Sutter and Andrei Alexandrescu
+
 ...
 
 
