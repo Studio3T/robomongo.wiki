@@ -3,10 +3,7 @@
 
 ## 1. Code Checks/Actions Before Commit
 
-The following C/C++ guidelines are extracted from various sources (see "References" for all list) mainly from "C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter"  based on Robomongo project's needs and code structure.
-
-C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016   
-(https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)
+Note: The following guidelines are extracted from various sources (see "References" for all list) mainly from "[C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md)" based on Robomongo project's needs and code structure.
 
 **General**
 - Keep things private as much as possible. (member variables, functions etc..)
