@@ -1,7 +1,7 @@
 Table of Contents:
 
 1. [Build Robomongo - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongo.md) 
-2. [Build Robomongo - Windows] (https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongoOnWindows.md)
+2. [Build Robomongo - Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildingRobomongoOnWindows.md)
 3. [Package Robomongo](wiki/Package-Robomongo)
 4. [Robomongo Code Review](wiki/Robomongo-Code-Review)
 5. [Robomongo Code Quality](wiki/Robomongo-Code-Quality)
