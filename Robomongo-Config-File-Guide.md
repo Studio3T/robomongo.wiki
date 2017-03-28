@@ -13,7 +13,7 @@ MAC
     1.0.x
     /Users/<user>/.config/robomongo/1.0/robomongo.json
     0.9.x
-    /Users/<user>/.config/robomongo/1.0/robomongo.json
+    /Users/<user>/.config/robomongo/0.9/robomongo.json
     0.8.x
     /Users/<user>/.config/robomongo/robomongo.json     
 Linux
