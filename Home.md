@@ -9,3 +9,4 @@ Table of Contents:
 7. [Restore connection strings from versions below 0.9.0 RC2](https://github.com/paralect/robomongo/wiki/Restore-connection-strings-from-versions-below-0.9.0-RC2)
 8. [How to export to CSV](https://github.com/Studio3T/robomongo/wiki/How-to-export-to-CSV)
 9. [Robomongo Config File Guide](https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File-Guide)
+10. [Runtime Dependencies Debugging](https://github.com/Studio3T/robomongo/blob/master/docs/RuntimeDependencies.md)
