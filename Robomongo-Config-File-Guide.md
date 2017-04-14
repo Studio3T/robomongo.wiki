@@ -2,7 +2,7 @@
 Robomongo config file `robomongo.json` locations:
 
 ```
-**Windows**
+Windows
     1.0
     C:\Users\<user>\.3T\robomongo\1.0.0\robomongo.json
 
