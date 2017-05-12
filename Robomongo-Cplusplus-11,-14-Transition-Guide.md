@@ -7,13 +7,15 @@ With C++11 Major release, C++ is almost like a new language. Here are some of th
 
 **a) Principle**
 
-        // C++11
-        std::unique_ptr<DBClient> _dbclient {new DBClient};   // Automatically deleted (even in exception cases)
+```
+// C++11
+std::unique_ptr<DBClient> _dbclient {new DBClient};   // Automatically deleted (even in exception cases)
 
-        // Before C++11
-        DBClient* _dbclient = new DBClient;                   // Should be manually deleted by programmer 
-                                                              // Possible memory leak when exception thrown
-  
+// Before C++11
+DBClient* _dbclient = new DBClient;                   // Should be manually deleted by programmer 
+                                                      // Possible memory leak when exception thrown
+```  
+
 **b) Usage**
 
 // C++11  
