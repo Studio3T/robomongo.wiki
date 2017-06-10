@@ -252,7 +252,8 @@ std::chrono::nanoseconds elapsedTimeNanosec = elapsedTimeNs();
 
 ## C. References
 
-C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016 
+C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, June 8, 2017
+ 
 - https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
 
 Scott Meyer's guideline-based books on C++ (http://www.aristeia.com/)
