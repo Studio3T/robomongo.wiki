@@ -2,7 +2,7 @@
 This guide attempts not only to present some of the key new C++11/14 features but also to help updating existing old code to modern C++11/14 style with examples.
 
 A. [C++11 New Features & Transition Guide](https://github.com/Studio3T/robomongo/wiki/Robomongo-Cplusplus-11,-14-Transition-Guide#a-c11-new-features--transition-guide)   
-B. [C++14 New Features & Transition Guide]()  
+B. [C++14 New Features & Transition Guide](https://github.com/Studio3T/robomongo/wiki/Robomongo-Cplusplus-11,-14-Transition-Guide#b-c14-transition)  
 C. [References]()
 
 ---
@@ -131,8 +131,135 @@ To remove this confusion and problem new pointer literal `nullptr` is defined (t
 ```
 http://en.cppreference.com/w/cpp/language/nullptr
 
-## B. C++14 Transition
 
-...
-...
+---
 
+
+## B. C++14 New Features & Transition Guide
+
+Along with transition to MongoDB 3.4, we have updated our tool chain and it is now possible to use latest modern C++14 features in Robomongo code base. 
+(Note: Theoretically, C++17 is the current latest C++ version, but we can say C++14 is the latest practically used and implemented by most compiler vendors.)
+
+We are using following modern compilers for Windows, Linux and MAC OS in order:
+
+- Visual Studio 2015 Update 3
+- GCC 5.4.1
+- Clang version: Apple LLVM version 7.3.0 (clang-703.0.31)
+
+Some of the C++14 features we will be able to use and plan to use are below:
+
+**1. Automatic return type deduction for functions**
+
+```
+// In C++14: using 'auto' as function return type
+auto const& getCollections() const 
+{
+    std::vector<MongoCollection> collections;    
+    ...
+    return collections;
+}
+
+// Before C++14
+std::vector<MongoCollection> const& getCollections() const 
+{
+    std::vector<MongoCollection> collections;    
+    ...
+    return collections;
+}
+
+```
+
+**2. Binary, time and string literals**
+
+Binary literals:
+```
+    int binNumA = 0b01100001;
+    int binNumB = 0b1001;
+```
+
+Time literals: (defined in `#include <chrono>`)
+
+``` 
+    auto sec = 42s;     // second
+    auto msec = 42ms;   // millisecond
+    auto usec = 42us;   // microsecond
+    auto nsec = 42ns;   // nanosecond
+    auto min = 42min;   // minute
+    auto hour = 42h;    // hours
+```
+
+String literals:
+```
+    auto strA = "42"s;      // std::string
+    auto strB = "42";       // const char*
+
+```
+
+**3. Generic lambdas and initial values for lambda captures**
+
+With C++14 it is possible to write generic lambdas using `auto` with arguments which accepts different type of parameters. Below the example lambda function `saveEventId` function uses "`(auto const& event)`" and we are able to process two different type of events with one generic lambda function.
+
+```
+    class TimerExpiredEvent;
+    class BackupStartedEvent;    
+
+     // C++14 generic lambda
+    auto saveEventId = [](auto const& event) {
+        // ...
+        _eventIds.push_back(event.id());
+    };
+
+    saveEventId(timerExpiredEvent);
+    saveEventId(backupStartedEvent);
+```
+
+
+Showing another example for setting initial values for lambda capture variables:
+
+```
+using namespace chrono::high_resolution_clock;  // for simplicity
+
+// C++14 lambda function using 'now()' as initial value for 'capturedTime'
+auto elapsedTimeNs = [capturedTime = now()] () { 
+    return (now() - capturedTime);
+};
+
+// Some operation to calculate its time  
+runDatabaseBackup();
+
+// Result in nanoseconds
+std::chrono::nanoseconds elapsedTimeNanosec = elapsedTimeNs();
+
+```
+
+**4. Digit separators**
+
+**Note**: Digit separators (single quote ' ) are for better readability, they are not visible by the compiler. 
+
+```
+    // Decimal - following values are identical to compiler
+    int x = 1'000'000;      
+    int y = 1'000'0'00;
+
+    // Binary
+    int binNumA = 0b0110'0001;
+    int binNumB = 0b10'00'10'01;
+
+    // Hex
+    auto hexA = 0x1001'0000'1011;  // deduced as long long
+    auto hexB = 0x1010'1001;       // deduced as int
+```
+
+## C. References
+
+C++ Core Guidelines by Bjarne Stroustrup, Herb Sutter, July 28, 2016 
+- https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
+
+Scott Meyer's guideline-based books on C++ (http://www.aristeia.com/)
+* Effective Modern C++, Scott Meyers, 2014
+* Effective C++, Third Edition, 2005
+* Effective STL, 2001
+* More Effective C++, 1996  
+
+C++ Coding Standards: 101 Rules, Guidelines, and Best Practices Nov 4, 2004  
+by Herb Sutter and Andrei Alexandrescu
