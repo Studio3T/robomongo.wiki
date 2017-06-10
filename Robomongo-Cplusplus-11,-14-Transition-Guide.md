@@ -1,48 +1,138 @@
 
-## C++11 Transition
+This guide attempts not only to present some of the key new C++11/14 features but also to help updating existing old code to modern C++11/14 style with examples.
 
-With C++11 Major release, C++ is almost like a new language. Here are some of the C++11 features that we use for new code and we incrementally refactor our existing code with.  
+A. [C++11 New Features & Transition Guide]()   
+B. [C++14 New Features & Transition Guide]()  
+C. [References]()
 
-### 1. Using smart pointer `std::unique_ptr<T>` instead of `T* (owning pointer)`:
+---
 
-**a) Principle**
+## A. C++11 New Features & Transition Guide 
+
+There are fundamental changes in C++ with C++11 Major release. Here are some of the C++11 features that we use for new code and we incrementally refactor our existing code with.  
+
+#### 1. Use smart pointer `std::unique_ptr<T>` instead of `T* (owning pointer)`:
+
+Important Note: 
+`std::unique_ptr<T>` is created to replace `T* (owning pointer)` not for `T* (non-owning aka raw pointer)`.
+Usage of `T* (non-owning aka raw pointer)` is still absolutely valid and suggested. More: [CppCon 2014: Herb Sutter "Back to the Basics! Essentials of Modern C++ Style", 12:09](https://youtu.be/xnqTKD8uD64?t=729)
+
+**a) Feature**
 
 ```
 // C++11
-std::unique_ptr<DBClient> _dbclient {new DBClient};   // Automatically deleted (even in exception cases)
+std::unique_ptr<DBClient> _dbclient {new DBClient};   
+    // Automatically deleted (even in exception cases)
 
 // Before C++11
-DBClient* _dbclient = new DBClient;                   // Should be manually deleted by programmer 
-                                                      // Possible memory leak when exception thrown
+DBClient* _dbclient = new DBClient;                   
+    // Must be manually deleted by programmer (easy to forget or make mistake)
+    // Crash when deleted more than once
+    // Memory leak if exception is thrown before line of 'delete _dbclient;'
 ```  
 
-**b) Usage**
+**b) Usage & How to change existing code**
 
+```
 // C++11  
-
-       DBClient* getClient() const { return _dbclient.get(); } 
+DBClient* getClient() const { return _dbclient.get(); } 
     
-// Before C++11
-          
-       DBClient* getClient() const { return _dbclient; }      
+// Before C++11          
+DBClient* getClient() const { return _dbclient; }      
+```    
+
+```
+// C++11  
+_dbclient.reset(new DBClient);
     
+// Before C++11          
+_dbclient = new DBClient;       
+```    
 
-// todo ...
+**2. New range-for: `for(auto const& name : _names)`**
 
-**2. New range-for: `for(auto const& name : _namesVector)`**
-
-    
-        for (auto const& database: _databases)
-            database.clone(); 
-        
+```    
+// C++11
+for (auto const& database: _databases)
+    database.backup(); 
+```        
 
 instead of 
 
-        for (QList<MongoDatabase *>::const_iterator it = _databases.begin(); it != _databases.end(); ++it)
-            it->clone();
+```
+// Before C++11
+for (std::vector<MongoDatabase*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
+    itr->backup();
+```
 
-**3. `auto`**
+**3. `auto` keyword for automatic type deduction**
 
-`auto db = new Database;`
+```
+// C++11  
+auto itr = _databases.begin()
+    // 'itr's type automatically deduces as 'std::vector<MongoDatabase*>::const_iterator'    
 
-// todo
+// Before C++11          
+std::vector<MongoDatabase*>::const_iterator itr = _databases.begin()
+
+```    
+
+Of course with `auto` the the range-for also becomes much shorter and easy to write.  
+Using the same example above:
+
+```    
+// C++11
+for (auto const& database: _databases)
+    database.backup(); 
+    // Note that simple 'auto const&' has actually much more powerful than it looks.
+    // - 'auto' creates easily maintainable code with automatic type deduction  
+    // - 'const' for correctness, prevents accidental changes to 'database' variable 
+    //    and lets compiler to optimize code for faster compile & run-time
+    // - '&' for performance, makes sure that we do not want the copy of 'database'
+
+// Before C++11
+for (std::vector<MongoDatabase*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
+    itr->backup();
+```
+
+One warning about `auto`, over-using this feature might not be a very good idea since the type will not be visible to programmer, it will diminish code readability.   
+Example:
+
+```
+// Here it might be hard to read or debug this code if the function names are not very clear
+auto extraOptions = getExtraOptions();
+auto engineType= getStorageEngineType();
+...
+createCollection(serverName, dbVersion, extraOptions, engineType);
+
+```
+
+**4. `nullptr`, the pointer literal**
+
+Before C++11, `NULL` macro and `0` were used for null pointer value.
+Since `NULL` and `0` were not special pointer types, there were places where overload resolution of C++ might get confused and another problem with `NULL` macro wat it could be defined with different values. 
+
+To remove this confusion and problem new pointer literal `nullptr` is defined (type of `std::nullptr_t`).
+
+> From Bjarne Stroustrup's C++ Style and Technique FAQ:
+
+> In C++, the definition of NULL is 0, so there is only an aesthetic difference. I prefer to avoid macros, so I use 0. Another problem with NULL is that people sometimes mistakenly believe that it is different from 0 and/or not an integer. In pre-standard code, NULL was/is sometimes defined to something unsuitable and therefore had/has to be avoided. That's less common these days.
+
+> If you have to name the null pointer, call it nullptr; that's what it's called in C++11.
+
+```
+// C++11
+    DBClient* dbclient = nullptr;
+
+// Before C++11
+    DBClient* dbclient = 0;
+    DBClient* dbclient = NULL;
+}
+```
+http://en.cppreference.com/w/cpp/language/nullptr
+
+## B. C++14 Transition
+
+...
+...
+
