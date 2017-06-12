@@ -30,7 +30,7 @@ std::unique_ptr<DBClient> _dbclient {new DBClient};
 
 // Before C++11
 DBClient* _dbclient = new DBClient;                   
-    // Must be manually deleted by programmer (easy to forget or make mistake, leads to memory leak)
+    // Must be manually deleted by programmer (easy to forget, leads to memory leak)
     // Crash when deleted more than once
     // Memory leak if exception is thrown before line of 'delete _dbclient;'
 ```  
