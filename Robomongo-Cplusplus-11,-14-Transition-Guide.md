@@ -25,7 +25,7 @@ Usage of `T* (non-owning aka raw pointer)` is still absolutely valid and suggest
 
 ```
 // C++11
-std::unique_ptr<DBClient> _dbclient {new DBClient};   
+std::unique_ptr<DBClient> _dbclient { new DBClient };   
     // Automatically deleted (even in exception cases)
 
 // Before C++11
@@ -89,11 +89,11 @@ Using the same example above:
 // C++11
 for (auto const& database: _databases)
     database.backup(); 
-    // Note that simple 'auto const&' has actually much more powerful than it looks.
+    // Note that simple 'auto const&' is actually much more powerful than it looks.
     // - 'auto' creates easily maintainable code with automatic type deduction  
     // - 'const' for correctness, prevents accidental changes to 'database' variable 
     //    and lets compiler to optimize code for faster compile & run-time
-    // - '&' for performance, makes sure that we do not want the copy of 'database'
+    // - '&' for performance, to avoid unnecessary copy of 'database'
 
 // Before C++11
 for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
@@ -104,7 +104,9 @@ One warning about `auto`, over-using this feature might not be a very good idea 
 Example:
 
 ```
-// Here it might be hard to read or debug this code if the function names are not very clear
+// Here it might be hard to read or debug this code if the function names 
+// are not very clear
+
 auto extraOptions = getExtraOptions();
 auto engineType= getStorageEngineType();
 ...
@@ -115,7 +117,7 @@ createCollection(serverName, dbVersion, extraOptions, engineType);
 **4. `nullptr`, the pointer literal**
 
 Before C++11, `NULL` macro and `0` were used for null pointer value.
-Since `NULL` and `0` were not special pointer types, there were places where overload resolution of C++ might get confused and another problem with `NULL` macro wat it could be defined with different values. 
+Since `NULL` and `0` were not special pointer types, there were places where overload resolution of C++ might get confused and another problem with `NULL` macro was that it could be defined with different values. 
 
 To remove this confusion and problem new pointer literal `nullptr` is defined (type of `std::nullptr_t`).
 
@@ -153,7 +155,7 @@ We are using following modern compilers for Windows, Linux and MAC OS in order:
 
 Some of the C++14 features we will be able to use and plan to use are below:
 
-**1. Automatic return type deduction for functions**
+**a. Automatic return type deduction for functions**
 
 ```
 // In C++14: using 'auto' as function return type
@@ -174,7 +176,7 @@ std::vector<MongoCollection> const& getCollections() const
 
 ```
 
-**2. Binary, time and string literals**
+**b. Binary, time and string literals**
 
 Binary literals:
 ```
@@ -200,15 +202,15 @@ String literals:
 
 ```
 
-**3. Generic lambdas and initial values for lambda captures**
+**c. Generic lambdas and initial values for lambda captures**
 
-With C++14 it is possible to write generic lambdas using `auto` with arguments which accepts different type of parameters. Below the example lambda function `saveEventId` function uses "`(auto const& event)`" and we are able to process two different type of events with one generic lambda function.
+With C++14 it is possible to write generic lambdas using `auto` with parameters which makes lambda generic to accept different type of arguments. Below the example lambda function `saveEventId` function uses "`(auto const& event)`" and we are able to process two different type of events with one generic lambda function.
 
 ```
     class TimerExpiredEvent;
     class BackupStartedEvent;    
 
-     // C++14 generic lambda
+     // C++14 generic lambda with "auto const& event"
     auto saveEventId = [](auto const& event) {
         // ...
         _eventIds.push_back(event.id());
@@ -224,7 +226,8 @@ Showing another example for setting initial values for lambda capture variables:
 ```
 using namespace chrono::high_resolution_clock;  // for simplicity
 
-// C++14 lambda function using 'now()' as initial value for 'capturedTime'
+// C++14 lambda function using 'now()' as initial value 
+// for 'capturedTime'
 auto elapsedTimeNs = [capturedTime = now()] () { 
     return (now() - capturedTime);
 };
@@ -237,12 +240,12 @@ std::chrono::nanoseconds elapsedTimeNanosec = elapsedTimeNs();
 
 ```
 
-**4. Digit separators**
+**d. Digit separators**
 
-**Note**: Digit separators (single quote ' ) are for better readability, they are not visible by the compiler. 
+Important to note that Digit separators (single quote ' ) are designed for better readability, they are not visible to the compiler. 
 
 ```
-    // Decimal - following values are identical to compiler
+    // Decimal - following two values are identical to the compiler
     int x = 1'000'000;      
     int y = 1'000'0'00;
 
