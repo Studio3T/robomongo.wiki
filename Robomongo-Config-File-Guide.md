@@ -3,6 +3,9 @@ Robomongo config file `robomongo.json` locations:
 
 ```
 Windows
+    1.1
+    C:\Users\<user>\.3T\robo-3t\1.1.0\robo3t.json
+
     1.0
     C:\Users\<user>\.3T\robomongo\1.0.0\robomongo.json
 
@@ -16,6 +19,9 @@ Windows
     C:\Users\<user>\.config\robomongo\robomongo.json   
 
 MAC
+    1.1
+    C:\Users\<user>\.3T\robo-3t\1.1.0\robo3t.json
+
     1.0
     /Users/<user>/.3T/robomongo/1.0.0/robomongo.json
 
@@ -29,6 +35,9 @@ MAC
     /Users/<user>/.config/robomongo/robomongo.json     
 
 Linux
+    1.1
+    C:\Users\<user>\.3T\robo-3t\1.1.0\robo3t.json
+
     1.0
     /home/<user>/.3T/robomongo/1.0.0/robomongo.json
 
