@@ -46,6 +46,7 @@ DBClient* getClient() const { return _dbclient; }
 _dbclient.reset(new DBClient);
     
 // Before C++11          
+delete _dbclient;
 _dbclient = new DBClient;       
 ```    
 
