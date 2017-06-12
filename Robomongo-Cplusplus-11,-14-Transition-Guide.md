@@ -13,8 +13,12 @@ There are fundamental changes in C++ with C++11 Major release. Here are some of 
 
 #### 1. Use smart pointer `std::unique_ptr<T>` instead of `T* (owning pointer)`:
 
-Important Note: 
-`std::unique_ptr<T>` is created to replace `T* (owning pointer)` not for `T* (non-owning aka raw pointer)`.
+Compared to other C++11 features smart pointers have much more importance. Because with automatically deleted smart pointers, C++ finally avoids all the problems (forgot-to-delete memory leaks, exception caused memory leaks, double deletion crashes etc..) caused by old C-style code (`new/delete`).
+
+`std::unique_ptr<T>` is the default choice and replacement for `T* (owning pointer)` but other smart pointers (shared_ptr, weak_ptr) can also be used in appropriated cases.
+
+**Important Note:**   
+`std::unique_ptr<T>` (and other smart pointers) are created to replace `T* (owning pointer)` not `T* (non-owning aka raw pointer)`.
 Usage of `T* (non-owning aka raw pointer)` is still absolutely valid and suggested. More: [CppCon 2014: Herb Sutter "Back to the Basics! Essentials of Modern C++ Style", 12:09](https://youtu.be/xnqTKD8uD64?t=729)
 
 **a) Feature**
@@ -26,7 +30,7 @@ std::unique_ptr<DBClient> _dbclient {new DBClient};
 
 // Before C++11
 DBClient* _dbclient = new DBClient;                   
-    // Must be manually deleted by programmer (easy to forget or make mistake)
+    // Must be manually deleted by programmer (easy to forget or make mistake, leads to memory leak)
     // Crash when deleted more than once
     // Memory leak if exception is thrown before line of 'delete _dbclient;'
 ```  
@@ -62,7 +66,7 @@ instead of
 
 ```
 // Before C++11
-for (std::vector<MongoDatabase*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
+for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
     itr->backup();
 ```
 
@@ -71,10 +75,10 @@ for (std::vector<MongoDatabase*>::const_iterator itr = _databases.begin(); itr !
 ```
 // C++11  
 auto itr = _databases.begin()
-    // 'itr's type automatically deduces as 'std::vector<MongoDatabase*>::const_iterator'    
+    // 'itr's type automatically deduced as 'std::vector<Database*>::const_iterator'    
 
 // Before C++11          
-std::vector<MongoDatabase*>::const_iterator itr = _databases.begin()
+std::vector<Database*>::const_iterator itr = _databases.begin()
 
 ```    
 
@@ -92,7 +96,7 @@ for (auto const& database: _databases)
     // - '&' for performance, makes sure that we do not want the copy of 'database'
 
 // Before C++11
-for (std::vector<MongoDatabase*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
+for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
     itr->backup();
 ```
 
