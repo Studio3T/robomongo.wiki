@@ -8,7 +8,7 @@ Let's see some of the ECMAScript 2015 features with examples:
 ### i. Arrow Functions  
 Arrow functions are a great addition to the JavaScript language. They make for short and concise code. 
 
-```
+```js
 // With ECMAScript 2015: Arrow Functions
 db.Bills.find({}).limit(3).map( doc => doc._id );
 
@@ -33,7 +33,7 @@ Before ECMAScript 2015, computed property names such as `[month + '20']` was cau
 
 Here is an example of default values for function parameters how it was done before ECMAScript 2015 and how easy now with ECMAScript 2015:
 
-```
+```js
 // ECMAScript 2015
 var link = function(height = 50, color = 'red', url = 'blog.robomongo.org') {
     // ... some code
@@ -58,7 +58,7 @@ ECMAScript 2015 provides two new ways of declaring variables: `let` and `const`.
 
 In the following code, the let-declared variable `tmp` only exists inside the block that starts in line (A):
 
-```
+```js
 function order(x, y) {
     if (x > y) { // (A)
         let tmp = x;
@@ -73,7 +73,7 @@ function order(x, y) {
 **b. `const`:**  
 `const` works like `let`, but the variable you declare must be immediately initialized, with a value that can’t be changed afterwards.
 
-```
+```js
 const MAX_COLLECTION_SIZE;
     // SyntaxError: Missing initializer in const declaration
 
