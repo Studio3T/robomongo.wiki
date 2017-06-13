@@ -23,7 +23,7 @@ Usage of `T* (non-owning aka raw pointer)` is still absolutely valid and suggest
 
 **a) Feature**
 
-```
+``` c++
 // C++11
 std::unique_ptr<DBClient> _dbclient { new DBClient };   
     // Automatically deleted (even in exception cases)
@@ -37,7 +37,7 @@ DBClient* _dbclient = new DBClient;
 
 **b) Usage & How to change existing code**
 
-```
+```c++
 // C++11  
 DBClient* getClient() const { return _dbclient.get(); } 
     
@@ -45,7 +45,7 @@ DBClient* getClient() const { return _dbclient.get(); }
 DBClient* getClient() const { return _dbclient; }      
 ```    
 
-```
+```c++
 // C++11  
 _dbclient.reset(new DBClient);
     
@@ -56,7 +56,7 @@ _dbclient = new DBClient;
 
 **2. New range-for: `for(auto const& name : _names)`**
 
-```    
+```c++    
 // C++11
 for (auto const& database: _databases)
     database.backup(); 
@@ -64,7 +64,7 @@ for (auto const& database: _databases)
 
 instead of 
 
-```
+```c++
 // Before C++11
 for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
     itr->backup();
@@ -72,7 +72,7 @@ for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _da
 
 **3. `auto` keyword for automatic type deduction**
 
-```
+```c++
 // C++11  
 auto itr = _databases.begin()
     // 'itr's type automatically deduced as 'std::vector<Database*>::const_iterator'    
@@ -85,7 +85,7 @@ std::vector<Database*>::const_iterator itr = _databases.begin()
 Of course with `auto` the the range-for also becomes much shorter and easy to write.  
 Using the same example above:
 
-```    
+```    c++
 // C++11
 for (auto const& database: _databases)
     database.backup(); 
@@ -103,7 +103,7 @@ for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _da
 One warning about `auto`, over-using this feature might not be a very good idea since the type will not be visible to programmer, it will diminish code readability.   
 Example:
 
-```
+```c++
 // Here it might be hard to read or debug this code if the function names 
 // are not very clear
 
@@ -127,7 +127,7 @@ To remove this confusion and problem new pointer literal `nullptr` is defined (t
 
 > If you have to name the null pointer, call it nullptr; that's what it's called in C++11.
 
-```
+```c++
 // C++11
     DBClient* dbclient = nullptr;
 
@@ -157,7 +157,7 @@ Some of the C++14 features we will be able to use and plan to use are below:
 
 **a. Automatic return type deduction for functions**
 
-```
+```c++
 // In C++14: using 'auto' as function return type
 auto const& getCollections() const 
 {
@@ -179,14 +179,14 @@ std::vector<MongoCollection> const& getCollections() const
 **b. Binary, time and string literals**
 
 Binary literals:
-```
+```c++
     int binNumA = 0b01100001;
     int binNumB = 0b1001;
 ```
 
 Time literals: (defined in `#include <chrono>`)
 
-``` 
+``` c++
     auto sec = 42s;     // second
     auto msec = 42ms;   // millisecond
     auto usec = 42us;   // microsecond
@@ -196,7 +196,7 @@ Time literals: (defined in `#include <chrono>`)
 ```
 
 String literals:
-```
+```c++
     auto strA = "42"s;      // std::string
     auto strB = "42";       // const char*
 
@@ -206,7 +206,7 @@ String literals:
 
 With C++14 it is possible to write generic lambdas using `auto` with parameters which makes lambda generic to accept different type of arguments. Below the example lambda function `saveEventId` function uses "`(auto const& event)`" and we are able to process two different type of events with one generic lambda function.
 
-```
+```c++
     class TimerExpiredEvent;
     class BackupStartedEvent;    
 
@@ -223,7 +223,7 @@ With C++14 it is possible to write generic lambdas using `auto` with parameters 
 
 Showing another example for setting initial values for lambda capture variables:
 
-```
+```c++
 using namespace chrono::high_resolution_clock;  // for simplicity
 
 // C++14 lambda function using 'now()' as initial value 
@@ -244,7 +244,7 @@ std::chrono::nanoseconds elapsedTimeNanosec = elapsedTimeNs();
 
 Important to note that Digit separators (single quote ' ) are designed for better readability, they are not visible to the compiler. 
 
-```
+```c++
     // Decimal - following two values are identical to the compiler
     int x = 1'000'000;      
     int y = 1'000'0'00;
