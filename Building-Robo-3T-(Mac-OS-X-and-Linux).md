@@ -143,4 +143,3 @@ $ sudo yum install mesa-libGL
 $ sudo yum install mesa-libGL-devel
   ```
 
-
