@@ -60,11 +60,7 @@ _dbclient = new DBClient;
 // C++11
 for (auto const& database: _databases)
     database.backup(); 
-```        
 
-instead of 
-
-```c++
 // Before C++11
 for (std::vector<Database*>::const_iterator itr = _databases.begin(); itr != _databases.end(); ++itr)
     itr->backup();
