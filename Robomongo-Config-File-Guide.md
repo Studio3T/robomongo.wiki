@@ -46,7 +46,7 @@ MAC
 
 Linux
     1.1
-    C:\Users\<user>\.3T\robo-3t\1.1.1\robo3t.json
+    /home/<user>/.3T/robo-3t/1.1.1/robo3t.json
 
     1.0
     /home/<user>/.3T/robomongo/1.0.0/robomongo.json
