@@ -59,7 +59,7 @@ class MongoDocument
 
 When writing comments, write them as English prose, which means they should use proper capitalization, punctuation, etc. Always start comments with a capital letter.
 
-We follow http://google-styleguide.googlecode.com/svn/trunk/cppguide.xml#Comments for **placement** of comments.
+We follow https://google.github.io/styleguide/cppguide.html#Comments for **placement** of comments.
 
 As for style, we use javadocs in classes and methods (public or private):
 
