@@ -44,7 +44,7 @@ DBQuery.prototype.toCSV = function(deliminator, textQualifier)
     var line = '';
 
     for (var index in headers) {
-        line += headers[index] + ',';
+        line += textQualifier + headers[index] + textQualifier + deliminator;
     }
 
     line = line.slice(0, -1);
