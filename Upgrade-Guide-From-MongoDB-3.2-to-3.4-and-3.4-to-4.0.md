@@ -136,7 +136,7 @@ using namespace std;
 int main()
 {
     std::ifstream inFile("in.txt");  // release-link-objects.txt from robo-shell build
-    ofstream outFile{ "out.txt" };   // Copy content of this file into Robo *.objects file
+    ofstream outFile("out.txt");   // Copy content of this file into Robo *.objects file
 
     std::string line;
     std::string const gcc("gcc -o"), gpp("g++ -o");
