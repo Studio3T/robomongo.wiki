@@ -12,4 +12,4 @@ Table of Contents:
 10. [How to export to CSV](https://github.com/Studio3T/robomongo/wiki/How-to-export-to-CSV)
 11. [Robo 3T Config File Guide](https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File-Guide)
 12. [Runtime Dependencies Debugging](https://github.com/Studio3T/robomongo/blob/master/docs/RuntimeDependencies.md)
-13. [Transition Guide From MongoDB 3.2 to 3.4](https://github.com/Studio3T/robomongo/wiki/Transition-Guide-From-MongoDB-3.2-to-3.4)
+13. [Upgrade Guide From MongoDB 3.2 to 3.4 and 3.4 to 4.0](https://github.com/Studio3T/robomongo/wiki/Upgrade-Guide-From-MongoDB-3.2-to-3.4-and-3.4-to-4.0)
