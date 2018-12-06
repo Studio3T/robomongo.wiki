@@ -30,7 +30,7 @@ For 3.4
 >     Python 2.7
 >     SCons 2.3.5 or newer (for MSVC 2015 support)
 
-**b) Robo 3T Requirements (For 3.4)**
+**b) Robo 3T Requirements (Optional & for 3.4) **
 
 Windows Only:  
 Due to compiler change use Qt installer `msvc2015` version instead of `msvc2013`.  
@@ -75,12 +75,8 @@ Update the tags if required:
   ```
 
 b) Build robomongo-shell  
-- See build pages on https://github.com/Studio3T/robomongo/wiki
-- Scons error on Windows: cheetah module not found
-  ```
-    copy C:\Users\<user>\AppData\Roaming\Python\Python27\site-packages
-    to C:\Python27\Lib\site-packages 
-  ```
+- See: https://github.com/Studio3T/robomongo/wiki
+
 c) Apply Robomongo changes into new robomongo-shell.
 
 d) Build robomongo-shell again after code changes
@@ -99,7 +95,7 @@ Do the steps for each platform:
 - Delete file `build/opt/mongo/mongo.exe` for Windows (or `build/opt/mongo/mongo` for other OSes)  
 - `robomongo-shell\bin\build > release-link-objects.txt // Windows`   
 - `robomongo-shell\bin\build debug > debug-link-objects.txt // Windows`  
-- For MacOS (and probably for Ubuntu too) use the program in section e-1) Object File Parser
+- For MacOS (and probably for Ubuntu too) use the program in section z-1) Object File Parser
 - Copy object file names into `robomongo\cmake\mongodb\*.objects` files accordingly.
 
 More:  
@@ -109,13 +105,21 @@ d) Build robomongo
 See https://github.com/Studio3T/robomongo/wiki
 
 e) Connect to localhost
-If crashes during connection are seen, make sure Robo do the same as "mongo.exe" initializes mongo shell 
+If crashes during connection are seen, make sure Robo do the same as "mongo.exe" initializes mongo shell.  
+
 See:
 https://github.com/Studio3T/robomongo/commit/5dd5019f57e4c3195b7daa1ec660d458ec00c79a#diff-511460a50dc740480d3b180d969bfe76R43
 
-#### e) Appendix
+f) Connect to Mongo Atlas to test SSL and Replica Set 
+- Make sure robo-shell SSL patches are applied
 
-##### e-1) Object File Parser
+g) Connect to remote server with SSH 
+
+h) Check run, install and pack commands are working
+
+#### z) Appendix
+
+##### z-1) Object File Parser
 
 ``` C++
 #include "stdafx.h"
