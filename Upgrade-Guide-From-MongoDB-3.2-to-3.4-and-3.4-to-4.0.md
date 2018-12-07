@@ -96,7 +96,8 @@ Do the steps for each platform:
 - `robomongo-shell\bin\build > release-link-objects.txt // Windows`   
 - `robomongo-shell\bin\build debug > debug-link-objects.txt // Windows`  
 - For MacOS (and probably for Ubuntu too) use the program in section z-1) Object File Parser
-- Copy object file names into `robomongo\cmake\mongodb\*.objects` files accordingly.
+- Copy object file names from out.txt into `robomongo\cmake\mongodb\*.objects` files accordingly.
+- For next step, if Robo build fails, make sure there is no other file types than *.o. in `robomongo\cmake\mongodb\*.objects` files.
 
 More:  
 https://github.com/Studio3T/robomongo/blob/master/cmake/mongodb/README.md
