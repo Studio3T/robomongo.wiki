@@ -26,4 +26,4 @@ At every program start (or reloading of Welcome tab from menu), Robo looks at La
  },
 ```
 
-If the creation date of the files are newer that the dates stored in config file, Robo downloads and uses the new files from https://rm-feed.3t.io/1.3.1/image.png, updates the "wtXLastModifiedDate" params in config file. Otherwise, Robo will use the local files under `C:\Users\<user>\.3T\robo-3t\1.3.1\cache\` folder.
+If the creation date of the files are newer than the dates stored in config file, Robo downloads & uses the new files from https://rm-feed.3t.io/1.3.1/image.png and updates the "wtXLastModifiedDate" params in config file. Otherwise, Robo will use the local files under `C:\Users\<user>\.3T\robo-3t\1.3.1\cache\` folder.
