@@ -10,10 +10,10 @@ The text before the first `<br/>` in contents.txt.
 The text after the first `<br/>` in contents.txt. 
 
 **Notes:**  
-- Robo expects the files to be in this URL: https://rm-feed.3t.io/1.3.1/image.png and .../1.3.1/contents.txt   
+- Robo expects the files to be in this URL: https://rm-feed.3t.io/1.3.1/image.png and `.../1.3.1/contents.txt`   
 (1.3.1 is the full version of Robo from installer files)
 
-- Local image.png and contents.txt files are located in "C:\Users\<user>\.3T\robo-3t\1.3.1\cache\" folder. 
+- Local image.png and contents.txt files are located in `C:\Users\<user>\.3T\robo-3t\1.3.1\cache\` folder. 
 
 **How it works:**   
 At every program start (or reloading of Welcome tab from menu), Robo looks at LastModifiedHeader of reply from network request for image.png (contents.txt) and compare it with these data in config file robo3t.json:  
@@ -26,4 +26,4 @@ At every program start (or reloading of Welcome tab from menu), Robo looks at La
  },
 ```
 
-If the creation date of the files are newer that the dates stored in config file, Robo downloads and uses the new files from https://rm-feed.3t.io/1.3.1/image.png, updates the "wtXLastModifiedDate" params in config file. Otherwise, Robo will use the local files under C:\Users\<user>\.3T\robo-3t\1.3.1\cache\ folder.
+If the creation date of the files are newer that the dates stored in config file, Robo downloads and uses the new files from https://rm-feed.3t.io/1.3.1/image.png, updates the "wtXLastModifiedDate" params in config file. Otherwise, Robo will use the local files under `C:\Users\<user>\.3T\robo-3t\1.3.1\cache\` folder.
