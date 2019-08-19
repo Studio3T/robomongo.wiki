@@ -7,11 +7,11 @@ Workaround Solution: How to export to CSV
 
 **1)** Create `.robomongorc.js` file with the following function into your home directory.
 
-(Note: Specials thanks to @jeff-phil for this function: https://github.com/Studio3T/robomongo/issues/348#issuecomment-29362405)
+(Note: Specials thanks to @jeff-phil for this function: https://github.com/Studio3T/robomongo/issues/348#issuecomment-29362405 and @Ian Newson for the way to do it for aggregates https://stackoverflow.com/questions/16468602/mongoexport-aggregate-export-to-a-csv-file/48928948#48928948 )
 
 ```
 // Export to CSV function
-DBQuery.prototype.toCSV = function(deliminator, textQualifier) 
+function toCSV (deliminator, textQualifier) 
 {
     var count = -1;
     var headers = [];
@@ -64,6 +64,8 @@ DBQuery.prototype.toCSV = function(deliminator, textQualifier)
         print(line);
     }
 }
+DBQuery.prototype.toCSV=toCSV; //regular find
+DBCommandCursor.prototype.toCSV=toCSV; //aggregates
 ```
 
 **2)** Close/open Robomongo to load  the script.
