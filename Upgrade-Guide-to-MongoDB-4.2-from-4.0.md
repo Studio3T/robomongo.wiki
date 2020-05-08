@@ -138,7 +138,7 @@ h) Check run, install and pack commands are working
 
 open x64 Native Tools Command Prompt for VS 2017  
 cl /EHsc obj_file_parser.cpp  
-obj_file_parser.exe mac_rel.txt	// macOS release build output
+obj_file_parser.exe mac_rel.txt	// macOS release build output  
 Check if out.txt file consists of `*.o` relative paths
 
 ``` C++
