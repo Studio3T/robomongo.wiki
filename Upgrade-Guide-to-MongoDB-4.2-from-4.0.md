@@ -83,6 +83,8 @@ Example macOS release build: `build > build_output\mac_rel.txt`
 
 ### STEP-4: Update & Build robomongo Repo:
 
+First, check/make notes of cmake/config related changes for all last version commits.  
+
 a) Update `\robomongo\bin\configure.bat` with updated compiler (if needed)  
 Example: From "Visual Studio 12 2013 Win64" to "Visual Studio 14 2015 Win64" 
 
@@ -99,15 +101,23 @@ c) Update `\robomongo\cmake\mongodb\` release and debug objects
 **macOS & Ubuntu**
 - Do clean builds with output to file (if you did not already)  
 Example macOS release build: `build > build_output\mac_rel.txt`  
-- Use the program in section z-1) Object File Parser
+- See section z-1) Object File Parser
 - Copy object file names from out.txt into `robomongo\cmake\mongodb\*.objects` files accordingly.
 - For next step, if Robo build fails, make sure there is no other file types than *.o. in `robomongo\cmake\mongodb\*.objects` files.
+- Remove "build/opt/mongo/shell/dbshell.o" from \cmake\mongodb\<macosx or ubuntu>-release.objects in case of error:  
+```  
+Undefined symbols for architecture x86_64:
+  "_main", referenced from:
+     implicit entry/start for main executable
+```  
 
 More:  
 https://github.com/Studio3T/robomongo/blob/master/cmake/mongodb/README.md
 
-d) Build robomongo   
-See https://github.com/Studio3T/robomongo/wiki
+**d) Build robomongo**   
+See: https://github.com/Studio3T/robomongo/wiki  
+Important: Check robo-shell build output "*.lib"s (-lxx for Linux) to solve robomongo link errors  
+  - Ex: https://github.com/Studio3T/robomongo/commit/0764d25df461b7f7704aa336bebef2f51fbb6a6b  
 
 e) Connect to localhost
 If crashes during connection are seen, make sure Robo do the same as "mongo.exe" initializes mongo shell.  
@@ -122,14 +132,14 @@ g) Connect to remote server with SSH
 
 h) Check run, install and pack commands are working
 
-#### z) Appendix
+### z) Appendix
 
-##### z-1) Object File Parser
+#### z-1) Object File Parser
 
 open x64 Native Tools Command Prompt for VS 2017  
 cl /EHsc obj_file_parser.cpp  
-obj_file_parser.exe mac_rel.txt	// macOS release  
-Check out.txt file consists of `*.o` relative paths
+obj_file_parser.exe mac_rel.txt	// macOS release build output
+Check if out.txt file consists of `*.o` relative paths
 
 ``` C++
 #include <iostream>
