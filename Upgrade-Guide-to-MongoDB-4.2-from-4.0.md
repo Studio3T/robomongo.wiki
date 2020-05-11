@@ -73,6 +73,7 @@ Update the tags if required:
 
 b) Build robomongo-shell  
 
+- Check/update `bin/*` files of robo/robo-shell for each platform   
 - See: https://github.com/Studio3T/robomongo/wiki
 
 c) Apply Robomongo changes into new robomongo-shell.
