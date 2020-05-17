@@ -139,10 +139,12 @@ h) Check run, install and pack commands are working
 
 open x64 Native Tools Command Prompt for VS 2017  
 cl /EHsc obj_file_parser.cpp  
-obj_file_parser.exe mac_rel.txt	// macOS release build output  
+obj_file_parser.exe mac_rel.txt	// for macOS release build output  
 Check if out.txt file consists of `*.o` relative paths
 
 ``` C++
+// obj_file_parser.cpp
+
 #include <iostream>
 #include <fstream>
 #include <string>
@@ -173,14 +175,14 @@ int main(int argc, char* argv[])
     {
         if (gccLine() || gppLine() && line.find(".o") != std::string::npos)
         {
-            // Cut 7 chars from line start
+            // Cut 7 chars ("gcc -o " or "g++ -o ") from line start
             auto const objStr = line.substr(7, line.find(".o") - 5);
             if (objStr.find(' ') == std::string::npos) { // Process only if it has no space
                 outFile << objStr << ' ';
-                // cout << objStr << endl; // for debug
+                // cout << objStr << endl; // for debugging
             }
-            // Old logic
-            // cout << line.substr(7, line.find(".o") - 5) << endl; // for debugging
+            // Old logic - for debugging
+            // cout << line.substr(7, line.find(".o") - 5) << endl; 
         }
     }
 
@@ -188,4 +190,3 @@ int main(int argc, char* argv[])
     outFile.close();
 }
 ```
-
