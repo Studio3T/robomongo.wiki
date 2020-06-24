@@ -1,4 +1,4 @@
-## # Workaround Solution for SSH problems on Linux/macOS
+## Workaround Solution for SSH problems on Linux/macOS
 Use ssh port forwarding option from MAC terminal to remote mongodb server:
 
 ```
