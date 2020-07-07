@@ -1,5 +1,4 @@
 ## Workaround Solution for SSH problems on Linux/macOS
-Use ssh port forwarding option from MAC terminal to remote mongodb server:
 
 ```
 // with password
@@ -13,4 +12,4 @@ ssh -i temp/priv_key.pem -L 27018:192.168.3.48:27017 user@192.168.3.48
 
 Go to Robo 3T, create connection with localhost:27018
 
-(Note: No need to enable SSH on Robomongo, ssh tunneling is enabled and handled by MAC terminal.)
+(Note: No need to enable SSH on Robomongo, SSH tunnel is handled by terminal.)
