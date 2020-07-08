@@ -17,4 +17,4 @@ Table of Contents:
 15. [Guide: Upgrade MongoDB 3.4 to 4.0 (and 3.2 to 3.4)](https://github.com/Studio3T/robomongo/wiki/Upgrade-Guide-From-MongoDB-3.2-to-3.4-and-3.4-to-4.0)  
 16. [How Welcome Tab works](https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works)
 17. [How to use SSH port forwarding on Linux macOS terminal with Robo 3T
-](https://github.com/Studio3T/robomongo/wiki/How-to-use-SSH-port-forwarding-on-Linux-macOS-terminal-with-Robo-3T)
+](https://github.com/Studio3T/robomongo/wiki/How-to-use-SSH-port-forwarding-with-Robo-3T)
