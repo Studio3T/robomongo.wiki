@@ -18,3 +18,4 @@ Table of Contents:
 16. [How Welcome Tab works](https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works)
 17. [How to use SSH port forwarding with Robo 3T
 ](https://github.com/Studio3T/robomongo/wiki/How-to-use-SSH-port-forwarding-with-Robo-3T)
+18. [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
