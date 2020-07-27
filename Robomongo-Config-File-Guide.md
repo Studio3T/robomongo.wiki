@@ -13,7 +13,7 @@ Example:
 
 ```
 Windows
-    1.1
+    1.1 and later
     C:\Users\<user>\.3T\robo-3t\1.1.1\robo3t.json
 
     1.0
@@ -29,7 +29,7 @@ Windows
     C:\Users\<user>\.config\robomongo\robomongo.json   
 
 MAC
-    1.1
+    1.1 and later
     /Users/<user>/.3T/robo-3t/1.1.1/robo3t.json
 
     1.0
@@ -45,7 +45,7 @@ MAC
     /Users/<user>/.config/robomongo/robomongo.json     
 
 Linux
-    1.1
+    1.1 and later
     /home/<user>/.3T/robo-3t/1.1.1/robo3t.json
 
     1.0
