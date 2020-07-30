@@ -33,7 +33,9 @@ For this upgrade, for now, it works with msvc2015 version.
 [To be checked...]
 
 ### STEP-2: Update & Build OpenSSL:
-[to be updated... this step is not done yet]
+[to be updated... this step is still in progress]
+
+(Todo: Can we find pre-built OpenSSL? To check => https://wiki.openssl.org/index.php/Binaries)
 
 **a)** Check and update project OpenSSL version if it is changed by MongoDB.  
 
