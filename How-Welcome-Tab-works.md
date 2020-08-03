@@ -1,5 +1,5 @@
 
-![https://github.com/Studio3T/robomongo/blob/master/docs/Schematics/Welcome_Tab.jpg](https://github.com/Studio3T/robomongo/blob/master/docs/Schematics/Welcome_Tab.jpg)
+![https://github.com/Studio3T/robomongo/blob/master/schematics/Welcome_Tab.jpg](https://github.com/Studio3T/robomongo/blob/master/schematics/Welcome_Tab.jpg)
 
 Welcome tab consists of two main sections left "Header, Image (image.png) and Contents" and right section "RSS".
 
