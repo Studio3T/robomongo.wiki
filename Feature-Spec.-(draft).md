@@ -165,7 +165,8 @@ pic URL = https://rm-feed.3t.io/1.4.0/image.png
 text URL = https://rm-feed.3t.io/1.4.0/contents.txt  
 rss URL = https://blog.robomongo.org/rss/  
 
-1. HTTPS download  
+Use Cases:  
+1> HTTPS download  
 Delete/rename cache folder: ~/.3T/robo3t/1.x.y/cache  
 Open Robo  
 ~/.3T/robo3t/1.x.y/cache/ folder should be created  
@@ -185,11 +186,12 @@ In config. file, following timestamps (last modified dates in server) should be 
 ```
 Ref image: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works  
 
-2. Loading from cache folder  
+2> Loading from cache folder  
 Disable internet   
 Welcome Tab should load from cache and should work as expected  
 
-3. It is possible to open Welcome Tab again after closing or refresh existing Welcome Tab content from "Window -> Open/Refresh Welcome Tab" menu item  
+3> It should be possible to open Welcome Tab again after closing or refresh existing Welcome Tab content from "Window -> Open/Refresh Welcome Tab" menu item  
+
 
 **// Eula Dialog (HTTPS) aka Welcome Wizard**   
 - Form (user data) should be sent  
@@ -198,60 +200,65 @@ When:
   . disableHttpsFeatures is false & programExitedNormally is true  
   . Note: Ask 3T to provide form received email or use wireshark to verify form sent/received  
 
-- URL info
+- URL info:
 https://rm-form.3t.io/  
  
  
-/// --- Feature added in older versions 
+### Feature added in older versions  
   
-// Import connections 
-- Todo: Should we also import some flags?
+// Import connections  
+- Todo: Should we also import some flags?  
 
-- Main
-. Connections are imported from old config file
+- Main  
+. Connections are imported from old config file  
 
-- These flags should have these default values after or w/o import:
-programExitedNormally = true;
-disableHttpsFeatures = false;
-checkForUpdates = true;
+- These flags should have these default values after or w/o import:  
 
+```
+programExitedNormally = true;  
+disableHttpsFeatures = false;  
+checkForUpdates = true;  
+```
 
-// todo 
+**// todo**   
  "style" : "Native",
  "textFontFamily" : "",
  "textFontPointSize" : -1, 
  
  
-// ipv6
-- Main
-. Robo should connect using ipv6 addresses
+**// ipv6**  
+- Main  
+. Robo should connect using ipv6 addresses  
 
-- Working example from shell
+- Working example from shell  
+```
 mongod --dbpath E:\data\4.2 --bind_ip_all --ipv6
 mongo --ipv6 --host ::1
+```
 
-- Related mongo shell feature:
+- Related mongo shell feature:  
+```
 mongo -h
   MongoDB shell version v4.2.6
     --ipv6 	enable IPv6 support (disabled by default)
-	  
+```	  
 
-// programExitedNormally flag
-- Main:
-Start Robo 
-Kill/End process Robo
-programExitedNormally should be false
-Start Robo 
-Close Robo 
-Check programExitedNormally is true
+**// programExitedNormally flag**  
+- Main:  
+Start Robo   
+Kill/End process Robo  
+programExitedNormally should be false  
+Start Robo  
+Close Robo  
+Check programExitedNormally is true  
 
-- When false, Eula dialog form (2nd) page should not be shown
-Delete/rename config file 
-Open Robo
-Select Cancel on Eula dialog
-Change programExitedNormally to false
-Open Robo
-Check Eula dialog form (2nd) page is not shown
+- When false, Eula dialog form (2nd) page should not be shown  
+Delete/rename config file   
+Open Robo  
+Select Cancel on Eula dialog  
+Change programExitedNormally to false  
+Open Robo  
+Check Eula dialog form (2nd) page is not shown  
 
 
 // "batchSize" : 50, // https://github.com/Studio3T/robomongo/issues/1595
