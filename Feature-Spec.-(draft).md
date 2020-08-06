@@ -1,6 +1,8 @@
-// todo: add more from config file
+todo: move to repo -> under /doc/  
+todo: add more from config file
 
 ### Features added in Robo 1.4
+More: // todo: add blog link
 
 **// disableHttpsFeatures flag (config file)**  
 Designed to be modified only by human users  
@@ -37,33 +39,33 @@ Manually specify visible databases section connection settings auth. tab (#1696)
 	 option in Connection Settings window -> Authentication tab."
 
 	 
-/// Features added in Robo 1.3
-More: https://blog.robomongo.org/robo-3t-1-3
+### Features added in Robo 1.3
+More: https://blog.robomongo.org/robo-3t-1-3  
 
-// Importing from MongoDB SRV connection strings
-All Robo 3T connection settings tabs should be updated correctly.
+**// Importing from MongoDB SRV connection strings**  
+All Robo 3T connection settings tabs should be updated correctly.  
 
-Example MongoDB SRV connection strings: 
-mongodb+srv://admin:pwd@cluster0-v3dza.mongodb.net/test  
-
-
-// Query results windows now supports tabbed output #1591 #1403
-- Tabbed output should be acivated when there are 3 or more statements in a query.
-- When statements count is 1 or 2, the result should be non-tabbed (side-by-side) so that the user can see/compare results more easily
+Example MongoDB SRV connection strings:  
+mongodb+srv://admin:pwd@cluster0-v3dza.mongodb.net/test   
 
 
-// Support for SCRAM-SHA-256 auth mechanism
+**// Query results windows now supports tabbed output #1591 #1403**  
+- Tabbed output should be acivated when there are 3 or more statements in a query.  
+- When statements count is 1 or 2, the result should be non-tabbed (side-by-side) so that the user can see/compare results more easily  
+
+
+**// Support for SCRAM-SHA-256 auth mechanism**  
 Users create with auth mechanism SCRAM-SHA-256 should be able to connect 
 
 
-// Encrypted passwords are used in config. file instead of clear text passwords
-Encrpyted passwords feature will appply to 4 parameters in config file:
+**// Encrypted passwords are used in config. file instead of clear text passwords**  
+Encrpyted passwords feature will appply to 4 parameters in config file:  
+1. Main connection (MongoDB) password  
+2. SSH password & passphrase  
+3. SSL PEM passphrase  
+4. An example of encrypted passwords in Robo 3T 1.3 config file can be seen below: 
 
-1. Main connection (MongoDB) password
-2. SSH password & passphrase
-3. SSL PEM passphrase
-4. An example of encrypted passwords in Robo 3T 1.3 config file can be seen below:
-
+```
 robo3T.json: 
   ...
   {
@@ -95,47 +97,46 @@ robo3T.json:
    ...
   },
   ...
+```
+
+### Features added in Robo 1.2
+More: https://blog.robomongo.org/robo-3t-1-2/  
+
+**// Paging support for aggregate queries**  
+Paging should work for aggregate queries  
 
 
-/// --- Features added in Robo 1.2
-More: https://blog.robomongo.org/robo-3t-1-2/
+### Features added in Robo 1.1
+More: https://blog.robomongo.org/robomongo-is-robo-3t/  
 
-// Paging support for aggregate queries
-Paging should work for aggregate queries
+**// Shell Timeout**  
 
-
-/// --- Features added in Robo 1.1
-More: https://blog.robomongo.org/robomongo-is-robo-3t/
-
-// Shell Timeout
-
-Run a long query that times out (e.g. add 4000 objects)
-Confirm query failed and change timeout dialog prompted to user
-Change timeout 
-Check document object count
-Re-run timed out query, confirm query finished with success 
-Re-check document object count (e.g. to see all object are added)
-Close/open Robo check config file has correct value e.g. "shellTimeoutSec" : 15,
+Run a long query that times out (e.g. add 4000 objects)  
+Confirm query failed and change timeout dialog prompted to user  
+Change timeout   
+Check document object count  
+Re-run timed out query, confirm query finished with success   
+Re-check document object count (e.g. to see all object are added)  
+Close/open Robo check config file has correct value e.g. "shellTimeoutSec" : 15,  
 
 
-// NumberDecimal (Decimal128) Support
-NumberDecimal (Decimal128) is added as new data type in MongoDB 3.4.
+**// NumberDecimal (Decimal128) Support**  
+NumberDecimal (Decimal128) is added as new data type in MongoDB 3.4.  
 
-Examples of Usage:
-- The NumberDecimal("") constructor accepts the decimal value as a string:
-- db.getCollection('Bills').insert({ "Jan": NumberDecimal("1000.55") })
-- The value is stored in the database as follows:
-NumberDecimal("1000.55")
-
-- UI: In results window type should be "Decimal128" 
-- UI: In Edit Document window object should be: "Jan": NumberDecimal("1000.55")
+Examples of Usage:  
+- The NumberDecimal("") constructor accepts the decimal value as a string:  
+- db.getCollection('Bills').insert({ "Jan": NumberDecimal("1000.55") })  
+- The value is stored in the database as follows: NumberDecimal("1000.55")
+- UI: In results window type should be "Decimal128"  
+- UI: In Edit Document window object should be: "Jan": NumberDecimal("1000.55")  
 
 
-// JavaScript ES2015 (ES6) Support 
-This query should work:
-  const x = 3;	// "const" from ES2015
-  db.getCollection('aa').find({}).limit(x);
-  
+**// JavaScript ES2015 (ES6) Support**  
+This query should work:  
+```
+  const x = 3;	// "const" from ES2015  
+  db.getCollection('aa').find({}).limit(x);  
+```  
   
 
 /// --- Feature added in Robo 1.0
