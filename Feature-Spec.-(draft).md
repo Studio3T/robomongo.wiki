@@ -221,11 +221,12 @@ checkForUpdates = true;
 ```
 
 **// todo**   
+```
  "style" : "Native",
  "textFontFamily" : "",
  "textFontPointSize" : -1, 
- 
- 
+``` 
+
 **// ipv6**  
 - Main  
 . Robo should connect using ipv6 addresses  
@@ -261,14 +262,15 @@ Open Robo
 Check Eula dialog form (2nd) page is not shown  
 
 
-// "batchSize" : 50, // https://github.com/Studio3T/robomongo/issues/1595
-todo
+**// "batchSize" : 50** #1595  
+https://github.com/Studio3T/robomongo/issues/1595  
+todo  
 
 
-// mongo.rc
-todo
+**// mongo.rc**  
+todo  
 
 
-// Default db
-Change default db e.g. yy
-Open shell from "Connection Icon", not from any db 
+**// Default db**  
+Change default db e.g. yy  
+Open shell from "Connection Icon", not from any db   
