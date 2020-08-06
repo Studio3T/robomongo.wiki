@@ -46,7 +46,7 @@ More: https://blog.robomongo.org/robo-3t-1-3
 All Robo 3T connection settings tabs should be updated correctly.  
 
 Example MongoDB SRV connection strings:  
-mongodb+srv://admin:pwd@cluster0-v3dza.mongodb.net/test   
+`mongodb+srv://admin:pwd@cluster0-v3dza.mongodb.net/test`     
 
 
 **// Query results windows now supports tabbed output #1591 #1403**  
@@ -55,7 +55,7 @@ mongodb+srv://admin:pwd@cluster0-v3dza.mongodb.net/test
 
 
 **// Support for SCRAM-SHA-256 auth mechanism**  
-Users create with auth mechanism SCRAM-SHA-256 should be able to connect 
+Users created with auth mechanism SCRAM-SHA-256 should be able to connect to server
 
 
 **// Encrypted passwords are used in config. file instead of clear text passwords**  
@@ -102,6 +102,7 @@ robo3T.json:
 ### Features added in Robo 1.2
 More: https://blog.robomongo.org/robo-3t-1-2/  
 
+
 **// Paging support for aggregate queries**  
 Paging should work for aggregate queries  
 
@@ -110,7 +111,6 @@ Paging should work for aggregate queries
 More: https://blog.robomongo.org/robomongo-is-robo-3t/  
 
 **// Shell Timeout**  
-
 Run a long query that times out (e.g. add 4000 objects)  
 Confirm query failed and change timeout dialog prompted to user  
 Change timeout   
@@ -125,10 +125,10 @@ NumberDecimal (Decimal128) is added as new data type in MongoDB 3.4.
 
 Examples of Usage:  
 - The NumberDecimal("") constructor accepts the decimal value as a string:  
-- db.getCollection('Bills').insert({ "Jan": NumberDecimal("1000.55") })  
-- The value is stored in the database as follows: NumberDecimal("1000.55")
-- UI: In results window type should be "Decimal128"  
-- UI: In Edit Document window object should be: "Jan": NumberDecimal("1000.55")  
+  `db.getCollection('Bills').insert({ "Jan": NumberDecimal("1000.55") })`  
+- The value is stored in the database as follows: `NumberDecimal("1000.55")`
+- UI: In results window type should be `Decimal128`  
+- UI: In Edit Document window object should be: `"Jan": NumberDecimal("1000.55")`  
 
 
 **// JavaScript ES2015 (ES6) Support**  
@@ -141,6 +141,7 @@ This query should work:
 
 ### Feature added in Robo 1.0
 More: https://blog.robomongo.org/robomongo-1-0/
+
 
 **// Update bar (HTTPS)**  
 Info:  
@@ -155,7 +156,8 @@ Example query for v1.2.1:
 http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#  
 
 Code:  
-MainWindow::checkUpdates()     
+`MainWindow::checkUpdates()`  
+
 
 **// Welcome Tab (HTTPS)**  
 More: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works
