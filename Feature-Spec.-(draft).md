@@ -139,70 +139,67 @@ This query should work:
 ```  
   
 
-/// --- Feature added in Robo 1.0
+### Feature added in Robo 1.0
 More: https://blog.robomongo.org/robomongo-1-0/
 
-// Update bar (HTTPS)
-Info:
-- First check for updates 30 secs after program start
-- Check for updates every 1 hour
+**// Update bar (HTTPS)**  
+Info:  
+- First check for updates 30 secs after program start  
+- Check for updates every 1 hour 
 
-Cases:
-- UI: Changing  Options -> CheckForUpdates should enable/disable this feature
-- Changing flag <"checkForUpdates" : true> should enable/disable this feature
+Cases:  
+- UI: Changing  Options -> CheckForUpdates should enable/disable this feature  
+- Changing flag <"checkForUpdates" : true> should enable/disable this feature  
 
-Example query for v1.2.1:
-http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
+Example query for v1.2.1:  
+http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#  
 
-Code:
-MainWindow::checkUpdates()    
+Code:  
+MainWindow::checkUpdates()     
 
-// Welcome Tab (HTTPS)
+**// Welcome Tab (HTTPS)**  
 More: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works
 
-Download URLs for v1.4.0:
-pic URL = https://rm-feed.3t.io/1.4.0/image.png
-text_URL = https://rm-feed.3t.io/1.4.0/contents.txt
-rss_URL = https://blog.robomongo.org/rss/
+Download URLs for v1.4.0:  
+pic URL = https://rm-feed.3t.io/1.4.0/image.png  
+text URL = https://rm-feed.3t.io/1.4.0/contents.txt  
+rss URL = https://blog.robomongo.org/rss/  
 
-1. HTTPS download
-Delete/rename cache folder: ~/.3T/robo3t/1.x.y/cache
-Open Robo
-~/.3T/robo3t/1.x.y/cache/ folder should be created
-~/.3T/robo3t/1.x.y/cache/ following files should be created with correct content
-  . rss.xml 
-  . contents.txt
-  . image.png
+1. HTTPS download  
+Delete/rename cache folder: ~/.3T/robo3t/1.x.y/cache  
+Open Robo  
+~/.3T/robo3t/1.x.y/cache/ folder should be created  
+~/.3T/robo3t/1.x.y/cache/ following files should be created with correct content  
+  . rss.xml   
+  . contents.txt  
+  . image.png  
 
-In config. file, following timestamps (last modified dates in server) should be created:
+In config. file, following timestamps (last modified dates in server) should be created:  
+```
 ...
  "cacheData" : {
   "wtImage1LastModifiedDate" : "2019-05-03T10:16:17Z",
   "wtRssLastModifiedDate" : "NotImplemented",
   "wtText1LastModifiedDate" : "2020-02-04T11:05:06Z"
  },
- 
-Ref image: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works
+```
+Ref image: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works  
 
-2. Loading from cache folder
-Disable internet 
-Welcome Tab should load from cache and should work as expected
+2. Loading from cache folder  
+Disable internet   
+Welcome Tab should load from cache and should work as expected  
 
-3. It is possible to open Welcome Tab again after closing or refresh existing 
-Welcome Tab content from "Window -> Open/Refresh Welcome Tab" menu item
+3. It is possible to open Welcome Tab again after closing or refresh existing Welcome Tab content from "Window -> Open/Refresh Welcome Tab" menu item  
 
+**// Eula Dialog (HTTPS) aka Welcome Wizard**   
+- Form (user data) should be sent  
+When:  
+  . At least email must be filled  
+  . disableHttpsFeatures is false & programExitedNormally is true  
+  . Note: Ask 3T to provide form received email or use wireshark to verify form sent/received  
 
-// Eula Dialog (HTTPS) aka Welcome Wizard 
-- Form (user data) should be sent
-When: 
-  . At least email must be filled
-  . disableHttpsFeatures is false & programExitedNormally is true
-
-Ask 3T to provide form received email or use wireshark to verify form sent/received
-
-- URL
-QNetworkRequest request(QUrl("https://rm-form.3t.io/"));
-  
+- URL info
+https://rm-form.3t.io/  
  
  
 /// --- Feature added in older versions 
