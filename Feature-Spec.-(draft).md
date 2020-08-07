@@ -234,9 +234,14 @@ checkForUpdates = true;
  "textFontPointSize" : -1, 
 ``` 
 
-**// ipv6**  
+**// IPv6**  
 - Main  
-. Robo should connect using ipv6 addresses  
+. Robo should connect using IPv6 addresses  
+
+- Basic checks:  
+. Connect to local server with `::1` (`localhost` in IPv6)  
+. Connect to local server with IP address using IPv6 format (e.g. `192.168.100.15` in IPv6 is `0:0:0:0:0:ffff:c0a8:640f`)  
+. Todo: How to connect to Mongo Atlas with IPv6?  
 
 - Working example from shell  
 ```
