@@ -147,9 +147,10 @@ More: https://blog.robomongo.org/robomongo-1-0/
 Info:  
 - First check for updates 30 secs after program start  
 - Check for updates every 1 hour 
+- Check for updates 1 second after menu item "Options -> Check For Updates" selected
 
 Cases:  
-- UI: Changing  Options -> CheckForUpdates should enable/disable this feature  
+- UI: Changing Menu item "Options -> Check For Updates should enable/disable this feature  
 - Changing flag <"checkForUpdates" : true> should enable/disable this feature  
 
 Example query for v1.2.1:  
