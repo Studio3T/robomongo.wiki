@@ -153,7 +153,11 @@ Cases:
 - Changing flag <"checkForUpdates" : true> should enable/disable this feature  
 
 Example query for v1.2.1:  
-http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#  
+http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-
+0efbcb0ac581&notify=true#  
+
+Debug:  
+curl http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
 
 Code:  
 `MainWindow::checkUpdates()`  
