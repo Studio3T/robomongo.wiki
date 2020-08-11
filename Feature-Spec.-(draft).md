@@ -1,6 +1,9 @@
 todo: move to repo -> under /doc/  
 todo: add more from config file
 
+Useful Links:  
+https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
+
 ### Features added in Robo 1.4
 More: // todo: add blog link
 
