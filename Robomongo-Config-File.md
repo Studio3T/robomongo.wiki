@@ -1,15 +1,16 @@
 
 Showing two methods to locate active config file.  
 
-**1) Select `Logs` window on bottom-left corner of program's main window**
+### Method 1)  
 
-Example:
+Start Robomongo, select `Logs` button on bottom-left corner of program's main window  
 
 ```
 5:00:38 PM	Info: Settings saved to: C:/Users/some_user/.3T/robo-3t/1.1.1/robo3t.json
 ```
 
-**2) Robomongo config file `robomongo.json` locations:**
+### Method 2) 
+Robomongo config file locations:  
 
 ```
 Windows
@@ -28,7 +29,7 @@ Windows
     0.8.x
     C:\Users\<user>\.config\robomongo\robomongo.json   
 
-MAC
+macOS
     1.1 and later
     /Users/<user>/.3T/robo-3t/1.1.1/robo3t.json
 
