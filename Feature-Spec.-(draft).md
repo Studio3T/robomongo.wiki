@@ -156,12 +156,12 @@ Cases:
 - UI: Changing Menu item "Options -> Check For Updates should enable/disable this feature  
 - Changing flag <"checkForUpdates" : true> should enable/disable this feature  
 
-Example query for v1.2.1:  
-http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-
+URL: Example query for v1.2.1:  
+https://updates.3t.io/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-
 0efbcb0ac581&notify=true#  
 
 Debug:  
-curl http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
+curl http://https://updates.3t.io/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
 
 Code:  
 `MainWindow::checkUpdates()`  
@@ -171,8 +171,8 @@ Code:
 More: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works
 
 Download URLs for v1.4.0:  
-pic URL = https://rm-feed.3t.io/1.4.0/image.png  
-text URL = https://rm-feed.3t.io/1.4.0/contents.txt  
+pic URL = https://files.studio3t.com/rm-feed_3t_io/1.4.0/image.png
+text URL = http://files.studio3t.com/rm-feed_3t_io/1.4.0/contents.txt
 rss URL = https://blog.robomongo.org/rss/  
 
 Use Cases:  
