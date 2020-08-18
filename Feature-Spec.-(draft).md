@@ -1,4 +1,4 @@
-todo: move to repo -> under /doc/  
+todo: move to repo -> under /doc/ when stable  
 todo: add more from config file
 
 Useful Links:  
@@ -285,7 +285,7 @@ Open Robo
 Check Eula dialog form (2nd) page is not shown  
 
 
-**// "batchSize" : 50** #1595  
+**// "batchSize" : 50**  
 https://github.com/Studio3T/robomongo/issues/1595  
 todo  
 
