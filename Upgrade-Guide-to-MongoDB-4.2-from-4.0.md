@@ -27,10 +27,7 @@ https://github.com/Studio3T/robomongo/blob/master/docs/BuildRobo3TOnMacAndLinux.
 **b) Robo 3T Requirements**
 
 Due to compiler change, update to Qt msvc2017:  
-http://download.qt.io/archive/qt/5.9/5.9.3/ 
-
-For this upgrade, for now, it works with msvc2015 version.  
-[To be checked...]
+http://download.qt.io/archive/qt/5.12/5.12.8/ 
 
 ### STEP-2: Update & Build OpenSSL:
 [to be updated... this step is still in progress]
@@ -38,6 +35,14 @@ For this upgrade, for now, it works with msvc2015 version.
 (Todo: Can we find pre-built OpenSSL? To check => https://wiki.openssl.org/index.php/Binaries)
 
 **a)** Check and update project OpenSSL version if it is changed by MongoDB.  
+
+```
+https://docs.mongodb.com/manual/tutorial/configure-ssl/
+         Starting in version 4.0, MongoDB uses the native TLS/SSL OS libraries:
+            Windows	  : Secure Channel (Schannel)
+            Linux/BSD :	OpenSSL
+            macOS	  : Secure Transport
+```
 
 https://www.openssl.org/source/old/1.0.1/
 
@@ -84,12 +89,12 @@ d) Build robomongo-shell again after code changes
 - For macOS & ubuntu: Do the final clean build with output to file.  
 Example macOS release build: `build > build_output\mac_rel.txt`  
 
-### STEP-4: Update & Build robomongo Repo:
+### STEP-4: Update & Build robomongo:
 
 First, check/make notes of cmake/config related changes for all last version commits.  
 
 a) Update `\robomongo\bin\configure.bat` with updated compiler (if needed)  
-Example: From "Visual Studio 12 2013 Win64" to "Visual Studio 14 2015 Win64" 
+Example: From "Visual Studio x 20yz Win64" to "Visual Studio j 20kl Win64" 
 
 b) Update `\robomongo\cmake\FindMongoDB.cmake` with updated versions of 3rd party libs.  
 Example: boost, mozjs etc..
