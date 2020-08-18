@@ -219,6 +219,10 @@ https://rm-form.3t.io/
  
  
 ### Feature added in older versions  
+
+// SSH 
+- PPK keys are not supported, they must be converted to OPENSSH format.
+
   
 // Import connections  
 - Todo: Should we also import some flags?  
