@@ -7,6 +7,10 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 ### Features added in Robo 1.4
 More: // todo: add blog link
 
+**// SSH: ECDSA and Ed25519 keys support (Windows & macOS only)**   
+SSH connection from Windows and macOS should work with ECDSA and Ed25519 keys.  
+Note: Linux box (e.g. Ubuntu) might be preferred as an SSH Server.
+
 **// disableHttpsFeatures flag (config file)**  
 Designed to be modified only by human users  
 Disables https related features (gets/posts/pages/forms)  
