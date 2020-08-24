@@ -175,8 +175,8 @@ Code:
 More: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works
 
 Download URLs for v1.4.0:  
-pic URL = https://files.studio3t.com/rm-feed_3t_io/1.4.0/image.png
-text URL = http://files.studio3t.com/rm-feed_3t_io/1.4.0/contents.txt
+pic URL = https://files.studio3t.com/rm-feed_3t_io/1.4.0/image.png  
+text URL = http://files.studio3t.com/rm-feed_3t_io/1.4.0/contents.txt  
 rss URL = https://blog.robomongo.org/rss/  
 
 Use Cases:  
