@@ -19,6 +19,7 @@
 
 ## Post-Release
 
+-   Summary text for https://robomongo.org/download
 -   Twitter announcement
 -   Update github issues about new release fixes or features
 -   Subscribe to new blog page to receive notification emails for comments (strangely, even the author of the blog needs to subscribe manually - login with Disqus and click subscribe)
