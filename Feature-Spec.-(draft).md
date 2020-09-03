@@ -160,12 +160,15 @@ Cases:
 - UI: Changing Menu item "Options -> Check For Updates should enable/disable this feature  
 - Changing flag <"checkForUpdates" : true> should enable/disable this feature  
 
-URL: Example query for v1.2.1:  
-https://updates.3t.io/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-
+URL: Example query for v1.4.1:  
+https://updates.3t.io/check.php?os=win&softwareId=8&softwareVersion=1.4.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-
 0efbcb0ac581&notify=true#  
 
+Before 1.4:  
+http://updates.3tsoftwarelabs.com/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
+
 Debug:  
-curl https://updates.3t.io/check.php?os=win&softwareId=8&softwareVersion=1.2.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
+curl https://updates.3t.io/check.php?os=win&softwareId=8&softwareVersion=1.4.1&licenseInfo=FREE&setup=d7bfab48-0f34-4c28-a172-0efbcb0ac581&notify=true#
 
 Code:  
 `MainWindow::checkUpdates()`  
