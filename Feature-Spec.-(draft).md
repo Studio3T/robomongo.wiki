@@ -5,7 +5,10 @@ Useful Links:
 https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 
 ### Features added in Robo 1.4
-More: // todo: add blog link
+More: https://blog.robomongo.org/robo-3t-1-4/  
+
+**// In app download URL**  
+Organic (e.g. google) visitors should hit www.robomongo.org/download, while users from the app  www.robomongo.org/download/download?inappupdate  
 
 **// SSH: ECDSA and Ed25519 keys support (Windows & macOS only)**   
 SSH connection from Windows and macOS should work with ECDSA and Ed25519 keys.  
