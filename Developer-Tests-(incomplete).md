@@ -9,7 +9,7 @@ Note: See [Feature-Spec.](https://github.com/Studio3T/robomongo/wiki/Feature-Spe
 - Create db, coll, doc
 
 // Quick check these features work:  
-  . Import connections (previous major version and if this is a patch release previous minor version as well)  
+  . Import connections (from previous major versions and if this is a patch release previous minor version as well)  
   . Eula Dialog (with filling user form)  
   . Update bar (not doable currently)   
   . Welcome Tab (both load from cache and fetch from network)  
