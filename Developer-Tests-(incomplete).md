@@ -1,5 +1,7 @@
 
-Note: See [Feature-Spec.](https://github.com/Studio3T/robomongo/wiki/Feature-Spec.) for the details of the features mentioned in this document.
+Notes: 
+See [Feature-Spec.](https://github.com/Studio3T/robomongo/wiki/Feature-Spec.) for the details of the features mentioned in this document.  
+"dev.": Developer only checks
 
 ### 1. Final installer checks (Major OSes)
 
