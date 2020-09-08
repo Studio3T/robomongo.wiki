@@ -11,7 +11,7 @@ Note: See [Feature-Spec.](https://github.com/Studio3T/robomongo/wiki/Feature-Spe
 // Quick check these features work:  
   . Import connections (from previous major versions and if this is a patch release previous minor version as well)  
   . Eula Dialog (with filling user form)  
-  . Update bar (not doable currently)   
+  . Update bar (N/A currently)   
   . Welcome Tab (both load from cache and fetch from network)  
 
 // Check installers content (dev.)
