@@ -1,5 +1,5 @@
 
-Note: See ...todo.. for details of the features mentioned in this document.
+Note: See [Feature-Spec.](wiki/Feature-Spec.) for the details of the features mentioned in this document.
 
 ### 1. Final installer checks (Major OSes)
 
