@@ -1,4 +1,5 @@
 - [Feature Spec.](wiki/Feature-Spec.)
+- [Developer Tests (incomplete)](wiki/Developer-Tests-(incomplete))
 - [Build Robo 3T - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnMacAndLinux.md) 
 - [Build Robo 3T - Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnWindows.md)
 - [Package Robo 3T](wiki/Package-Robomongo)
