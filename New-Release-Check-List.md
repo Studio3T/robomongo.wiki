@@ -1,7 +1,8 @@
 
 ## Pre-Release
 
--   Make sure latest old config file is added (Into SettingsManager.cpp, needed by import from latest version feature)
+-   Create welcome tab image and content for new version  
+-   Add previous version's config. file path into SettingsManager.cpp (for import from latest version feature)
     
 -   Update release notes.  
     \robomongo\CHANGELOG
