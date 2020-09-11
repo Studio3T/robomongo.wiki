@@ -7,6 +7,10 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 ### Features added in Robo 1.4
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
+**// Build number**  
+In Menu -> About window, there should be a build number next to Robo version.
+`e.g. Robo 3T 1.4.1 (Build 122dbd9)`
+
 **// In app download URL**  
 Organic (e.g. google) visitors should hit www.robomongo.org/download, while users from the app  www.robomongo.org/download/download?inappupdate  
 
