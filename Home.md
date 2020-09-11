@@ -1,5 +1,6 @@
 - [Feature Spec.](wiki/Feature-Spec.)
 - [Tests](wiki/Tests)
+- [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
 - [Build Robo 3T - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnMacAndLinux.md) 
 - [Build Robo 3T - Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnWindows.md)
 - [Package Robo 3T](wiki/Package-Robomongo)
@@ -17,4 +18,4 @@
 - [Guide: Upgrade MongoDB 3.4 to 4.0 (and 3.2 to 3.4)](https://github.com/Studio3T/robomongo/wiki/Upgrade-Guide-From-MongoDB-3.2-to-3.4-and-3.4-to-4.0)  
 - [How Welcome Tab works](https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works)
 - [How to use SSH port forwarding with Robo 3T](https://github.com/Studio3T/robomongo/wiki/How-to-use-SSH-port-forwarding-with-Robo-3T)
-- [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
+
