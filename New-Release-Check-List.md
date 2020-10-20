@@ -1,15 +1,14 @@
 
 ## Pre-Release
 
--   Create welcome tab image and content for new version  
--   Update program version in root `CMakeLists.txt` file, e.g. `1.4.0`
-    **Important**: Due to updates notification feature requirements "beta", "RC" or any other post string after version number must not be used, only three digit version number be used e.g. "1.1.0".
+-   Add welcome tab image and content for the new version  
+-   Update program version in root `CMakeLists.txt` file, e.g. `1.4.0`  
+    (**Important**: Due to updates notification feature requirements "beta", "RC" or any other post string after version number must not be used, only three digit version number should be used e.g. "1.1.0".)
 -   Add previous version's config. file path into `SettingsManager.cpp` (import from latest version feature)
     
 -   Update `\robomongo\CHANGELOG`
  
 -   Update main window title with user friendly version (e.g. Robomongo 1.0 instead of Robomongo 1.0.0)
--   Create and upload new image.png and contents.txt for WelcomeTab with 3T (Path e.g.: "[http://rm-feed.3t.io/](http://rm-feed.3t.io/)1.3.1/image.png").
 -   Check/update About Dialog
 -   git tag
 -   Create new release on github: [https://github.com/Studio3T/robomongo/releases](https://github.com/Studio3T/robomongo/releases)
