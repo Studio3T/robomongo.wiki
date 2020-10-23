@@ -1,5 +1,5 @@
 - [Feature Spec.](wiki/Feature-Spec.)
-- [Unit Testing](wiki/Unit-Tests)
+- [Unit Tests](wiki/Unit-Tests)
 - [Manual Tests](wiki/Tests)
 - [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
 - [Qt Build System](wiki/Qt-Build-System)
