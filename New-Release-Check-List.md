@@ -7,8 +7,6 @@
 -   Add previous version's config. file path into `SettingsManager.cpp` (import from latest version feature)
     
 -   Update `\robomongo\CHANGELOG`
- 
--   Update main window title with user friendly version (e.g. Robomongo 1.0 instead of Robomongo 1.0.0)
 -   Check/update About Dialog
 -   git tag
 -   Create new release on github: [https://github.com/Studio3T/robomongo/releases](https://github.com/Studio3T/robomongo/releases)
