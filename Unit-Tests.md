@@ -4,7 +4,7 @@ This document is being updated...
 ```
 \robo\bin>run_tests
 
-*******************  Running unit tests for Release mode *******************
+*******************  Running unit tests in Release mode *******************
 
 "Running file: \build\Release\src\robomongo-unit-tests\Release\robo_unit_tests.exe"
 [==========] Running 3 tests from 3 test cases.
