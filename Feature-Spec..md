@@ -1,8 +1,11 @@
-todo: move to repo -> under /doc/ when stable  
-todo: add more from config file
+# Robo 3T Feature Specisification
 
-Useful Links:  
+**Discuss**: Move this doc. to -> under /doc/ when stable ?  
+**Todo**: Add more from config file  
+**Useful Links:**
 https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
+
+---------------------------------------
 
 ### Features added in Robo 1.4
 More: https://blog.robomongo.org/robo-3t-1-4/  
