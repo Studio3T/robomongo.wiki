@@ -4,15 +4,16 @@ This document is being updated...
 ```
 \robo\bin>run_tests
 
-*******************  Running unit tests in Release mode *******************
+*******************  Running unit tests *******************
+Mode: Release
+Run : E:\robo\bin\..\\build\Release\src\robomongo-unit-tests\Release\robo_unit_tests.exe
 
-"Running file: \build\Release\src\robomongo-unit-tests\Release\robo_unit_tests.exe"
 [==========] Running 3 tests from 3 test cases.
 [----------] Global test environment set-up.
 [----------] 1 test from RoboCrypt_CoreTests
 [ RUN      ] RoboCrypt_CoreTests.encrypt_decrypt
-[       OK ] RoboCrypt_CoreTests.encrypt_decrypt (70 ms)
-[----------] 1 test from RoboCrypt_CoreTests (71 ms total)
+[       OK ] RoboCrypt_CoreTests.encrypt_decrypt (12 ms)
+[----------] 1 test from RoboCrypt_CoreTests (13 ms total)
 
 [----------] 1 test from StringOperationsTests
 [ RUN      ] StringOperationsTests.captilizeFirstChar
@@ -25,6 +26,6 @@ This document is being updated...
 [----------] 1 test from hex_utils_tests (0 ms total)
 
 [----------] Global test environment tear-down
-[==========] 3 tests from 3 test cases ran. (76 ms total)
+[==========] 3 tests from 3 test cases ran. (18 ms total)
 [  PASSED  ] 3 tests.
 ```
