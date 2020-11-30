@@ -1,13 +1,10 @@
 This document is being updated...
 
 ---------------
-
-// Windows, release mode:  
 ```
 \robo\bin>run_tests
 
 *******************  Running unit tests for Release mode *******************
-** Note: Only Release mode is supported on Windows
 
 "Running file: \build\Release\src\robomongo-unit-tests\Release\robo_unit_tests.exe"
 [==========] Running 3 tests from 3 test cases.
