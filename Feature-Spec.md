@@ -260,14 +260,15 @@ checkForUpdates = true;
 
 **// IPv6**  
 - Main  
-. Robo should connect using IPv6 addresses  
+. When started from command line with `robo3t --ipv6` option, Robo should connect to server using IPv6 addresses  
+. Db server must also be started with `--ipv6` option  
 
 - Basic checks:  
-. Connect to local server with `::1` (`localhost` in IPv6)  
+. Connect to local server with `::1` (which is `localhost` in IPv6)  
 . Connect to local server with IP address using IPv6 format (e.g. `192.168.100.15` in IPv6 is `0:0:0:0:0:ffff:c0a8:640f`)  
 . Todo: How to connect to Mongo Atlas with IPv6?  
 
-- Working example from shell  
+- Working example for mongo shell:  
 ```
 mongod --dbpath E:\data\4.2 --bind_ip_all --ipv6
 mongo --ipv6 --host ::1
