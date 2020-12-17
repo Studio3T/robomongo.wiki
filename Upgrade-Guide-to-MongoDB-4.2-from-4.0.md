@@ -105,6 +105,7 @@ c) Update `\robomongo\cmake\mongodb\` release and debug objects
 - Delete file `build/opt/mongo/mongo.exe` for Windows (or `build/opt/mongo/mongo` for other OSes)  
 - `robomongo-shell\bin\build > build_output\win_rel.txt // Windows`   
 - `robomongo-shell\bin\build debug > build_output\win_deb.txt // Windows`  
+- Remove 'build\debug\mongo\shell\dbshell.obj' from both files
 
 **macOS & Ubuntu**
 - Do clean builds with output to file (if you did not already)  
