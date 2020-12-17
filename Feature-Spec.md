@@ -185,7 +185,15 @@ Code:
 
 
 **// Welcome Tab (HTTPS)**  
-More: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works
+
+**For Windows, macOS:**  
+Welcome Tab works/looks entirely different in Windows and macOS.  
+It embeds and acts like Chromium Web browser.  
+Checks:  
+- Right click/context menu should be disabled  
+
+**For Linux:**  
+See: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works  
 
 Download URLs for v1.4.0:  
 pic URL = https://files.studio3t.com/rm-feed_3t_io/1.4.0/image.png  
@@ -231,7 +239,7 @@ When:
 https://rm-form.3t.io/  
  
  
-### Feature added in older versions  
+### Features added in older versions  
 
 // SSH 
 - PPK keys are not supported, they must be converted to OPENSSH format.
