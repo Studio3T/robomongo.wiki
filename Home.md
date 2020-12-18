@@ -15,7 +15,7 @@
 - [Restore connection strings from versions below 0.9.0 RC2](https://github.com/paralect/robomongo/wiki/Restore-connection-strings-from-versions-below-0.9.0-RC2)
 - [How to export to CSV](https://github.com/Studio3T/robomongo/wiki/How-to-export-to-CSV)
 - [Robo 3T Config File Guide](https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File)
-- [Runtime Dependencies Debugging](https://github.com/Studio3T/robomongo/blob/master/docs/RuntimeDependencies.md)
+- [Debugging](https://github.com/Studio3T/robomongo/blob/master/docs/debug.md)
 - [Guide: Upgrade MongoDB 4.0 to 4.2](https://github.com/Studio3T/robomongo/wiki/Upgrade-Guide-to-MongoDB-4.2-from-4.0)  
 - [Guide: Upgrade MongoDB 3.4 to 4.0 (and 3.2 to 3.4)](https://github.com/Studio3T/robomongo/wiki/Upgrade-Guide-From-MongoDB-3.2-to-3.4-and-3.4-to-4.0)  
 - [Guide: macOS Upgrade](https://github.com/Studio3T/robomongo/wiki/macOS-Upgrade-Guide)  
