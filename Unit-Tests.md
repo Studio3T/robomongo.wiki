@@ -1,6 +1,17 @@
-This document is being updated...
-
+How to run unit tests
 ---------------
+
+To run the unit tests, go to bin/ directory. And execute one of the following options:  
+(Runs in `--release` mode by default, add `--debug` if needed)  
+
+```
+|-- Run Unit Tests:
+|
+|     $ bin/build-and-run-tests
+|     $ bin/run-tests (without building)
+|
+```
+
 E.g.:
 ```
 \robo\bin>run_tests
