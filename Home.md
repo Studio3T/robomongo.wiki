@@ -2,6 +2,7 @@
 - [Unit Tests](wiki/Unit-Tests)
 - [Manual Tests](wiki/Tests)
 - [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
+- [Schematics](https://github.com/Studio3T/robomongo/tree/master/schematics)
 - [Qt Build System](wiki/Qt-Build-System)
 - [Schematics: Build, Program Logic and UI Classes Diagrams](https://github.com/Studio3T/robomongo/wiki/Robo-3T-Schematics:-Build,-Class-and-UI-Diagrams)
 - [Build Robo 3T - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnMacAndLinux.md) 
