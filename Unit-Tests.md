@@ -14,7 +14,7 @@ To run the unit tests, go to bin/ directory. And execute one of the following op
 
 E.g.:
 ```
-\robo\bin>run_tests
+\robo\bin>run-tests
 
 *******************  Running unit tests *******************
 Mode: Release
