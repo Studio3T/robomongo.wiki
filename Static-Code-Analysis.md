@@ -1,0 +1,29 @@
+
+To run static code analysis, go to `bin` directory. And execute one of the following scripts:  
+(Runs in `--release` mode by default, add `--debug` if needed & supported)  
+
+```
+|-- Run Static Code Analysis:
+|
+|     $ bin/run-cppcheck
+|     ...
+|__________________________________________________________________
+```
+
+E.g.:
+```
+\robo\bin>run-cppcheck.bat
+
+---------------------- Running cppcheck ----------------------
+Checking ..\src\robomongo\app\main.cpp ...
+Checking ..\src\robomongo\app\main.cpp: Q_OS_MAC...
+Checking ..\src\robomongo\app\main.cpp: Q_OS_WIN...
+1/125 files checked 0% done
+Checking ..\src\robomongo\app\main_mongo.cpp ...
+...
+---------------------- Info ----------------------
+Cppcheck 2.1
+Command called: cppcheck ..\src\robomongo\ --enable=all --std=c++17
+
+---------------------- End of cppcheck ----------------------
+```
