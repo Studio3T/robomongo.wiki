@@ -41,6 +41,12 @@ by Herb Sutter and Andrei Alexandrescu
 
 
 ## 2. Static Code Analysis 
-See: https://github.com/Studio3T/robomongo/wiki/Static-Code-Analysis/
+Also see: https://github.com/Studio3T/robomongo/wiki/Static-Code-Analysis/
+
+**Spell Checker**  
+- We use spell checking for all text (user/programmer visible texts and comments). 
+- Following tool does a pretty good job to ensure this:
+  [Visual Studio Spell Checker](https://visualstudiogallery.msdn.microsoft.com/a23de100-31a1-405c-b4b7-d6be40c3dfff)
+
 
 
