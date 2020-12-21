@@ -1,12 +1,13 @@
 
 To run static code analysis, go to `bin` directory. And execute one of the following scripts:  
-(Runs in `--release` mode by default, add `--debug` if needed & supported)  
+(Runs in `release` mode by default, add `debug` when needed & supported)  
 
 ```
 |-- Run Static Code Analysis:
 |
-|     $ bin/run-cppcheck
 |     $ bin/run-clang-tidy
+|     $ bin/run-cppcheck
+|     $ bin/run-vs-code-analysis
 |__________________________________________________________________
 ```
 
