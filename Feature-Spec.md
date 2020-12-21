@@ -10,6 +10,9 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 ### Features added in Robo 1.4
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
+**// New Welcome Tab (for Windows, macOS)**  
+Details in "Welcome Tab" section  
+
 **// Build number**  
 In Menu -> About window, there should be a build number next to Robo version.  
 e.g. `Robo 3T 1.4.1 (Build 122dbd9)` for installer `robo3t-1.4.1-darwin-x86_64-122dbd9.dmg`.
@@ -191,6 +194,7 @@ Welcome Tab works/looks entirely different in Windows and macOS.
 It embeds and acts like Chromium Web browser.  
 Checks:  
 - Right click/context menu should be disabled  
+- Clicks to links should be forwarded to external browser (e.g. Chrome)  
 
 **For Linux:**  
 See: https://github.com/Studio3T/robomongo/wiki/How-Welcome-Tab-works  
@@ -268,7 +272,7 @@ checkForUpdates = true;
 
 **// IPv6**  
 - Main  
-. When started from command line with `robo3t --ipv6` option, Robo should connect to server using IPv6 addresses  
+. When started from command line with `robo3t --ipv6` option, Robo should connect to db server using IPv6 addresses  
 . Db server must also be started with `--ipv6` option  
 
 - Basic checks:  
