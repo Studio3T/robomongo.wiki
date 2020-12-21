@@ -189,7 +189,7 @@ Code:
 
 **// Welcome Tab (HTTPS)**  
 
-**For Windows, macOS:**  
+**For Windows, macOS:**  (Added in v1.4.3)  
 Welcome Tab works/looks entirely different in Windows and macOS.  
 It embeds and acts like Chromium Web browser.  
 Checks:  
