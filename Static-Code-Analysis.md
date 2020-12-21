@@ -6,12 +6,18 @@ To run static code analysis, go to `bin` directory. And execute one of the follo
 |-- Run Static Code Analysis:
 |
 |     $ bin/run-cppcheck
-|     ...
+|     $ bin/run-clang-tidy
 |__________________________________________________________________
 ```
 
 E.g.:
 ```
+// macOS, Linux
+\robo\bin>run-clang-tidy
+....
+
+
+// Windows 
 \robo\bin>run-cppcheck.bat
 
 ---------------------- Running cppcheck ----------------------
