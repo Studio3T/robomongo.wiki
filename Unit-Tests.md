@@ -2,7 +2,7 @@ How to run unit tests
 ---------------
 
 To run the unit tests, go to `bin` directory. And execute one of the following scripts:  
-(Runs in `--release` mode by default, add `--debug` if needed)  
+(Runs in `release` mode by default, add `debug` if needed)  
 
 ```
 |-- Run Unit Tests:
