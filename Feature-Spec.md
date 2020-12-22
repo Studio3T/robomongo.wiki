@@ -318,8 +318,8 @@ Check Eula dialog form (2nd) page is not shown
 
 
 **// "batchSize" : 50**  
-https://github.com/Studio3T/robomongo/issues/1595  
-todo  
+- Change this to 10, Robo should show 10 documents by default when a collection double clicked.
+
 
 
 **// mongo.rc**  
