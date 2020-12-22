@@ -263,7 +263,13 @@ disableHttpsFeatures = false;
 checkForUpdates = true;  
 ```
 
-**// todo**   
+**// Style & Fonts**   
+
+- Close Robo  
+- Change these values in config file  
+- Confirm overall style of program changed
+- Confirm font of query section and result in text mode changed
+
 ```
  "style" : "Native",
  "textFontFamily" : "",
