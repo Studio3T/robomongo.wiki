@@ -10,6 +10,19 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 ### Features added in Robo 1.4
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
+**// Force light mode on macOS (#1761, #1768, #1771)**   
+Robo should start in light mode when macOS is in light or dark mode  
+
+**// ExplorerWidget has smaller default width + Remember ExplorerWidget size** 
+
+Details:  
+- https://github.com/Studio3T/robomongo/issues/1556
+- https://github.com/Studio3T/robomongo/blob/master/schematics/main_window.jpg   
+
+**// Import keys from old version**  
+Import these keys from old version:  
+`autoExpand, lineNumbers, debugMode and shellTimeoutSec`  
+
 **// New Welcome Tab (for Windows, macOS)**  
 Details in "Welcome Tab" section  
 
