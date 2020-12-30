@@ -6,6 +6,7 @@ To run static code analysis, go to `bin` directory. And execute one of the follo
 |-- Run Static Code Analysis:
 |
 |     $ bin/run-clang-tidy
+|     $ bin/run-scan-build
 |     $ bin/run-cppcheck
 |     $ bin/run-vs-code-analysis
 |__________________________________________________________________
