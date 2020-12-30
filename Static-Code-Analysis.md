@@ -5,10 +5,13 @@ To run static code analysis, go to `bin` directory. And execute one of the follo
 ```
 |-- Run Static Code Analysis:
 |
+|     // macOS, Linux
 |     $ bin/run-clang-tidy
 |     $ bin/run-scan-build
+|   
+|     // Windows
 |     $ bin/run-cppcheck
-|     $ bin/run-vs-code-analysis (Windows only)
+|     $ bin/run-vs-code-analysis
 |__________________________________________________________________
 ```
 
