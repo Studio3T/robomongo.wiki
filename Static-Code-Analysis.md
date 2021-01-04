@@ -1,11 +1,11 @@
 ## 1. Visual Studio 2019 & clang-tidy 
 
-Starting from Visual Studio 2019 cland-tidy checks can be done in the background in real time.  
+New feature comes with Visual Studio 2019, we use real time `clang-tidy` code analysis which is visible in the code editor.
 (https://devblogs.microsoft.com/cppblog/code-analysis-with-clang-tidy-in-visual-studio/)
 
 Our list of checks: [clang-checks.txt](https://github.com/Studio3T/robomongo/blob/master/bin/clang-checks.txt)
 
-Note: Currently, `cmake` does not support enabling this feature. That's why, `bin/configure` script uses [enableVisualStudioClangTidy.py](https://github.com/Studio3T/robomongo/blob/master/bin/enableVisualStudioClangTidy.py) to enable this feature.
+Note: Currently, `cmake` does not support enabling this feature. That's why, `bin/configure` script uses [enableVisualStudioClangTidy.py](https://github.com/Studio3T/robomongo/blob/master/bin/enableVisualStudioClangTidy.py) to enable this feature automatically.
 
 
 ## 2. Scripts
