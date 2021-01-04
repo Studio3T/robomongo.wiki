@@ -29,6 +29,12 @@ E.g.:
 // macOS, Linux
 \robo\bin>run-clang-tidy
 ....
+------------------------------------------------
+clang-tidy finished
+Mode                : Release
+CLANG_TIDY_BUILD_DIR: /opt/robo/build/clang-tidy-Release
+Command executed    : /opt/robo/bin/run-clang-tidy.py -checks=bugprone-*,cert-*,clang-analyzer-*,cppcoreguidelines-*,concurrency-*,hicpp-*,llvm-*,misc-*,performance-*,readability-* /opt/robo/src/robomongo/
+------------------------------------------------
 
 
 // Windows 
