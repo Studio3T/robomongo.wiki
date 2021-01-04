@@ -10,7 +10,7 @@ To run static code analysis, go to `bin` directory. And execute one of the follo
 |     $ bin/run-scan-build
 |   
 |     // Windows
-|     $ bin/run-cppcheck
+|     $ bin/run-cppcheck <FILE_PATH OR DIR> (Default: /src/robomongo/)
 |     $ bin/run-vs-code-analysis
 |__________________________________________________________________
 ```
