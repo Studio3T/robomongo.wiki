@@ -3,7 +3,7 @@
 Starting from Visual Studio 2019 cland-tidy checks can be done in the background in real time.  
 (https://devblogs.microsoft.com/cppblog/code-analysis-with-clang-tidy-in-visual-studio/)
 
-List of checks: [clang-checks.txt](https://github.com/Studio3T/robomongo/blob/master/bin/clang-checks.txt)
+Our list of checks: [clang-checks.txt](https://github.com/Studio3T/robomongo/blob/master/bin/clang-checks.txt)
 
 Note: Currently, `cmake` does not support enabling this feature. That's why, `bin/configure` script uses [enableVisualStudioClangTidy.py](https://github.com/Studio3T/robomongo/blob/master/bin/enableVisualStudioClangTidy.py) to enable this feature.
 
