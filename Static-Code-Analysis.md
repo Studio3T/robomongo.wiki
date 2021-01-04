@@ -1,6 +1,6 @@
 ## 1. Visual Studio 2019 & clang-tidy 
 
-New feature comes with Visual Studio 2019, we use real time `clang-tidy` code analysis which is visible in the code editor.
+We use real time `clang-tidy` code analysis which is visible in the code editor (new feature in Visual Studio 2019).
 (https://devblogs.microsoft.com/cppblog/code-analysis-with-clang-tidy-in-visual-studio/)
 
 Our list of checks: [clang-checks.txt](https://github.com/Studio3T/robomongo/blob/master/bin/clang-checks.txt)
