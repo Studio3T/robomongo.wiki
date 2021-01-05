@@ -18,9 +18,8 @@ Table of Contents:
 
 <a name="3"></a>
 ## 3) Some of UI Classes
-![main_win.jpg](https://github.com/Studio3T/robomongo/blob/master/schematics/main_win.jpg) 
+![main_win.jpg](https://github.com/Studio3T/robomongo/blob/master/schematics/main_window.jpg) 
 ![connections_and_connection.png](https://github.com/Studio3T/robomongo/blob/master/schematics/connections_and_connection.png) 
-![explorer.png](https://github.com/Studio3T/robomongo/blob/master/schematics/explorer.png) 
 ![insert_document.png](https://github.com/Studio3T/robomongo/blob/master/schematics/insert_document.png) 
 
 <a name="4"></a>
