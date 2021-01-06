@@ -11,7 +11,7 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
 #### // Disable SSH tab for new and existing replica set connections  
-New tooltip message for `Use SSH tunnel` checkbox - should also be visible only for Replica Set connections: `"SSH is currently not supported for Replica Set connections"`   
+And new tooltip message for `Use SSH tunnel` checkbox - should also be visible only for Replica Set connections: `"SSH is currently not supported for Replica Set connections"`   
 
 **// Force light mode on macOS (#1761, #1768, #1771)**   
 Robo should start in light mode when macOS is in light or dark mode  
