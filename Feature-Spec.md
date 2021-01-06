@@ -10,6 +10,9 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 ### Features added in Robo 1.4
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
+#### // Disable SSH tab for new and existing replica set connections  
+New tooltip message for `Use SSH tunnel` checkbox - should also be visible only for Replica Set connections: `"SSH is currently not supported for Replica Set connections"`   
+
 **// Force light mode on macOS (#1761, #1768, #1771)**   
 Robo should start in light mode when macOS is in light or dark mode  
 
@@ -26,9 +29,9 @@ Import these keys from old version:
 **// New Welcome Tab (for Windows, macOS)**  
 Details in "Welcome Tab" section  
 
-**// Build number**  
-In Menu -> About window, there should be a build number next to Robo version.  
-e.g. `Robo 3T 1.4.1 (Build 122dbd9)` for installer `robo3t-1.4.1-darwin-x86_64-122dbd9.dmg`.
+#### // Build number
+In Menu -> About window, there should be a build number and MM/YYYY next to Robo version.  
+e.g. `Robo 3T 1.4.3 (Build 122dbd9 - 1/2021)` for installer `robo3t-1.4.1-darwin-x86_64-122dbd9.dmg`.
 
 **// In app download URL**  
 Organic (e.g. google) visitors should hit www.robomongo.org/download, while users from the app  www.robomongo.org/download/download?inappupdate  
