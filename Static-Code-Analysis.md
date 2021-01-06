@@ -4,7 +4,7 @@ In addition to scripts below, we also use real time `clang-tidy` code analysis w
 
 Our list of checks: [clang-checks.txt](https://github.com/Studio3T/robomongo/blob/master/bin/clang-checks.txt)
 
-Note: Currently, `cmake` does not support enabling this feature. That's why, `bin/configure` script uses [enableVisualStudioClangTidy.py](https://github.com/Studio3T/robomongo/blob/master/bin/enable-visual-studio-clang-tidy.py) to enable this feature automatically.
+Note: Currently, `cmake` does not support enabling this feature. That's why, `bin/configure` script uses [enable-visual-studio-clang-tidy.py](https://github.com/Studio3T/robomongo/blob/master/bin/enable-visual-studio-clang-tidy.py) to enable this feature automatically.
 
 
 ## 2. Scripts
