@@ -2,6 +2,7 @@
 - [Unit Tests](wiki/Unit-Tests)
 - [Manual Tests](wiki/Tests)
 - [Static Code Analysis](wiki/Static-Code-Analysis)
+- [Debugging](https://github.com/Studio3T/robomongo/blob/master/docs/Debug.md)  
 - [Code Review](wiki/Robomongo-Code-Review)
 - [Code Quality](wiki/Robomongo-Code-Quality)
 - [Coding Style](wiki/Robomongo-Coding-Style)
