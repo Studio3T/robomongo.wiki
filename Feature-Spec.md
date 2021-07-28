@@ -10,6 +10,25 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 ### Features added in Robo 1.4
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
+#### // From URI Feature
+- Connection Settings dialog -> Connection tab now has "From URI" feature (previously "From SRV").
+- With this change, "Standard Connection String Format" is also supported (in addition to SRV).
+
+Feature Details:  
+Every time From URI Button clicked, the followings will happen:  
+
+- First Mongo URI string (e.g. mongodb://mongodb0.example.com:27017) is parsed
+- If something is wrong with URI format, user will be notified with error message coming from MongoDB code.
+- All tabs except SSH tab will be cleared or set back to default values.
+- All tabs except SSH tab will be set from what is parsed from URI.
+- Supported UI items:  
+  . Connection tab: Type, Address/Port, Members, Set Name  
+  . Auth tab: All items except "Manually visible databases"  
+  . TLS tab: All items except "CRL" and "Ask for passphrase each time"  
+  . Advanced tab  
+
+Ref: https://docs.mongodb.com/manual/reference/connection-string/
+
 #### // Disable SSH tab for new and existing replica set connections  
 And new tooltip message for `Use SSH tunnel` checkbox - should also be visible only for Replica Set connections: `"SSH is currently not supported for Replica Set connections"`   
 
