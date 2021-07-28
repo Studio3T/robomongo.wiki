@@ -12,7 +12,7 @@
 -   Create new release on github: [https://github.com/Studio3T/robomongo/releases](https://github.com/Studio3T/robomongo/releases)
 -   New blog post (**[https://robomongo.ghost.io/ghost/signin](https://robomongo.ghost.io/ghost/signin/))**
 -   Update [README.md](http://README.md) ([https://github.com/paralect/robomongo](https://github.com/paralect/robomongo))
--   Update Wiki → Build docs
+-   Update Wiki
 -   Update Wiki → Feature Spec.
 
 ## Post-Release
