@@ -13,6 +13,7 @@
 -   New blog post (**[https://robomongo.ghost.io/ghost/signin](https://robomongo.ghost.io/ghost/signin/))**
 -   Update [README.md](http://README.md) ([https://github.com/paralect/robomongo](https://github.com/paralect/robomongo))
 -   Update Wiki → Build docs
+-   Update Wiki → Feature Spec.
 
 ## Post-Release
 
