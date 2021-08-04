@@ -11,8 +11,9 @@ https://github.com/Studio3T/robomongo/wiki/Robomongo-Config-File
 More: https://blog.robomongo.org/robo-3t-1-4/  
 
 #### // From URI Feature
-- Connection Settings dialog -> Connection tab now has "From URI" feature (previously "From SRV").
-- With this change, "Standard Connection String Format" is also supported (in addition to SRV).
+- Connection Settings dialog -> Connection tab now has "From URI" button/feature (previously "From SRV").
+- With this change, "Standard Connection String Format" support added (in addition to SRV).
+- So currently, "Standard Connection String Format" and "SRV" URI strings are supported for Standalone and Replica Set configs.
 
 Feature Details:  
 Every time From URI Button clicked, the followings will happen:  
