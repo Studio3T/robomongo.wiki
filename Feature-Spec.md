@@ -17,7 +17,7 @@ More: https://blog.robomongo.org/robo-3t-1-4/
 Feature Details:  
 Every time From URI Button clicked, the followings will happen:  
 
-- First Mongo URI string (e.g. mongodb://mongodb0.example.com:27017) is parsed
+- First, Mongo URI string (e.g. mongodb://mongodb0.example.com:27017) is parsed.
 - If something is wrong with URI format, user will be notified with error message coming from MongoDB code.
 - All tabs except SSH tab will be cleared or set back to default values.
 - All tabs except SSH tab will be set from what is parsed from URI.
