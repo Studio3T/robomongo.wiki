@@ -1,7 +1,7 @@
 
 ## Pre-Release
 
--   Add welcome tab image and content for the new version  
+-   Add welcome tab image and content for the new version (Linux only)
 -   Update program version in root `CMakeLists.txt` file, e.g. `1.4.0`  
     (**Important**: Due to updates notification feature requirements "beta", "RC" or any other post string after version number must not be used, only three digit version number should be used e.g. "1.1.0".)
 -   Add previous version's config. file path into `SettingsManager.cpp` (import from latest version feature)
