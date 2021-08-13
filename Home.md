@@ -1,3 +1,4 @@
+- [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
 - [Feature Spec.](wiki/Feature-Spec)
 - [Unit Tests](wiki/Unit-Tests)
 - [Static Code Analysis](wiki/Static-Code-Analysis)
@@ -9,7 +10,6 @@
 - [Code Quality](wiki/Robomongo-Code-Quality)
 - [Coding Style](wiki/Robomongo-Coding-Style)
 - [Manual Tests](wiki/Tests)
-- [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
 - [Build Robo 3T - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnMacAndLinux.md) 
 - [Build Robo 3T - Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnWindows.md)
 - [Package Robo 3T](wiki/Package-Robomongo)
