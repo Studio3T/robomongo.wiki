@@ -1,6 +1,6 @@
 ### Robo 3T 1.4.4 (Stable Version)
 
-<a href="https://linkify.me/rQXNOnw"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/rQXNOnw">Robo 3T for Windows</a>
+<a href="https://linkify.me/lGbPXKA"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/lGbPXKA">Robo 3T for Windows</a>
 
 <a href="https://github.com/Studio3T/robomongo/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/Studio3T/robomongo/releases">Robo 3T for Mac</a>
 
