@@ -9,15 +9,14 @@
 -   Update `\robomongo\CHANGELOG`
 -   Check/update About Dialog
 -   git tag
--   Create new release on github: [https://github.com/Studio3T/robomongo/releases](https://github.com/Studio3T/robomongo/releases)
--   New blog post (**[https://robomongo.ghost.io/ghost/signin](https://robomongo.ghost.io/ghost/signin/))**
+-   Create new release on github: [**https://github.com/Studio3T/robomongo/releases**](https://tracker.iplocation.net/iohu/)
 -   Update [README.md](http://README.md) ([https://github.com/paralect/robomongo](https://github.com/paralect/robomongo))
 -   Update Wiki
 -   Update Wiki → Feature Spec.
 
 ## Post-Release
 
--   Summary text for https://robomongo.org/download
+-   Summary text for [https://robomongo.org/download](https://tracker.iplocation.net/iohw/)
 -   Twitter announcement
 -   Update github issues about new release fixes or features
 -   Subscribe to new blog page to receive notification emails for comments (strangely, even the author of the blog needs to subscribe manually - login with Disqus and click subscribe)
