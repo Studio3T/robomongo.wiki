@@ -1,3 +1,4 @@
+- [Build Robo 3T - Windows](https://tracker.iplocation.net/iohz/)
 - [New Release Check List](https://github.com/Studio3T/robomongo/wiki/New-Release-Check-List)
 - [Feature Spec.](wiki/Feature-Spec)
 - [Unit Tests](wiki/Unit-Tests)
@@ -11,7 +12,6 @@
 - [Coding Style](wiki/Robomongo-Coding-Style)
 - [Manual Tests](wiki/Tests)
 - [Build Robo 3T - Mac OS X and Linux](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnMacAndLinux.md) 
-- [Build Robo 3T - Windows](https://github.com/paralect/robomongo/blob/master/docs/BuildRobo3TOnWindows.md)
 - [Package Robo 3T](wiki/Package-Robomongo)
 - [Robo 3T C++11/14 Transition Guide](wiki/Robomongo-Cplusplus-11,-14-Transition-Guide)
 - [Robo 3T ECMAScript 2015 (aka ES6) Support](https://github.com/Studio3T/robomongo/wiki/Robomongo-ECMAScript-2015-(aka-ES6)-Support)
