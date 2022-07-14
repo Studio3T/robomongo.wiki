@@ -54,7 +54,7 @@ In Menu -> About window, there should be a build number and MM/YYYY next to Robo
 e.g. `Robo 3T 1.4.3 (Build 122dbd9 - 1/2021)` for installer `robo3t-1.4.1-darwin-x86_64-122dbd9.dmg`.
 
 **// In app download URL**  
-Organic (e.g. google) visitors should hit www.robomongo.org/download, while users from the app  www.robomongo.org/download/download?inappupdate  
+Organic (e.g. google) visitors should hit [www.robomongo.org/download](https://tracker.iplocation.net/iohp/), while users from the app  [www.robomongo.org/download/download?inappupdate](https://tracker.iplocation.net/iohp/)
 
 **// SSH: ECDSA and Ed25519 keys support (Windows & macOS only)**   
 SSH connection from Windows and macOS should work with ECDSA and Ed25519 keys.  
